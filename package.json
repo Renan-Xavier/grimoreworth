@@ -1,0 +1,25 @@
+{
+  "name": "wow-forever-market",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3040",
+    "build": "next build",
+    "start": "next start -p 3040",
+    "test": "node --experimental-strip-types --test tests/*.test.mts",
+    "extract-db": "python scripts/extract_forever_db.py",
+    "build:exe": "python scripts/build_exe.py"
+  },
+  "dependencies": {
+    "next": "^15.2.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "typescript": "^5.8.2"
+  }
+}

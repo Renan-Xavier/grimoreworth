@@ -1,0 +1,1209 @@
+:root {
+  --wood-bg-dark: #120c07;
+  --wood-bg-mid: #1d130b;
+  --leather-frame: #2c1a0e;
+  --leather-border: #5c3d22;
+  --brass-highlight: #c59b57;
+  --parchment-light: #d7b889;
+  --parchment-mid: #c7a26f;
+  --parchment-warm: #b88f58;
+  --parchment-edge: #8d6336;
+  --parchment-burn: #5c3b1c;
+  --ink-heading: #261609;
+  --ink-body: #331e0d;
+  --ink-muted: #5a3b1e;
+  --ink-faint: #75502c;
+  --seal-green: #1e4d23;
+  --seal-green-bg: rgba(36, 94, 42, 0.14);
+  --seal-amber: #6e3f09;
+  --seal-amber-bg: rgba(145, 86, 14, 0.16);
+  --seal-red: #6e1a14;
+  --seal-red-bg: rgba(138, 30, 22, 0.14);
+  --gold-coin: #d9a426;
+  --silver-coin: #b8c0c8;
+  --copper-coin: #b8693a;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  min-height: 100vh;
+  background-color: var(--wood-bg-dark);
+  background-image:
+    radial-gradient(ellipse at 50% 0%, rgba(92, 58, 26, 0.28) 0%, transparent 65%),
+    radial-gradient(circle at 50% 100%, rgba(0, 0, 0, 0.75) 0%, transparent 70%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 215, 160, 0.015) 0px,
+      rgba(255, 215, 160, 0.015) 2px,
+      transparent 2px,
+      transparent 9px
+    );
+  color: var(--ink-body);
+  font-family: var(--font-crimson), Georgia, "Times New Roman", serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Desk Top Control Bar */
+.desk-shell {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 18px 24px 42px;
+}
+
+.desk-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+  padding: 12px 18px;
+  background: linear-gradient(180deg, #2b1b0f 0%, #1d1209 100%);
+  border: 1px solid #5e4124;
+  border-radius: 8px;
+  box-shadow:
+    0 8px 24px rgba(0, 0, 0, 0.65),
+    inset 0 1px 0 rgba(232, 193, 125, 0.2);
+  color: #ead5b0;
+}
+
+.desk-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.desk-brand-emblem {
+  width: 46px;
+  height: 46px;
+  padding: 2px;
+  border-radius: 7px;
+  border: 2px solid #b38946;
+  background: radial-gradient(circle, #4f3117 0%, #241408 100%);
+  display: grid;
+  place-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
+  flex-shrink: 0;
+}
+
+.desk-brand-crest-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.7));
+}
+
+.desk-brand h1 {
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: #f3dfb9;
+  letter-spacing: 0.03em;
+}
+
+.desk-brand p {
+  font-size: 0.88rem;
+  color: #bfa074;
+}
+
+.desk-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.wow-btn {
+  cursor: pointer;
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  padding: 8px 14px;
+  border-radius: 5px;
+  border: 1px solid #9c7538;
+  background: linear-gradient(180deg, #5d3616 0%, #3a1f0b 100%);
+  color: #f6e3be;
+  box-shadow:
+    0 2px 6px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 rgba(255, 222, 163, 0.28);
+  transition: transform 0.1s ease, filter 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.wow-btn:hover:not(:disabled) {
+  filter: brightness(1.14);
+}
+
+.wow-btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.wow-btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.wow-btn-secondary {
+  border-color: #6b5033;
+  background: linear-gradient(180deg, #382515 0%, #24170c 100%);
+  color: #dcc299;
+}
+
+/* Tome + Side Tabs Layout */
+.tome-wrapper {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+}
+
+/* Main Leather & Aged Parchment Spellbook Frame */
+.tome-leather-frame {
+  flex: 1;
+  min-width: 0;
+  background: linear-gradient(145deg, #3a2312 0%, #221309 50%, #2f1b0d 100%);
+  padding: 12px;
+  border-radius: 10px;
+  border: 2px solid #593b1f;
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.85),
+    inset 0 1px 1px rgba(255, 219, 160, 0.22),
+    inset 0 0 18px rgba(0, 0, 0, 0.8);
+}
+
+.parchment-sheet {
+  position: relative;
+  min-height: 760px;
+  border-radius: 6px;
+  padding: 28px 34px 24px;
+  background-color: var(--parchment-mid);
+  background-image:
+    /* Aged dark burnt vignette around all 4 edges just like WoW Spellbook */
+    radial-gradient(
+      ellipse at 50% 50%,
+      rgba(227, 198, 152, 0.52) 0%,
+      rgba(199, 162, 111, 0.25) 58%,
+      rgba(130, 88, 44, 0.52) 88%,
+      rgba(78, 48, 20, 0.82) 100%
+    ),
+    /* Subtle warm mottling stains */
+    radial-gradient(circle at 18% 22%, rgba(242, 218, 177, 0.35) 0%, transparent 42%),
+    radial-gradient(circle at 82% 76%, rgba(138, 92, 44, 0.25) 0%, transparent 45%),
+    radial-gradient(circle at 75% 18%, rgba(235, 206, 160, 0.25) 0%, transparent 36%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(70, 42, 16, 0.018) 0px,
+      rgba(70, 42, 16, 0.018) 1px,
+      transparent 1px,
+      transparent 4px
+    );
+  border: 2px solid #5c3c1e;
+  box-shadow:
+    inset 0 0 42px rgba(74, 44, 17, 0.65),
+    inset 0 0 8px rgba(46, 26, 9, 0.75),
+    0 2px 6px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Subtle SVG Noise Overlay for Authentic Paper Grain */
+.parchment-sheet::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: 5px;
+  opacity: 0.14;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.9'/%3E%3C/svg%3E");
+}
+
+.parchment-content {
+  position: relative;
+  z-index: 1;
+}
+
+/* Spellbook Header & Ornamental Filigree Rule */
+.spellbook-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 8px;
+}
+
+.spellbook-title-group h2 {
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: var(--ink-heading);
+  text-shadow: 0 1px 0 rgba(255, 236, 201, 0.55);
+  line-height: 1.15;
+}
+
+.spellbook-subtitle {
+  font-size: 1.02rem;
+  color: var(--ink-muted);
+  margin-top: 2px;
+}
+
+.spellbook-ornament-rule {
+  display: flex;
+  align-items: center;
+  margin: 8px 0 18px;
+}
+
+.spellbook-ornament-curl {
+  color: #6b431e;
+  font-size: 1.15rem;
+  line-height: 1;
+  margin-right: 4px;
+  user-select: none;
+}
+
+.spellbook-ornament-line {
+  flex: 1;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    #6b431e 0%,
+    #784d25 55%,
+    rgba(120, 77, 37, 0.25) 88%,
+    transparent 100%
+  );
+}
+
+/* Filter Bar Stamped onto Parchment */
+.parchment-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  margin-bottom: 18px;
+  background: rgba(94, 59, 26, 0.11);
+  border: 1px solid rgba(98, 62, 28, 0.34);
+  border-radius: 6px;
+}
+
+.level-presets {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.preset-label {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--ink-heading);
+  margin-right: 4px;
+}
+
+.paper-pill-btn {
+  cursor: pointer;
+  font-family: var(--font-crimson), Georgia, serif;
+  font-size: 0.92rem;
+  font-weight: 600;
+  padding: 4px 11px;
+  border-radius: 4px;
+  border: 1px solid rgba(89, 55, 24, 0.45);
+  background: rgba(235, 208, 164, 0.42);
+  color: var(--ink-heading);
+  transition: all 0.12s ease;
+}
+
+.paper-pill-btn:hover {
+  background: rgba(242, 219, 179, 0.72);
+}
+
+.paper-pill-btn.active {
+  background: #4a2b12;
+  border-color: #2d1808;
+  color: #f7e5c1;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.45);
+}
+
+.search-and-sort {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.paper-input,
+.paper-select {
+  font-family: var(--font-crimson), Georgia, serif;
+  font-size: 0.96rem;
+  color: var(--ink-heading);
+  background: rgba(245, 226, 192, 0.68);
+  border: 1px solid rgba(92, 57, 25, 0.55);
+  border-radius: 4px;
+  padding: 5px 10px;
+  outline: none;
+}
+
+.paper-input::placeholder {
+  color: var(--ink-faint);
+}
+
+.paper-input:focus,
+.paper-select:focus {
+  border-color: #3d220c;
+  background: rgba(250, 235, 207, 0.9);
+}
+
+/* Summary Callout Strip Inside Parchment */
+.verdict-banner-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(295px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.verdict-parchment-card {
+  min-width: 0;
+  overflow: hidden;
+  padding: 11px 14px;
+  border-radius: 6px;
+  background: rgba(240, 216, 176, 0.36);
+  border: 1px solid rgba(102, 65, 30, 0.42);
+  box-shadow: inset 0 1px 0 rgba(255, 240, 212, 0.45);
+}
+
+.verdict-card-kicker {
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+}
+
+.verdict-card-headline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px 10px;
+  margin: 4px 0 6px;
+}
+
+.verdict-card-headline strong {
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-size: 1.04rem;
+  color: var(--ink-heading);
+  min-width: 0;
+}
+
+.verdict-card-desc {
+  font-size: 0.92rem;
+  line-height: 1.38;
+  color: var(--ink-body);
+}
+
+/* Two-Column Spellbook Item Grid (Faithful to Screenshot) */
+.spellbook-two-col {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 28px;
+  row-gap: 16px;
+}
+
+@media (max-width: 900px) {
+  .spellbook-two-col {
+    grid-template-columns: 1fr;
+  }
+}
+
+.spellbook-slot {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid rgba(102, 65, 29, 0.28);
+  background: rgba(240, 215, 174, 0.25);
+  transition: background 0.14s ease, border-color 0.14s ease, transform 0.12s ease;
+  cursor: pointer;
+}
+
+.spellbook-slot:hover {
+  background: rgba(248, 228, 193, 0.58);
+  border-color: rgba(92, 55, 20, 0.65);
+}
+
+/* Ornate Framed Square Icon just like WoW Spellbook */
+.spell-icon-wrap {
+  position: relative;
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  padding: 3px;
+  border-radius: 5px;
+  background: linear-gradient(145deg, #6e5233 0%, #2d1c0e 55%, #593f23 100%);
+  border: 1px solid #301c0b;
+  box-shadow:
+    0 3px 6px rgba(35, 19, 6, 0.55),
+    inset 0 1px 0 rgba(255, 225, 172, 0.45);
+}
+
+.spell-icon-wrap.glow-highlight {
+  background: linear-gradient(145deg, #f3d27a 0%, #9f6f1c 55%, #e8be59 100%);
+  box-shadow:
+    0 0 10px rgba(255, 214, 102, 0.75),
+    0 3px 6px rgba(35, 19, 6, 0.55);
+}
+
+/* Corner Filigree Leaves mimicking WoW Spellbook slot flourish */
+.spell-icon-wrap::before,
+.spell-icon-wrap::after {
+  content: "❧";
+  position: absolute;
+  left: -7px;
+  color: #6b4623;
+  font-size: 12px;
+  line-height: 1;
+  pointer-events: none;
+  text-shadow: 0 1px 0 rgba(255, 232, 194, 0.4);
+}
+
+.spell-icon-wrap::before {
+  top: -4px;
+  transform: rotate(-25deg);
+}
+
+.spell-icon-wrap::after {
+  bottom: -4px;
+  transform: rotate(25deg) scaleY(-1);
+}
+
+.spell-icon-img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: 3px;
+  object-fit: cover;
+  background: #1a1109;
+}
+
+.slot-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.slot-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  min-width: 0;
+}
+
+.slot-title {
+  flex: 1;
+  min-width: 0;
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-size: 1.03rem;
+  font-weight: 700;
+  color: var(--ink-heading);
+  text-shadow: 0 1px 0 rgba(255, 238, 206, 0.45);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.slot-submeta {
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 1px;
+}
+
+.slot-target-line {
+  font-size: 0.93rem;
+  color: var(--ink-body);
+  margin-top: 4px;
+  line-height: 1.28;
+}
+
+.slot-target-line strong {
+  color: var(--ink-heading);
+}
+
+/* Dual Rate Comparison Strip (Gather Raw vs Craft) */
+.slot-rates-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 7px;
+  padding-top: 6px;
+  border-top: 1px dashed rgba(102, 65, 30, 0.3);
+  font-size: 0.9rem;
+}
+
+.rate-pill {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  max-width: 100%;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: rgba(66, 39, 14, 0.09);
+  border: 1px solid rgba(92, 57, 24, 0.25);
+}
+
+.rate-pill.winner {
+  background: rgba(34, 92, 40, 0.15);
+  border-color: rgba(30, 77, 35, 0.48);
+  color: #163d1b;
+  font-weight: 700;
+}
+
+/* WoW 3-Coin Inline Money Display (10 [Gold] 55 [Silver] 64 [Copper] /h) */
+.wow-money {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  vertical-align: baseline;
+}
+
+.wow-money-part {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.5px;
+}
+
+.wow-coin-svg {
+  display: inline-block;
+  flex-shrink: 0;
+  transform: translateY(1px);
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.42));
+}
+
+.wow-money-sign {
+  margin-right: -2px;
+}
+
+.wow-money-suffix {
+  margin-left: -1px;
+  font-size: 0.86em;
+  opacity: 0.92;
+}
+
+/* Badges */
+.ink-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+  max-width: 100%;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 4px;
+  letter-spacing: 0.02em;
+}
+
+.badge-common {
+  background: rgba(82, 56, 30, 0.13);
+  color: #4a3016;
+}
+.badge-uncommon {
+  background: var(--seal-green-bg);
+  color: var(--seal-green);
+  border: 1px solid rgba(30, 77, 35, 0.3);
+}
+.badge-rare {
+  background: rgba(24, 68, 122, 0.14);
+  color: #153c6e;
+  border: 1px solid rgba(24, 68, 122, 0.32);
+}
+.badge-very_rare {
+  background: rgba(104, 32, 128, 0.15);
+  color: #55166b;
+  border: 1px solid rgba(104, 32, 128, 0.34);
+}
+
+.verdict-seal-excellent {
+  background: var(--seal-green-bg);
+  color: var(--seal-green);
+  border: 1px solid rgba(30, 77, 35, 0.38);
+}
+.verdict-seal-situational {
+  background: var(--seal-amber-bg);
+  color: var(--seal-amber);
+  border: 1px solid rgba(125, 72, 10, 0.38);
+}
+.verdict-seal-weak {
+  background: var(--seal-red-bg);
+  color: var(--seal-red);
+  border: 1px solid rgba(138, 30, 22, 0.35);
+}
+
+/* Right-Side Bookmark Tabs (Authentic WoW Spellbook Side Tabs) */
+.spellbook-side-tabs {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding-top: 0;
+  margin-left: -2px;
+  z-index: 2;
+}
+
+.side-tabs-lang-slot {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 4px;
+  padding-right: 2px;
+}
+
+.gate-lang-corner-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 8px;
+}
+
+.lang-switcher-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px;
+  border-radius: 6px;
+  background: linear-gradient(180deg, #2b1b0f 0%, #190f08 100%);
+  border: 1px solid #6e4b27;
+  box-shadow:
+    0 4px 10px rgba(0, 0, 0, 0.6),
+    inset 0 1px 0 rgba(255, 224, 168, 0.18);
+}
+
+.lang-flag-btn {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #bfa074;
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  transition: all 0.14s ease;
+}
+
+.lang-flag-btn:hover {
+  color: #f6e3be;
+  background: rgba(255, 220, 160, 0.08);
+}
+
+.lang-flag-btn.active {
+  color: #261609;
+  background: linear-gradient(180deg, #e0c18e 0%, #c69d63 100%);
+  border-color: #8f6530;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+}
+
+/* Header Auctionator.lua Hover Tooltip */
+.upload-btn-anchor {
+  position: relative;
+  display: inline-flex;
+}
+
+.btn-hover-tooltip {
+  position: absolute;
+  top: calc(100% + 9px);
+  right: 0;
+  z-index: 1100;
+  width: 310px;
+  padding: 11px 13px;
+  border-radius: 6px;
+  background: linear-gradient(165deg, #24160b 0%, #150c06 100%);
+  border: 1.5px solid #c59b57;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.85);
+  color: #f2e2c4;
+  pointer-events: none;
+}
+
+.btn-hover-tooltip strong {
+  display: block;
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-size: 0.84rem;
+  color: #ffd984;
+  margin-bottom: 4px;
+}
+
+.btn-hover-tooltip p {
+  font-size: 0.86rem;
+  line-height: 1.34;
+  color: #dfd0b4;
+}
+
+/* Gate / Dedicated Auctionator.lua Selection Screen */
+.gate-parchment-sheet {
+  min-height: 680px;
+  justify-content: center;
+}
+
+.gate-content {
+  max-width: 820px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.gate-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+}
+
+.gate-crest-img {
+  width: 146px;
+  height: 146px;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 16px rgba(32, 16, 4, 0.55));
+}
+
+.gate-req-badge {
+  font-size: 0.78rem;
+  padding: 3px 10px;
+}
+
+.gate-title {
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: var(--ink-heading);
+  text-shadow: 0 1px 0 rgba(255, 236, 201, 0.55);
+  line-height: 1.18;
+}
+
+.gate-subtitle {
+  max-width: 680px;
+  font-size: 1.04rem;
+  line-height: 1.42;
+  color: var(--ink-muted);
+}
+
+.gate-addon-alert {
+  padding: 12px 16px;
+  border-radius: 6px;
+  background: rgba(138, 30, 22, 0.11);
+  border: 1px solid rgba(138, 30, 22, 0.38);
+  color: var(--ink-heading);
+  margin-bottom: 18px;
+}
+
+.gate-addon-alert strong {
+  display: block;
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-size: 0.96rem;
+  color: #6b1711;
+  margin-bottom: 4px;
+}
+
+.gate-addon-alert p {
+  font-size: 0.96rem;
+  line-height: 1.38;
+}
+
+.gate-central-dropzone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 30px 24px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  border: 2px dashed rgba(92, 55, 20, 0.58);
+  background: radial-gradient(
+    circle at 50% 45%,
+    rgba(250, 232, 198, 0.65) 0%,
+    rgba(228, 196, 146, 0.36) 100%
+  );
+  box-shadow: inset 0 1px 0 rgba(255, 245, 224, 0.6);
+  transition: background 0.16s ease, border-color 0.16s ease, transform 0.14s ease;
+}
+
+.gate-central-dropzone.drag-active {
+  border-color: #1e4d23;
+  background: rgba(36, 94, 42, 0.16);
+  transform: scale(1.01);
+}
+
+.gate-huge-choose-btn {
+  cursor: pointer;
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  padding: 18px 38px;
+  border-radius: 8px;
+  border: 2px solid #d7a64f;
+  background: linear-gradient(180deg, #6e3f16 0%, #3b1e08 100%);
+  color: #fff0cf;
+  box-shadow:
+    0 10px 24px rgba(36, 18, 5, 0.55),
+    inset 0 1px 0 rgba(255, 232, 180, 0.45);
+  transition: transform 0.12s ease, filter 0.15s ease;
+}
+
+.gate-huge-choose-btn:hover:not(:disabled) {
+  filter: brightness(1.14);
+  transform: translateY(-1px);
+}
+
+.gate-huge-choose-btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.gate-choose-sub {
+  margin-top: 10px;
+  font-size: 0.98rem;
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+
+.gate-auto-detected-box {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px dashed rgba(98, 62, 28, 0.35);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #1e4d23;
+}
+
+.gate-error-msg {
+  margin-top: 12px;
+  padding: 8px 12px;
+  border-radius: 5px;
+  background: rgba(138, 30, 22, 0.16);
+  border: 1px solid rgba(138, 30, 22, 0.4);
+  color: #6b1711;
+  font-weight: 700;
+}
+
+.gate-info-card {
+  padding: 14px 16px;
+  border-radius: 6px;
+  background: rgba(242, 219, 181, 0.44);
+  border: 1px solid rgba(102, 65, 30, 0.44);
+  margin-bottom: 14px;
+}
+
+.gate-info-card h3 {
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-size: 0.95rem;
+  color: var(--ink-heading);
+  margin-bottom: 8px;
+}
+
+.gate-path-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.gate-path-code {
+  flex: 1;
+  min-width: 240px;
+  padding: 7px 11px;
+  border-radius: 4px;
+  background: #231409;
+  border: 1px solid #6b4623;
+  color: #f7dfb4;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.86rem;
+  word-break: break-all;
+}
+
+.gate-path-explain {
+  font-size: 0.93rem;
+  color: var(--ink-body);
+  line-height: 1.36;
+}
+
+.gate-scan-warning {
+  padding: 14px 18px;
+  border-radius: 6px;
+  background: rgba(145, 86, 14, 0.16);
+  border: 1.5px solid rgba(125, 72, 10, 0.48);
+  color: var(--ink-heading);
+}
+
+.gate-scan-warning h3 {
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-size: 0.98rem;
+  color: #5e3305;
+  margin-bottom: 6px;
+}
+
+.gate-scan-warning ul {
+  padding-left: 18px;
+  font-size: 0.95rem;
+  line-height: 1.44;
+}
+
+@media (max-width: 960px) {
+  .tome-wrapper {
+    flex-direction: column;
+  }
+  .spellbook-side-tabs {
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding-top: 0;
+    margin-left: 0;
+    margin-bottom: 8px;
+    order: -1;
+  }
+}
+
+.side-tab-btn {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 11px 6px 9px;
+  background: linear-gradient(90deg, #2d1b0e 0%, #3d2513 100%);
+  border: 1px solid #5c3d21;
+  border-left: none;
+  border-radius: 0 7px 7px 0;
+  color: #cfb387;
+  font-family: var(--font-crimson), Georgia, serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  box-shadow: 4px 3px 10px rgba(0, 0, 0, 0.55);
+  transition: transform 0.12s ease, background 0.12s ease, color 0.12s ease;
+  white-space: nowrap;
+}
+
+@media (max-width: 960px) {
+  .side-tab-btn {
+    border-left: 1px solid #5c3d21;
+    border-radius: 6px;
+  }
+}
+
+.side-tab-btn:hover {
+  background: linear-gradient(90deg, #3e2513 0%, #52331a 100%);
+  color: #f6e3be;
+  transform: translateX(2px);
+}
+
+.side-tab-btn.active {
+  background: linear-gradient(90deg, #c7a26f 0%, #d8b888 100%);
+  color: var(--ink-heading);
+  border-color: #6b4622;
+  font-weight: 700;
+  transform: translateX(4px);
+}
+
+.side-tab-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 3px;
+  border: 1px solid #261509;
+  object-fit: cover;
+  background: #170e07;
+}
+
+/* Spellbook Bottom Pagination Footer (Exact Match to Screenshot: "Página 1/2 [◀] [▶]") */
+.spellbook-footer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 24px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(107, 67, 30, 0.32);
+}
+
+.spellbook-footer-note {
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+}
+
+.spellbook-pagination {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+}
+
+.spellbook-page-label {
+  font-family: var(--font-crimson), Georgia, serif;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--ink-heading);
+}
+
+.page-arrow-btn {
+  cursor: pointer;
+  width: 30px;
+  height: 30px;
+  border-radius: 4px;
+  border: 2px solid #4d3319;
+  background: linear-gradient(180deg, #4b321a 0%, #26180b 100%);
+  color: #e8be58;
+  font-size: 0.85rem;
+  display: grid;
+  place-items: center;
+  box-shadow:
+    0 2px 4px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 224, 166, 0.25);
+  transition: filter 0.12s ease;
+}
+
+.page-arrow-btn:hover:not(:disabled) {
+  filter: brightness(1.22);
+}
+
+.page-arrow-btn:disabled {
+  opacity: 0.38;
+  color: #8c7355;
+  cursor: default;
+}
+
+/* Floating Rich Parchment Tooltip */
+.parchment-tooltip-backdrop {
+  position: fixed;
+  z-index: 1000;
+  pointer-events: none;
+  width: min(430px, calc(100vw - 28px));
+  background: linear-gradient(165deg, #24160b 0%, #170e07 100%);
+  border: 2px solid #b58c47;
+  border-radius: 7px;
+  padding: 14px 16px;
+  color: #f2e2c4;
+  box-shadow:
+    0 18px 42px rgba(0, 0, 0, 0.85),
+    inset 0 1px 0 rgba(255, 228, 173, 0.28);
+  font-size: 0.92rem;
+  line-height: 1.36;
+}
+
+.tt-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 8px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid rgba(197, 155, 87, 0.32);
+}
+
+.tt-title {
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #ffd984;
+}
+
+.tt-sub {
+  font-size: 0.82rem;
+  color: #c4a678;
+}
+
+.tt-section {
+  margin-top: 8px;
+  padding-top: 7px;
+  border-top: 1px dashed rgba(197, 155, 87, 0.22);
+}
+
+.tt-section-title {
+  font-family: var(--font-cinzel), Georgia, serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #d9a959;
+  margin-bottom: 4px;
+}
+
+.tt-diag-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  margin-bottom: 4px;
+}
+
+.tt-highlight-good {
+  color: #7ee087;
+  font-weight: 600;
+}
+
+.tt-highlight-warn {
+  color: #f5b95b;
+  font-weight: 600;
+}
+
+.tt-highlight-danger {
+  color: #f27c73;
+  font-weight: 600;
+}
+
+/* Profession Overview Ranking Grid */
+.prof-overview-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+@media (max-width: 900px) {
+  .prof-overview-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.prof-verdict-row {
+  min-width: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 6px;
+  background: rgba(242, 219, 181, 0.34);
+  border: 1px solid rgba(102, 65, 29, 0.38);
+  cursor: pointer;
+  transition: background 0.14s ease, border-color 0.14s ease;
+}
+
+.prof-verdict-row:hover {
+  background: rgba(248, 229, 196, 0.65);
+  border-color: rgba(89, 53, 18, 0.72);
+}
