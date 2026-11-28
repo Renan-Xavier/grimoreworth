@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T16:54:15.590530+00:00",
+  "generatedAt": "2026-11-28T03:56:07.775438+00:00",
   "gameBuild": "WoW Forever 1.60.1",
   "professions": [
     {
@@ -1008,9 +1008,9 @@
       ]
     },
     {
-      "itemId": 3357,
-      "namePt": "Raiz-da-vida",
-      "nameEn": "Liferoot",
+      "itemId": 3369,
+      "namePt": "Musgo de Tumba",
+      "nameEn": "Grave Moss",
       "icon": "inv_misc_dust_02",
       "quality": 1,
       "professionId": "herbalism",
@@ -1030,8 +1030,8 @@
       "bestSources": [
         {
           "type": "herb_node",
-          "targetId": 3357,
-          "namePt": "Raiz-da-vida",
+          "targetId": 3369,
+          "namePt": "Musgo de Tumba",
           "nameEn": "Grave Moss",
           "zoneId": 1443,
           "zoneNamePt": "Desolação",
@@ -1048,8 +1048,8 @@
         },
         {
           "type": "herb_node",
-          "targetId": 3357,
-          "namePt": "Raiz-da-vida",
+          "targetId": 3369,
+          "namePt": "Musgo de Tumba",
           "nameEn": "Grave Moss",
           "zoneId": 1431,
           "zoneNamePt": "Floresta do Crepúsculo",
@@ -1066,8 +1066,8 @@
         },
         {
           "type": "herb_node",
-          "targetId": 3357,
-          "namePt": "Raiz-da-vida",
+          "targetId": 3369,
+          "namePt": "Musgo de Tumba",
           "nameEn": "Grave Moss",
           "zoneId": 2652,
           "zoneNamePt": "Shen'dralas",
@@ -1084,8 +1084,8 @@
         },
         {
           "type": "herb_node",
-          "targetId": 3357,
-          "namePt": "Raiz-da-vida",
+          "targetId": 3369,
+          "namePt": "Musgo de Tumba",
           "nameEn": "Grave Moss",
           "zoneId": 1413,
           "zoneNamePt": "Sertões (The Barrens)",
@@ -1198,9 +1198,9 @@
       ]
     },
     {
-      "itemId": 3358,
-      "namePt": "Bigode-de-hadggar",
-      "nameEn": "Khadgar's Whisker",
+      "itemId": 3357,
+      "namePt": "Raiz-da-vida",
+      "nameEn": "Liferoot",
       "icon": "inv_misc_root_02",
       "quality": 1,
       "professionId": "herbalism",
@@ -1220,8 +1220,8 @@
       "bestSources": [
         {
           "type": "herb_node",
-          "targetId": 3358,
-          "namePt": "Bigode-de-hadggar",
+          "targetId": 3357,
+          "namePt": "Raiz-da-vida",
           "nameEn": "Liferoot",
           "zoneId": 1434,
           "zoneNamePt": "Selva do Espinhaço (STV)",
@@ -1238,8 +1238,8 @@
         },
         {
           "type": "herb_node",
-          "targetId": 3358,
-          "namePt": "Bigode-de-hadggar",
+          "targetId": 3357,
+          "namePt": "Raiz-da-vida",
           "nameEn": "Liferoot",
           "zoneId": 1437,
           "zoneNamePt": "Pantanal (Wetlands)",
@@ -1256,8 +1256,8 @@
         },
         {
           "type": "herb_node",
-          "targetId": 3358,
-          "namePt": "Bigode-de-hadggar",
+          "targetId": 3357,
+          "namePt": "Raiz-da-vida",
           "nameEn": "Liferoot",
           "zoneId": 2548,
           "zoneNamePt": "Campinas do Rio (Riverglades)",
@@ -1274,8 +1274,8 @@
         },
         {
           "type": "herb_node",
-          "targetId": 3358,
-          "namePt": "Bigode-de-hadggar",
+          "targetId": 3357,
+          "namePt": "Raiz-da-vida",
           "nameEn": "Liferoot",
           "zoneId": 1445,
           "zoneNamePt": "Pântano Vadeoso",
@@ -1484,9 +1484,9 @@
       ]
     },
     {
-      "itemId": 3359,
-      "namePt": "Martin Thunder3.1.2",
-      "nameEn": "Martin Thunder3.1.2",
+      "itemId": 3358,
+      "namePt": "Bigode-de-hadggar",
+      "nameEn": "Khadgar's Whisker",
       "icon": "inv_misc_herb_08",
       "quality": 1,
       "professionId": "herbalism",
@@ -1506,8 +1506,8 @@
       "bestSources": [
         {
           "type": "herb_node",
-          "targetId": 3359,
-          "namePt": "Martin Thunder3.1.2",
+          "targetId": 3358,
+          "namePt": "Bigode-de-hadggar",
           "nameEn": "Khadgar's Whisker",
           "zoneId": 1434,
           "zoneNamePt": "Selva do Espinhaço (STV)",
@@ -1524,8 +1524,8 @@
         },
         {
           "type": "herb_node",
-          "targetId": 3359,
-          "namePt": "Martin Thunder3.1.2",
+          "targetId": 3358,
+          "namePt": "Bigode-de-hadggar",
           "nameEn": "Khadgar's Whisker",
           "zoneId": 1417,
           "zoneNamePt": "Planalto Arathi",
@@ -1542,8 +1542,8 @@
         },
         {
           "type": "herb_node",
-          "targetId": 3359,
-          "namePt": "Martin Thunder3.1.2",
+          "targetId": 3358,
+          "namePt": "Bigode-de-hadggar",
           "nameEn": "Khadgar's Whisker",
           "zoneId": 1444,
           "zoneNamePt": "Feralas",
@@ -1560,8 +1560,8 @@
         },
         {
           "type": "herb_node",
-          "targetId": 3359,
-          "namePt": "Martin Thunder3.1.2",
+          "targetId": 3358,
+          "namePt": "Bigode-de-hadggar",
           "nameEn": "Khadgar's Whisker",
           "zoneId": 2548,
           "zoneNamePt": "Campinas do Rio (Riverglades)",
@@ -1651,6 +1651,49 @@
           "spawnCount": 8,
           "spreadScore": 2.45,
           "coordsHint": "40, 9",
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
+      "itemId": 8153,
+      "namePt": "Vinha Selvagem",
+      "nameEn": "Wildvine",
+      "icon": "inv_misc_herb_03",
+      "quality": 1,
+      "professionId": "herbalism",
+      "usedByProfessions": [
+        "tailoring",
+        "leatherworking",
+        "alchemy"
+      ],
+      "requiredSkill": 210,
+      "recommendedCharLevel": 38,
+      "vendorSellCopper": 250,
+      "isDirectGather": true,
+      "rarity": "uncommon",
+      "routeQuality": "compact",
+      "baseCompetition": "medium",
+      "rarityNotePt": "Drop direto de Trolls nv 35-48 (Selva do Espinhaço / Terras Agrestes) e proc ao colher Lótus Roxo — super valorizado para set Tecido Onírico (Dreamweave)!",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Movimento moderado de jogadores na zona; bom equilíbrio entre paz e lucro.",
+      "bestSources": [
+        {
+          "type": "monster_drop",
+          "targetId": 2639,
+          "namePt": "Arremessador Ramatorpe",
+          "nameEn": "Vilebranch Axe Thrower",
+          "zoneId": 1425,
+          "zoneNamePt": "Terras Agrestes (Hinterlands)",
+          "zoneNameEn": "The Hinterlands",
+          "minLevel": 45,
+          "maxLevel": 46,
+          "requiredSkill": 210,
+          "yieldPerAction": 0.097,
+          "actionsPerHour": 110.0,
+          "spawnCount": 4,
+          "spreadScore": 2.98,
+          "coordsHint": "44, 67",
           "factionHint": "Both"
         }
       ]
@@ -3475,6 +3518,161 @@
       ]
     },
     {
+      "itemId": 4278,
+      "namePt": "Minério de Pedra-sangrenta Inferior",
+      "nameEn": "Lesser Bloodstone Ore",
+      "icon": "inv_ore_thorium_01",
+      "quality": 1,
+      "professionId": "mining",
+      "usedByProfessions": [
+        "blacksmithing"
+      ],
+      "requiredSkill": 75,
+      "recommendedCharLevel": 31,
+      "vendorSellCopper": 50,
+      "isDirectGather": true,
+      "rarity": "uncommon",
+      "routeQuality": "spread",
+      "baseCompetition": "medium",
+      "rarityNotePt": "Veio exclusivo de Planalto Arathi (caverna Drywhisker) — muito comprado na AH para missão de Angra do Butim!",
+      "routeNotePt": "Rota espalhada: pontos distantes ou em cavernas; menos eficiente se for buscar só esse item.",
+      "competitionNotePt": "Movimento moderado de jogadores na zona; bom equilíbrio entre paz e lucro.",
+      "bestSources": [
+        {
+          "type": "ore_vein",
+          "targetId": 4278,
+          "namePt": "Minério de Pedra-sangrenta Inferior",
+          "nameEn": "Lesser Bloodstone Deposit",
+          "zoneId": 1417,
+          "zoneNamePt": "Planalto Arathi",
+          "zoneNameEn": "Arathi Highlands",
+          "minLevel": 30,
+          "maxLevel": 40,
+          "requiredSkill": 75,
+          "yieldPerAction": 2.4,
+          "actionsPerHour": 12.0,
+          "spawnCount": 8,
+          "spreadScore": 1.62,
+          "coordsHint": "84, 35",
+          "factionHint": "Both"
+        },
+        {
+          "type": "ore_vein",
+          "targetId": 4278,
+          "namePt": "Minério de Pedra-sangrenta Inferior",
+          "nameEn": "Lesser Bloodstone Deposit",
+          "zoneId": 1425,
+          "zoneNamePt": "Terras Agrestes (Hinterlands)",
+          "zoneNameEn": "The Hinterlands",
+          "minLevel": 40,
+          "maxLevel": 50,
+          "requiredSkill": 75,
+          "yieldPerAction": 2.4,
+          "actionsPerHour": 12.0,
+          "spawnCount": 1,
+          "spreadScore": 25.0,
+          "coordsHint": "61, 90",
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
+      "itemId": 1529,
+      "namePt": "Jade",
+      "nameEn": "Jade",
+      "icon": "inv_misc_gem_emerald_02",
+      "quality": 2,
+      "professionId": "mining",
+      "usedByProfessions": [
+        "blacksmithing",
+        "engineering"
+      ],
+      "requiredSkill": 125,
+      "recommendedCharLevel": 32,
+      "vendorSellCopper": 700,
+      "isDirectGather": true,
+      "rarity": "rare",
+      "routeQuality": "compact",
+      "baseCompetition": "medium",
+      "rarityNotePt": "Gema extraída ao minerar Depósitos de Ferro e Mithril — usada em Ferraria e Engenharia.",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Movimento moderado de jogadores na zona; bom equilíbrio entre paz e lucro.",
+      "bestSources": [
+        {
+          "type": "ore_vein",
+          "targetId": 1529,
+          "namePt": "Jade",
+          "nameEn": "Iron Deposit",
+          "zoneId": 1417,
+          "zoneNamePt": "Planalto Arathi",
+          "zoneNameEn": "Arathi Highlands",
+          "minLevel": 30,
+          "maxLevel": 40,
+          "requiredSkill": 125,
+          "yieldPerAction": 0.09,
+          "actionsPerHour": 24.0,
+          "spawnCount": 194,
+          "spreadScore": 4.02,
+          "coordsHint": "17, 53",
+          "factionHint": "Both"
+        },
+        {
+          "type": "ore_vein",
+          "targetId": 1529,
+          "namePt": "Jade",
+          "nameEn": "Iron Deposit",
+          "zoneId": 1434,
+          "zoneNamePt": "Selva do Espinhaço (STV)",
+          "zoneNameEn": "Stranglethorn Vale",
+          "minLevel": 30,
+          "maxLevel": 45,
+          "requiredSkill": 125,
+          "yieldPerAction": 0.09,
+          "actionsPerHour": 24.0,
+          "spawnCount": 147,
+          "spreadScore": 2.44,
+          "coordsHint": "25, 55",
+          "factionHint": "Both"
+        },
+        {
+          "type": "ore_vein",
+          "targetId": 1529,
+          "namePt": "Jade",
+          "nameEn": "Iron Deposit",
+          "zoneId": 1443,
+          "zoneNamePt": "Desolação",
+          "zoneNameEn": "Desolace",
+          "minLevel": 30,
+          "maxLevel": 40,
+          "requiredSkill": 125,
+          "yieldPerAction": 0.09,
+          "actionsPerHour": 24.0,
+          "spawnCount": 123,
+          "spreadScore": 3.88,
+          "coordsHint": "28, 84",
+          "factionHint": "Both"
+        },
+        {
+          "type": "ore_vein",
+          "targetId": 1529,
+          "namePt": "Jade",
+          "nameEn": "Iron Deposit",
+          "zoneId": 2548,
+          "zoneNamePt": "Campinas do Rio (Riverglades)",
+          "zoneNameEn": "Riverglades",
+          "minLevel": 20,
+          "maxLevel": 35,
+          "requiredSkill": 125,
+          "yieldPerAction": 0.09,
+          "actionsPerHour": 24.0,
+          "spawnCount": 122,
+          "spreadScore": 3.78,
+          "coordsHint": "29, 35",
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
       "itemId": 2776,
       "namePt": "Minério de Ouro",
       "nameEn": "Gold Ore",
@@ -3566,6 +3764,102 @@
           "spawnCount": 115,
           "spreadScore": 4.83,
           "coordsHint": "6, 81",
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
+      "itemId": 3864,
+      "namePt": "Citrino",
+      "nameEn": "Citrine",
+      "icon": "inv_misc_gem_opal_01",
+      "quality": 2,
+      "professionId": "mining",
+      "usedByProfessions": [
+        "blacksmithing",
+        "engineering"
+      ],
+      "requiredSkill": 175,
+      "recommendedCharLevel": 36,
+      "vendorSellCopper": 800,
+      "isDirectGather": true,
+      "rarity": "rare",
+      "routeQuality": "compact",
+      "baseCompetition": "medium",
+      "rarityNotePt": "Gema obtida ao minerar Ferro e Mithril — procurada para miras e peças de Ferraria.",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Movimento moderado de jogadores na zona; bom equilíbrio entre paz e lucro.",
+      "bestSources": [
+        {
+          "type": "ore_vein",
+          "targetId": 3864,
+          "namePt": "Citrino",
+          "nameEn": "Mithril Deposit",
+          "zoneId": 1417,
+          "zoneNamePt": "Planalto Arathi",
+          "zoneNameEn": "Arathi Highlands",
+          "minLevel": 30,
+          "maxLevel": 40,
+          "requiredSkill": 175,
+          "yieldPerAction": 0.09,
+          "actionsPerHour": 24.0,
+          "spawnCount": 181,
+          "spreadScore": 3.98,
+          "coordsHint": "17, 53",
+          "factionHint": "Both"
+        },
+        {
+          "type": "ore_vein",
+          "targetId": 3864,
+          "namePt": "Citrino",
+          "nameEn": "Mithril Deposit",
+          "zoneId": 1434,
+          "zoneNamePt": "Selva do Espinhaço (STV)",
+          "zoneNameEn": "Stranglethorn Vale",
+          "minLevel": 30,
+          "maxLevel": 45,
+          "requiredSkill": 175,
+          "yieldPerAction": 0.09,
+          "actionsPerHour": 24.0,
+          "spawnCount": 138,
+          "spreadScore": 2.35,
+          "coordsHint": "25, 52",
+          "factionHint": "Both"
+        },
+        {
+          "type": "ore_vein",
+          "targetId": 3864,
+          "namePt": "Citrino",
+          "nameEn": "Mithril Deposit",
+          "zoneId": 1428,
+          "zoneNamePt": "Estepes Ardentes",
+          "zoneNameEn": "Burning Steppes",
+          "minLevel": 50,
+          "maxLevel": 58,
+          "requiredSkill": 175,
+          "yieldPerAction": 0.09,
+          "actionsPerHour": 24.0,
+          "spawnCount": 124,
+          "spreadScore": 3.97,
+          "coordsHint": "12, 31",
+          "factionHint": "Both"
+        },
+        {
+          "type": "ore_vein",
+          "targetId": 3864,
+          "namePt": "Citrino",
+          "nameEn": "Mithril Deposit",
+          "zoneId": 1418,
+          "zoneNamePt": "Ermos (Badlands)",
+          "zoneNameEn": "Badlands",
+          "minLevel": 35,
+          "maxLevel": 45,
+          "requiredSkill": 175,
+          "yieldPerAction": 0.09,
+          "actionsPerHour": 24.0,
+          "spawnCount": 119,
+          "spreadScore": 4.65,
+          "coordsHint": "4, 80",
           "factionHint": "Both"
         }
       ]
@@ -3763,6 +4057,103 @@
       ]
     },
     {
+      "itemId": 7909,
+      "namePt": "Água-marinha",
+      "nameEn": "Aquamarine",
+      "icon": "inv_misc_gem_crystal_02",
+      "quality": 2,
+      "professionId": "mining",
+      "usedByProfessions": [
+        "blacksmithing",
+        "engineering",
+        "enchanting"
+      ],
+      "requiredSkill": 175,
+      "recommendedCharLevel": 40,
+      "vendorSellCopper": 1000,
+      "isDirectGather": true,
+      "rarity": "rare",
+      "routeQuality": "compact",
+      "baseCompetition": "medium",
+      "rarityNotePt": "Gema valiosa de Depósitos de Mithril — ingrediente chave da Mira Mortal e equipamentos nv 40!",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Movimento moderado de jogadores na zona; bom equilíbrio entre paz e lucro.",
+      "bestSources": [
+        {
+          "type": "ore_vein",
+          "targetId": 7909,
+          "namePt": "Água-marinha",
+          "nameEn": "Mithril Deposit",
+          "zoneId": 1417,
+          "zoneNamePt": "Planalto Arathi",
+          "zoneNameEn": "Arathi Highlands",
+          "minLevel": 30,
+          "maxLevel": 40,
+          "requiredSkill": 175,
+          "yieldPerAction": 0.08,
+          "actionsPerHour": 24.0,
+          "spawnCount": 181,
+          "spreadScore": 3.98,
+          "coordsHint": "17, 53",
+          "factionHint": "Both"
+        },
+        {
+          "type": "ore_vein",
+          "targetId": 7909,
+          "namePt": "Água-marinha",
+          "nameEn": "Mithril Deposit",
+          "zoneId": 1434,
+          "zoneNamePt": "Selva do Espinhaço (STV)",
+          "zoneNameEn": "Stranglethorn Vale",
+          "minLevel": 30,
+          "maxLevel": 45,
+          "requiredSkill": 175,
+          "yieldPerAction": 0.08,
+          "actionsPerHour": 24.0,
+          "spawnCount": 138,
+          "spreadScore": 2.35,
+          "coordsHint": "25, 52",
+          "factionHint": "Both"
+        },
+        {
+          "type": "ore_vein",
+          "targetId": 7909,
+          "namePt": "Água-marinha",
+          "nameEn": "Mithril Deposit",
+          "zoneId": 1428,
+          "zoneNamePt": "Estepes Ardentes",
+          "zoneNameEn": "Burning Steppes",
+          "minLevel": 50,
+          "maxLevel": 58,
+          "requiredSkill": 175,
+          "yieldPerAction": 0.08,
+          "actionsPerHour": 24.0,
+          "spawnCount": 124,
+          "spreadScore": 3.97,
+          "coordsHint": "12, 31",
+          "factionHint": "Both"
+        },
+        {
+          "type": "ore_vein",
+          "targetId": 7909,
+          "namePt": "Água-marinha",
+          "nameEn": "Mithril Deposit",
+          "zoneId": 1418,
+          "zoneNamePt": "Ermos (Badlands)",
+          "zoneNameEn": "Badlands",
+          "minLevel": 35,
+          "maxLevel": 45,
+          "requiredSkill": 175,
+          "yieldPerAction": 0.08,
+          "actionsPerHour": 24.0,
+          "spawnCount": 119,
+          "spreadScore": 4.65,
+          "coordsHint": "4, 80",
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
       "itemId": 7911,
       "namePt": "Minério de Veraprata",
       "nameEn": "Truesilver Ore",
@@ -3850,6 +4241,102 @@
           "maxLevel": 50,
           "requiredSkill": 230,
           "yieldPerAction": 2.0,
+          "actionsPerHour": 24.0,
+          "spawnCount": 83,
+          "spreadScore": 3.27,
+          "coordsHint": "21, 59",
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
+      "itemId": 7910,
+      "namePt": "Rubi-estrela",
+      "nameEn": "Star Ruby",
+      "icon": "inv_misc_gem_ruby_02",
+      "quality": 2,
+      "professionId": "mining",
+      "usedByProfessions": [
+        "blacksmithing",
+        "engineering"
+      ],
+      "requiredSkill": 230,
+      "recommendedCharLevel": 46,
+      "vendorSellCopper": 1500,
+      "isDirectGather": true,
+      "rarity": "rare",
+      "routeQuality": "compact",
+      "baseCompetition": "medium",
+      "rarityNotePt": "Gema rara de Mithril/Veraprata/Tório — usada na Mira de Francoatirador e armaduras nv 45+.",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Movimento moderado de jogadores na zona; bom equilíbrio entre paz e lucro.",
+      "bestSources": [
+        {
+          "type": "ore_vein",
+          "targetId": 7910,
+          "namePt": "Rubi-estrela",
+          "nameEn": "Truesilver Deposit",
+          "zoneId": 1417,
+          "zoneNamePt": "Planalto Arathi",
+          "zoneNameEn": "Arathi Highlands",
+          "minLevel": 30,
+          "maxLevel": 40,
+          "requiredSkill": 230,
+          "yieldPerAction": 0.08,
+          "actionsPerHour": 24.0,
+          "spawnCount": 179,
+          "spreadScore": 4.0,
+          "coordsHint": "17, 53",
+          "factionHint": "Both"
+        },
+        {
+          "type": "ore_vein",
+          "targetId": 7910,
+          "namePt": "Rubi-estrela",
+          "nameEn": "Truesilver Deposit",
+          "zoneId": 1428,
+          "zoneNamePt": "Estepes Ardentes",
+          "zoneNameEn": "Burning Steppes",
+          "minLevel": 50,
+          "maxLevel": 58,
+          "requiredSkill": 230,
+          "yieldPerAction": 0.08,
+          "actionsPerHour": 24.0,
+          "spawnCount": 123,
+          "spreadScore": 4.02,
+          "coordsHint": "12, 31",
+          "factionHint": "Both"
+        },
+        {
+          "type": "ore_vein",
+          "targetId": 7910,
+          "namePt": "Rubi-estrela",
+          "nameEn": "Truesilver Deposit",
+          "zoneId": 1418,
+          "zoneNamePt": "Ermos (Badlands)",
+          "zoneNameEn": "Badlands",
+          "minLevel": 35,
+          "maxLevel": 45,
+          "requiredSkill": 230,
+          "yieldPerAction": 0.08,
+          "actionsPerHour": 24.0,
+          "spawnCount": 105,
+          "spreadScore": 4.44,
+          "coordsHint": "6, 53",
+          "factionHint": "Both"
+        },
+        {
+          "type": "ore_vein",
+          "targetId": 7910,
+          "namePt": "Rubi-estrela",
+          "nameEn": "Truesilver Deposit",
+          "zoneId": 1425,
+          "zoneNamePt": "Terras Agrestes (Hinterlands)",
+          "zoneNameEn": "The Hinterlands",
+          "minLevel": 40,
+          "maxLevel": 50,
+          "requiredSkill": 230,
+          "yieldPerAction": 0.08,
           "actionsPerHour": 24.0,
           "spawnCount": 83,
           "spreadScore": 3.27,
@@ -4764,6 +5251,65 @@
       ]
     },
     {
+      "itemId": 4461,
+      "namePt": "Pelego de Raptor",
+      "nameEn": "Raptor Hide",
+      "icon": "inv_misc_pelt_01",
+      "quality": 1,
+      "professionId": "skinning",
+      "usedByProfessions": [
+        "leatherworking"
+      ],
+      "requiredSkill": 150,
+      "recommendedCharLevel": 33,
+      "vendorSellCopper": 300,
+      "isDirectGather": true,
+      "rarity": "uncommon",
+      "routeQuality": "compact",
+      "baseCompetition": "high",
+      "rarityNotePt": "Drop bônus de Raptores (Planalto Arathi, Selva do Espinhaço, Pântano Vadeoso) enquanto você já os esfola para Couro Pesado!",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Zona visada por coletores em horários de pico — prefira camadas/horários alternativos.",
+      "bestSources": [
+        {
+          "type": "monster_drop",
+          "targetId": 687,
+          "namePt": "Espreitador da Selva",
+          "nameEn": "Jungle Stalker",
+          "zoneId": 1434,
+          "zoneNamePt": "Selva do Espinhaço (STV)",
+          "zoneNameEn": "Stranglethorn Vale",
+          "minLevel": 40,
+          "maxLevel": 41,
+          "requiredSkill": 150,
+          "yieldPerAction": 0.76,
+          "actionsPerHour": 110.0,
+          "spawnCount": 4,
+          "spreadScore": 4.42,
+          "coordsHint": "30, 44",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_drop",
+          "targetId": 4351,
+          "namePt": "Raptor Dinossangue",
+          "nameEn": "Bloodfen Raptor",
+          "zoneId": 1445,
+          "zoneNamePt": "Pântano Vadeoso",
+          "zoneNameEn": "Dustwallow Marsh",
+          "minLevel": 35,
+          "maxLevel": 36,
+          "requiredSkill": 150,
+          "yieldPerAction": 0.84,
+          "actionsPerHour": 110.0,
+          "spawnCount": 3,
+          "spreadScore": 3.37,
+          "coordsHint": "48, 19",
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
       "itemId": 4235,
       "namePt": "Pelego Pesado",
       "nameEn": "Heavy Hide",
@@ -4836,6 +5382,278 @@
           "spawnCount": 8,
           "spreadScore": 25.0,
           "coordsHint": "33, 18",
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
+      "itemId": 7392,
+      "namePt": "Escama de Dragonete Verde",
+      "nameEn": "Green Whelp Scale",
+      "icon": "inv_misc_monsterscales_03",
+      "quality": 1,
+      "professionId": "skinning",
+      "usedByProfessions": [
+        "leatherworking"
+      ],
+      "requiredSkill": 170,
+      "recommendedCharLevel": 35,
+      "vendorSellCopper": 250,
+      "isDirectGather": true,
+      "rarity": "uncommon",
+      "routeQuality": "compact",
+      "baseCompetition": "low",
+      "rarityNotePt": "Esfolado de Dragonetes Verdes no Pântano das Mágoas — base da famosa Armadura de Dragonete Verde!",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Baixa concorrência de outros jogadores — farm tranquilo e previsível.",
+      "bestSources": [
+        {
+          "type": "monster_skin",
+          "targetId": 740,
+          "namePt": "Dragonete Adolescente",
+          "nameEn": "Adolescent Whelp",
+          "zoneId": 1435,
+          "zoneNamePt": "Pântano das Mágoas",
+          "zoneNameEn": "Swamp of Sorrows",
+          "minLevel": 34,
+          "maxLevel": 35,
+          "requiredSkill": 170,
+          "yieldPerAction": 0.28,
+          "actionsPerHour": 115.0,
+          "spawnCount": 8,
+          "spreadScore": 3.28,
+          "coordsHint": "14, 60",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_skin",
+          "targetId": 743,
+          "namePt": "Draconoide Andassonho",
+          "nameEn": "Wyrmkin Dreamwalker",
+          "zoneId": 1435,
+          "zoneNamePt": "Pântano das Mágoas",
+          "zoneNameEn": "Swamp of Sorrows",
+          "minLevel": 42,
+          "maxLevel": 43,
+          "requiredSkill": 170,
+          "yieldPerAction": 0.28,
+          "actionsPerHour": 115.0,
+          "spawnCount": 8,
+          "spreadScore": 4.51,
+          "coordsHint": "60, 57",
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
+      "itemId": 7286,
+      "namePt": "Escama de Dragonete Negro",
+      "nameEn": "Black Whelp Scale",
+      "icon": "inv_misc_monsterscales_03",
+      "quality": 1,
+      "professionId": "skinning",
+      "usedByProfessions": [
+        "leatherworking"
+      ],
+      "requiredSkill": 185,
+      "recommendedCharLevel": 40,
+      "vendorSellCopper": 250,
+      "isDirectGather": true,
+      "rarity": "uncommon",
+      "routeQuality": "compact",
+      "baseCompetition": "low",
+      "rarityNotePt": "Esfolado de Dragonetes Escaldantes nos Ermos (Badlands) e Pântano Vadeoso + drop simultâneo de Bolsa de Chamas Pequena!",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Baixa concorrência de outros jogadores — farm tranquilo e previsível.",
+      "bestSources": [
+        {
+          "type": "monster_skin",
+          "targetId": 2725,
+          "namePt": "Dragonete Escaldante",
+          "nameEn": "Scalding Whelp",
+          "zoneId": 1418,
+          "zoneNamePt": "Ermos (Badlands)",
+          "zoneNameEn": "Badlands",
+          "minLevel": 41,
+          "maxLevel": 43,
+          "requiredSkill": 185,
+          "yieldPerAction": 0.25,
+          "actionsPerHour": 115.0,
+          "spawnCount": 8,
+          "spreadScore": 5.95,
+          "coordsHint": "82, 32",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_skin",
+          "targetId": 4324,
+          "namePt": "Dragonete Carbonizante",
+          "nameEn": "Searing Whelp",
+          "zoneId": 1445,
+          "zoneNamePt": "Pântano Vadeoso",
+          "zoneNameEn": "Dustwallow Marsh",
+          "minLevel": 42,
+          "maxLevel": 43,
+          "requiredSkill": 185,
+          "yieldPerAction": 0.25,
+          "actionsPerHour": 115.0,
+          "spawnCount": 8,
+          "spreadScore": 5.93,
+          "coordsHint": "44, 68",
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
+      "itemId": 8154,
+      "namePt": "Escama de Escorpídeo",
+      "nameEn": "Scorpid Scale",
+      "icon": "inv_misc_monsterscales_02",
+      "quality": 1,
+      "professionId": "skinning",
+      "usedByProfessions": [
+        "leatherworking"
+      ],
+      "requiredSkill": 200,
+      "recommendedCharLevel": 41,
+      "vendorSellCopper": 250,
+      "isDirectGather": true,
+      "rarity": "uncommon",
+      "routeQuality": "compact",
+      "baseCompetition": "low",
+      "rarityNotePt": "Frequência moderada — aparece regularmente na rota ou como proc secundário.",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Baixa concorrência de outros jogadores — farm tranquilo e previsível.",
+      "bestSources": [
+        {
+          "type": "monster_skin",
+          "targetId": 5422,
+          "namePt": "Caçador Escorpídeo",
+          "nameEn": "Scorpid Hunter",
+          "zoneId": 1446,
+          "zoneNamePt": "Tanaris",
+          "zoneNameEn": "Tanaris",
+          "minLevel": 40,
+          "maxLevel": 41,
+          "requiredSkill": 200,
+          "yieldPerAction": 0.35,
+          "actionsPerHour": 115.0,
+          "spawnCount": 8,
+          "spreadScore": 4.94,
+          "coordsHint": "55, 31",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_skin",
+          "targetId": 5423,
+          "namePt": "Caudaçoite Escorpídeo",
+          "nameEn": "Scorpid Tail Lasher",
+          "zoneId": 1446,
+          "zoneNamePt": "Tanaris",
+          "zoneNameEn": "Tanaris",
+          "minLevel": 42,
+          "maxLevel": 44,
+          "requiredSkill": 200,
+          "yieldPerAction": 0.35,
+          "actionsPerHour": 115.0,
+          "spawnCount": 8,
+          "spreadScore": 6.82,
+          "coordsHint": "35, 21",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_skin",
+          "targetId": 5424,
+          "namePt": "Espretareia Escorpídeo",
+          "nameEn": "Scorpid Dunestalker",
+          "zoneId": 1446,
+          "zoneNamePt": "Tanaris",
+          "zoneNameEn": "Tanaris",
+          "minLevel": 45,
+          "maxLevel": 47,
+          "requiredSkill": 200,
+          "yieldPerAction": 0.35,
+          "actionsPerHour": 115.0,
+          "spawnCount": 8,
+          "spreadScore": 6.56,
+          "coordsHint": "28, 60",
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
+      "itemId": 8165,
+      "namePt": "Escama Gasta de Dragão",
+      "nameEn": "Worn Dragonscale",
+      "icon": "inv_misc_monsterscales_17",
+      "quality": 1,
+      "professionId": "skinning",
+      "usedByProfessions": [
+        "leatherworking"
+      ],
+      "requiredSkill": 205,
+      "recommendedCharLevel": 42,
+      "vendorSellCopper": 375,
+      "isDirectGather": true,
+      "rarity": "uncommon",
+      "routeQuality": "compact",
+      "baseCompetition": "low",
+      "rarityNotePt": "Frequência moderada — aparece regularmente na rota ou como proc secundário.",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Baixa concorrência de outros jogadores — farm tranquilo e previsível.",
+      "bestSources": [
+        {
+          "type": "monster_skin",
+          "targetId": 743,
+          "namePt": "Draconoide Andassonho",
+          "nameEn": "Wyrmkin Dreamwalker",
+          "zoneId": 1435,
+          "zoneNamePt": "Pântano das Mágoas",
+          "zoneNameEn": "Swamp of Sorrows",
+          "minLevel": 42,
+          "maxLevel": 43,
+          "requiredSkill": 205,
+          "yieldPerAction": 0.24,
+          "actionsPerHour": 115.0,
+          "spawnCount": 8,
+          "spreadScore": 4.51,
+          "coordsHint": "60, 57",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_skin",
+          "targetId": 4324,
+          "namePt": "Dragonete Carbonizante",
+          "nameEn": "Searing Whelp",
+          "zoneId": 1445,
+          "zoneNamePt": "Pântano Vadeoso",
+          "zoneNameEn": "Dustwallow Marsh",
+          "minLevel": 42,
+          "maxLevel": 43,
+          "requiredSkill": 205,
+          "yieldPerAction": 0.24,
+          "actionsPerHour": 115.0,
+          "spawnCount": 8,
+          "spreadScore": 5.93,
+          "coordsHint": "44, 68",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_skin",
+          "targetId": 2725,
+          "namePt": "Dragonete Escaldante",
+          "nameEn": "Scalding Whelp",
+          "zoneId": 1418,
+          "zoneNamePt": "Ermos (Badlands)",
+          "zoneNameEn": "Badlands",
+          "minLevel": 41,
+          "maxLevel": 43,
+          "requiredSkill": 205,
+          "yieldPerAction": 0.24,
+          "actionsPerHour": 115.0,
+          "spawnCount": 8,
+          "spreadScore": 5.95,
+          "coordsHint": "82, 32",
           "factionHint": "Both"
         }
       ]
@@ -4938,6 +5756,65 @@
       ]
     },
     {
+      "itemId": 8368,
+      "namePt": "Lupelego Grosso",
+      "nameEn": "Thick Wolfhide",
+      "icon": "inv_misc_pelt_wolf_02",
+      "quality": 1,
+      "professionId": "skinning",
+      "usedByProfessions": [
+        "leatherworking"
+      ],
+      "requiredSkill": 210,
+      "recommendedCharLevel": 43,
+      "vendorSellCopper": 375,
+      "isDirectGather": true,
+      "rarity": "uncommon",
+      "routeQuality": "compact",
+      "baseCompetition": "low",
+      "rarityNotePt": "Frequência moderada — aparece regularmente na rota ou como proc secundário.",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Baixa concorrência de outros jogadores — farm tranquilo e previsível.",
+      "bestSources": [
+        {
+          "type": "monster_skin",
+          "targetId": 2924,
+          "namePt": "Lobo Jubaprata",
+          "nameEn": "Silvermane Wolf",
+          "zoneId": 1425,
+          "zoneNamePt": "Terras Agrestes (Hinterlands)",
+          "zoneNameEn": "The Hinterlands",
+          "minLevel": 43,
+          "maxLevel": 44,
+          "requiredSkill": 210,
+          "yieldPerAction": 0.16,
+          "actionsPerHour": 115.0,
+          "spawnCount": 8,
+          "spreadScore": 5.04,
+          "coordsHint": "34, 54",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_skin",
+          "targetId": 8959,
+          "namePt": "Lobo Patavil",
+          "nameEn": "Felpaw Wolf",
+          "zoneId": 1448,
+          "zoneNamePt": "Selva Maleva (Felwood)",
+          "zoneNameEn": "Felwood",
+          "minLevel": 46,
+          "maxLevel": 48,
+          "requiredSkill": 210,
+          "yieldPerAction": 0.16,
+          "actionsPerHour": 95.0,
+          "spawnCount": 8,
+          "spreadScore": 4.78,
+          "coordsHint": "50, 82",
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
       "itemId": 8169,
       "namePt": "Pelego Grosso",
       "nameEn": "Thick Hide",
@@ -5010,6 +5887,47 @@
           "spawnCount": 8,
           "spreadScore": 7.81,
           "coordsHint": "68, 49",
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
+      "itemId": 15412,
+      "namePt": "Escama de Dragão Verde",
+      "nameEn": "Green Dragonscale",
+      "icon": "inv_misc_monsterscales_11",
+      "quality": 1,
+      "professionId": "skinning",
+      "usedByProfessions": [
+        "leatherworking"
+      ],
+      "requiredSkill": 240,
+      "recommendedCharLevel": 48,
+      "vendorSellCopper": 500,
+      "isDirectGather": true,
+      "rarity": "rare",
+      "routeQuality": "compact",
+      "baseCompetition": "low",
+      "rarityNotePt": "Material raro / poucos pontos de spawn — vale colher junto com outros recursos da mesma zona.",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Baixa concorrência de outros jogadores — farm tranquilo e previsível.",
+      "bestSources": [
+        {
+          "type": "monster_skin",
+          "targetId": 743,
+          "namePt": "Draconoide Andassonho",
+          "nameEn": "Wyrmkin Dreamwalker",
+          "zoneId": 1435,
+          "zoneNamePt": "Pântano das Mágoas",
+          "zoneNameEn": "Swamp of Sorrows",
+          "minLevel": 42,
+          "maxLevel": 43,
+          "requiredSkill": 240,
+          "yieldPerAction": 0.22,
+          "actionsPerHour": 115.0,
+          "spawnCount": 8,
+          "spreadScore": 4.51,
+          "coordsHint": "60, 57",
           "factionHint": "Both"
         }
       ]
@@ -5789,6 +6707,47 @@
       ]
     },
     {
+      "itemId": 8365,
+      "namePt": "Truta Cabeça-de-mithril Crua",
+      "nameEn": "Raw Mithril Head Trout",
+      "icon": "inv_misc_fish_02",
+      "quality": 1,
+      "professionId": "fishing",
+      "usedByProfessions": [
+        "cooking"
+      ],
+      "requiredSkill": 150,
+      "recommendedCharLevel": 32,
+      "vendorSellCopper": 10,
+      "isDirectGather": true,
+      "rarity": "very_rare",
+      "routeQuality": "spread",
+      "baseCompetition": "low",
+      "rarityNotePt": "Raridade extrema — poucos spawns e tempo de renascimento longo; altíssimo valor unitário.",
+      "routeNotePt": "Rota espalhada: pontos distantes ou em cavernas; menos eficiente se for buscar só esse item.",
+      "competitionNotePt": "Baixa concorrência de outros jogadores — farm tranquilo e previsível.",
+      "bestSources": [
+        {
+          "type": "fishing_pool",
+          "targetId": 8365,
+          "namePt": "Cardume (Truta Cabeça-de-mithril Crua)",
+          "nameEn": "School of Fish",
+          "zoneId": 1429,
+          "zoneNamePt": "Floresta de Elwynn",
+          "zoneNameEn": "Elwynn Forest",
+          "minLevel": 1,
+          "maxLevel": 10,
+          "requiredSkill": 150,
+          "yieldPerAction": 0.7,
+          "actionsPerHour": 75,
+          "spawnCount": 1,
+          "spreadScore": 25.0,
+          "coordsHint": "54, 16",
+          "factionHint": "Alliance"
+        }
+      ]
+    },
+    {
       "itemId": 21153,
       "namePt": "Sabichão Maior Cru",
       "nameEn": "Raw Greater Sagefish",
@@ -5862,6 +6821,129 @@
           "spreadScore": 2.03,
           "coordsHint": "71, 43",
           "factionHint": "Horde"
+        }
+      ]
+    },
+    {
+      "itemId": 4603,
+      "namePt": "Rabo-amarelo Mosqueado Cru",
+      "nameEn": "Raw Spotted Yellowtail",
+      "icon": "inv_misc_fish_01",
+      "quality": 1,
+      "professionId": "fishing",
+      "usedByProfessions": [
+        "cooking"
+      ],
+      "requiredSkill": 205,
+      "recommendedCharLevel": 38,
+      "vendorSellCopper": 10,
+      "isDirectGather": true,
+      "rarity": "very_rare",
+      "routeQuality": "spread",
+      "baseCompetition": "low",
+      "rarityNotePt": "Raridade extrema — poucos spawns e tempo de renascimento longo; altíssimo valor unitário.",
+      "routeNotePt": "Rota espalhada: pontos distantes ou em cavernas; menos eficiente se for buscar só esse item.",
+      "competitionNotePt": "Baixa concorrência de outros jogadores — farm tranquilo e previsível.",
+      "bestSources": [
+        {
+          "type": "fishing_pool",
+          "targetId": 4603,
+          "namePt": "Cardume (Rabo-amarelo Mosqueado Cru)",
+          "nameEn": "School of Fish",
+          "zoneId": 1429,
+          "zoneNamePt": "Floresta de Elwynn",
+          "zoneNameEn": "Elwynn Forest",
+          "minLevel": 1,
+          "maxLevel": 10,
+          "requiredSkill": 205,
+          "yieldPerAction": 0.65,
+          "actionsPerHour": 75,
+          "spawnCount": 1,
+          "spreadScore": 25.0,
+          "coordsHint": "54, 16",
+          "factionHint": "Alliance"
+        }
+      ]
+    },
+    {
+      "itemId": 13758,
+      "namePt": "Vermelhão Cru",
+      "nameEn": "Raw Redgill",
+      "icon": "inv_misc_fish_06",
+      "quality": 1,
+      "professionId": "fishing",
+      "usedByProfessions": [
+        "cooking"
+      ],
+      "requiredSkill": 205,
+      "recommendedCharLevel": 40,
+      "vendorSellCopper": 16,
+      "isDirectGather": true,
+      "rarity": "very_rare",
+      "routeQuality": "spread",
+      "baseCompetition": "low",
+      "rarityNotePt": "Raridade extrema — poucos spawns e tempo de renascimento longo; altíssimo valor unitário.",
+      "routeNotePt": "Rota espalhada: pontos distantes ou em cavernas; menos eficiente se for buscar só esse item.",
+      "competitionNotePt": "Baixa concorrência de outros jogadores — farm tranquilo e previsível.",
+      "bestSources": [
+        {
+          "type": "fishing_pool",
+          "targetId": 13758,
+          "namePt": "Cardume (Vermelhão Cru)",
+          "nameEn": "School of Fish",
+          "zoneId": 1429,
+          "zoneNamePt": "Floresta de Elwynn",
+          "zoneNameEn": "Elwynn Forest",
+          "minLevel": 1,
+          "maxLevel": 10,
+          "requiredSkill": 205,
+          "yieldPerAction": 0.6,
+          "actionsPerHour": 75,
+          "spawnCount": 1,
+          "spreadScore": 25.0,
+          "coordsHint": "54, 16",
+          "factionHint": "Alliance"
+        }
+      ]
+    },
+    {
+      "itemId": 13754,
+      "namePt": "Parrudo Lustroso Cru",
+      "nameEn": "Raw Glossy Mightfish",
+      "icon": "inv_misc_monsterhead_03",
+      "quality": 1,
+      "professionId": "fishing",
+      "usedByProfessions": [
+        "cooking"
+      ],
+      "requiredSkill": 225,
+      "recommendedCharLevel": 43,
+      "vendorSellCopper": 20,
+      "isDirectGather": true,
+      "rarity": "uncommon",
+      "routeQuality": "spread",
+      "baseCompetition": "low",
+      "rarityNotePt": "Pescado na costa de Tanaris e Azshara — assa em Filé de Parrudo (+10 Vigor)!",
+      "routeNotePt": "Rota espalhada: pontos distantes ou em cavernas; menos eficiente se for buscar só esse item.",
+      "competitionNotePt": "Baixa concorrência de outros jogadores — farm tranquilo e previsível.",
+      "bestSources": [
+        {
+          "type": "fishing_pool",
+          "targetId": 13754,
+          "namePt": "Cardume (Parrudo Lustroso Cru)",
+          "nameEn": "School of Fish",
+          "zoneId": 1429,
+          "zoneNamePt": "Floresta de Elwynn",
+          "zoneNameEn": "Elwynn Forest",
+          "minLevel": 1,
+          "maxLevel": 10,
+          "requiredSkill": 225,
+          "yieldPerAction": 0.45,
+          "actionsPerHour": 75,
+          "spawnCount": 1,
+          "spreadScore": 25.0,
+          "coordsHint": "54, 16",
+          "factionHint": "Alliance"
         }
       ]
     },
@@ -5957,6 +7039,88 @@
           "spreadScore": 2.47,
           "coordsHint": "49, 46",
           "factionHint": "Both"
+        }
+      ]
+    },
+    {
+      "itemId": 13756,
+      "namePt": "Perca-verão Crua",
+      "nameEn": "Raw Summer Bass",
+      "icon": "inv_misc_fish_03",
+      "quality": 1,
+      "professionId": "fishing",
+      "usedByProfessions": [
+        "cooking"
+      ],
+      "requiredSkill": 240,
+      "recommendedCharLevel": 46,
+      "vendorSellCopper": 20,
+      "isDirectGather": true,
+      "rarity": "uncommon",
+      "routeQuality": "spread",
+      "baseCompetition": "low",
+      "rarityNotePt": "Frequência moderada — aparece regularmente na rota ou como proc secundário.",
+      "routeNotePt": "Rota espalhada: pontos distantes ou em cavernas; menos eficiente se for buscar só esse item.",
+      "competitionNotePt": "Baixa concorrência de outros jogadores — farm tranquilo e previsível.",
+      "bestSources": [
+        {
+          "type": "fishing_pool",
+          "targetId": 13756,
+          "namePt": "Cardume (Perca-verão Crua)",
+          "nameEn": "School of Fish",
+          "zoneId": 1429,
+          "zoneNamePt": "Floresta de Elwynn",
+          "zoneNameEn": "Elwynn Forest",
+          "minLevel": 1,
+          "maxLevel": 10,
+          "requiredSkill": 240,
+          "yieldPerAction": 0.42,
+          "actionsPerHour": 75,
+          "spawnCount": 1,
+          "spreadScore": 25.0,
+          "coordsHint": "54, 16",
+          "factionHint": "Alliance"
+        }
+      ]
+    },
+    {
+      "itemId": 13760,
+      "namePt": "Salmão Helióscamo Cru",
+      "nameEn": "Raw Sunscale Salmon",
+      "icon": "inv_misc_fish_19",
+      "quality": 1,
+      "professionId": "fishing",
+      "usedByProfessions": [
+        "cooking"
+      ],
+      "requiredSkill": 245,
+      "recommendedCharLevel": 47,
+      "vendorSellCopper": 25,
+      "isDirectGather": true,
+      "rarity": "uncommon",
+      "routeQuality": "spread",
+      "baseCompetition": "low",
+      "rarityNotePt": "Pescado durante o dia em Feralas e Cratera Un'Goro — base do Salmão Escama-de-sol Escalfado (+6 Vida/5s)!",
+      "routeNotePt": "Rota espalhada: pontos distantes ou em cavernas; menos eficiente se for buscar só esse item.",
+      "competitionNotePt": "Baixa concorrência de outros jogadores — farm tranquilo e previsível.",
+      "bestSources": [
+        {
+          "type": "fishing_pool",
+          "targetId": 13760,
+          "namePt": "Cardume (Salmão Helióscamo Cru)",
+          "nameEn": "School of Fish",
+          "zoneId": 1429,
+          "zoneNamePt": "Floresta de Elwynn",
+          "zoneNameEn": "Elwynn Forest",
+          "minLevel": 1,
+          "maxLevel": 10,
+          "requiredSkill": 245,
+          "yieldPerAction": 0.48,
+          "actionsPerHour": 75,
+          "spawnCount": 1,
+          "spreadScore": 25.0,
+          "coordsHint": "54, 16",
+          "factionHint": "Alliance"
         }
       ]
     },
@@ -6172,6 +7336,240 @@
       ]
     },
     {
+      "itemId": 1288,
+      "namePt": "Vesícula de Peçonha Grande",
+      "nameEn": "Large Venom Sac",
+      "icon": "inv_misc_organ_04",
+      "quality": 1,
+      "professionId": "first-aid",
+      "usedByProfessions": [
+        "first-aid",
+        "alchemy"
+      ],
+      "requiredSkill": 130,
+      "recommendedCharLevel": 32,
+      "vendorSellCopper": 135,
+      "isDirectGather": true,
+      "rarity": "uncommon",
+      "routeQuality": "compact",
+      "baseCompetition": "medium",
+      "rarityNotePt": "Drop direto de aranhas e escorpídeos nv 28-44 — vira Antiveneno Forte para PvP e masmorras!",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Movimento moderado de jogadores na zona; bom equilíbrio entre paz e lucro.",
+      "bestSources": [
+        {
+          "type": "monster_drop",
+          "targetId": 4139,
+          "namePt": "Terror Escorpídeo",
+          "nameEn": "Scorpid Terror",
+          "zoneId": 1441,
+          "zoneNamePt": "Mil Agulhas",
+          "zoneNameEn": "Thousand Needles",
+          "minLevel": 33,
+          "maxLevel": 34,
+          "requiredSkill": 130,
+          "yieldPerAction": 0.27,
+          "actionsPerHour": 110.0,
+          "spawnCount": 5,
+          "spreadScore": 6.76,
+          "coordsHint": "71, 74",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_drop",
+          "targetId": 4140,
+          "namePt": "Aniquilador Escorpídeo",
+          "nameEn": "Scorpid Reaver",
+          "zoneId": 1441,
+          "zoneNamePt": "Mil Agulhas",
+          "zoneNameEn": "Thousand Needles",
+          "minLevel": 31,
+          "maxLevel": 32,
+          "requiredSkill": 130,
+          "yieldPerAction": 0.133,
+          "actionsPerHour": 110.0,
+          "spawnCount": 5,
+          "spreadScore": 6.31,
+          "coordsHint": "73, 56",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_drop",
+          "targetId": 4696,
+          "namePt": "Escorpachi Estalante",
+          "nameEn": "Scorpashi Snapper",
+          "zoneId": 1443,
+          "zoneNamePt": "Desolação",
+          "zoneNameEn": "Desolace",
+          "minLevel": 30,
+          "maxLevel": 31,
+          "requiredSkill": 130,
+          "yieldPerAction": 0.119,
+          "actionsPerHour": 110.0,
+          "spawnCount": 5,
+          "spreadScore": 14.15,
+          "coordsHint": "50, 6",
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
+      "itemId": 4337,
+      "namePt": "Seda Grossa de Aranha",
+      "nameEn": "Thick Spider's Silk",
+      "icon": "spell_nature_web",
+      "quality": 1,
+      "professionId": "tailoring",
+      "usedByProfessions": [
+        "tailoring",
+        "leatherworking"
+      ],
+      "requiredSkill": 185,
+      "recommendedCharLevel": 38,
+      "vendorSellCopper": 500,
+      "isDirectGather": true,
+      "rarity": "uncommon",
+      "routeQuality": "compact",
+      "baseCompetition": "high",
+      "rarityNotePt": "Frequência moderada — aparece regularmente na rota ou como proc secundário.",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Zona visada por coletores em horários de pico — prefira camadas/horários alternativos.",
+      "bestSources": [
+        {
+          "type": "monster_drop",
+          "targetId": 1824,
+          "namePt": "Tocaieira Pestilenta",
+          "nameEn": "Plague Lurker",
+          "zoneId": 1422,
+          "zoneNamePt": "Terras Pestilentas Ocidentais",
+          "zoneNameEn": "Western Plaguelands",
+          "minLevel": 54,
+          "maxLevel": 55,
+          "requiredSkill": 185,
+          "yieldPerAction": 0.41,
+          "actionsPerHour": 92.0,
+          "spawnCount": 5,
+          "spreadScore": 6.36,
+          "coordsHint": "62, 49",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_drop",
+          "targetId": 8558,
+          "namePt": "Matador da Cripta",
+          "nameEn": "Crypt Slayer",
+          "zoneId": 1423,
+          "zoneNamePt": "Terras Pestilentas Orientais",
+          "zoneNameEn": "Eastern Plaguelands",
+          "minLevel": 58,
+          "maxLevel": 59,
+          "requiredSkill": 185,
+          "yieldPerAction": 0.4,
+          "actionsPerHour": 92.0,
+          "spawnCount": 5,
+          "spreadScore": 13.99,
+          "coordsHint": "34, 41",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_drop",
+          "targetId": 8762,
+          "namePt": "Reclusa Xilaracna",
+          "nameEn": "Timberweb Recluse",
+          "zoneId": 1447,
+          "zoneNamePt": "Azshara",
+          "zoneNameEn": "Azshara",
+          "minLevel": 47,
+          "maxLevel": 48,
+          "requiredSkill": 185,
+          "yieldPerAction": 0.37,
+          "actionsPerHour": 92.0,
+          "spawnCount": 5,
+          "spreadScore": 5.81,
+          "coordsHint": "31, 48",
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
+      "itemId": 10285,
+      "namePt": "Seda Sombria",
+      "nameEn": "Shadow Silk",
+      "icon": "spell_nature_web",
+      "quality": 1,
+      "professionId": "tailoring",
+      "usedByProfessions": [
+        "tailoring",
+        "leatherworking"
+      ],
+      "requiredSkill": 215,
+      "recommendedCharLevel": 39,
+      "vendorSellCopper": 625,
+      "isDirectGather": true,
+      "rarity": "uncommon",
+      "routeQuality": "compact",
+      "baseCompetition": "high",
+      "rarityNotePt": "Drop de aranhas de caverna nv 35-45 (Pântano Vadeoso, Ermos, Garganta Abrasadora) — base do set Umbratrama (Shadoweave)!",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Zona visada por coletores em horários de pico — prefira camadas/horários alternativos.",
+      "bestSources": [
+        {
+          "type": "monster_drop",
+          "targetId": 1821,
+          "namePt": "Tocaieira Carniceira",
+          "nameEn": "Carrion Lurker",
+          "zoneId": 1422,
+          "zoneNamePt": "Terras Pestilentas Ocidentais",
+          "zoneNameEn": "Western Plaguelands",
+          "minLevel": 52,
+          "maxLevel": 53,
+          "requiredSkill": 215,
+          "yieldPerAction": 0.31,
+          "actionsPerHour": 92.0,
+          "spawnCount": 5,
+          "spreadScore": 7.49,
+          "coordsHint": "43, 55",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_drop",
+          "targetId": 1824,
+          "namePt": "Tocaieira Pestilenta",
+          "nameEn": "Plague Lurker",
+          "zoneId": 1422,
+          "zoneNamePt": "Terras Pestilentas Ocidentais",
+          "zoneNameEn": "Western Plaguelands",
+          "minLevel": 54,
+          "maxLevel": 55,
+          "requiredSkill": 215,
+          "yieldPerAction": 0.29,
+          "actionsPerHour": 92.0,
+          "spawnCount": 5,
+          "spreadScore": 6.36,
+          "coordsHint": "62, 49",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_drop",
+          "targetId": 8558,
+          "namePt": "Matador da Cripta",
+          "nameEn": "Crypt Slayer",
+          "zoneId": 1423,
+          "zoneNamePt": "Terras Pestilentas Orientais",
+          "zoneNameEn": "Eastern Plaguelands",
+          "minLevel": 58,
+          "maxLevel": 59,
+          "requiredSkill": 215,
+          "yieldPerAction": 0.29,
+          "actionsPerHour": 92.0,
+          "spawnCount": 5,
+          "spreadScore": 13.99,
+          "coordsHint": "34, 41",
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
       "itemId": 4338,
       "namePt": "Magitrama",
       "nameEn": "Mageweave Cloth",
@@ -6246,6 +7644,65 @@
           "spawnCount": 3,
           "spreadScore": 7.5,
           "coordsHint": "66, 31",
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
+      "itemId": 19441,
+      "namePt": "Vesícula de Peçonha Enorme",
+      "nameEn": "Huge Venom Sac",
+      "icon": "inv_misc_organ_01",
+      "quality": 1,
+      "professionId": "first-aid",
+      "usedByProfessions": [
+        "first-aid"
+      ],
+      "requiredSkill": 250,
+      "recommendedCharLevel": 48,
+      "vendorSellCopper": 250,
+      "isDirectGather": true,
+      "rarity": "uncommon",
+      "routeQuality": "compact",
+      "baseCompetition": "high",
+      "rarityNotePt": "Drop de aranhas/escorpídeos nv 46-55 — base do Antiveneno Poderoso!",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Zona visada por coletores em horários de pico — prefira camadas/horários alternativos.",
+      "bestSources": [
+        {
+          "type": "monster_drop",
+          "targetId": 11737,
+          "namePt": "Esfolador Petraçoite",
+          "nameEn": "Stonelash Flayer",
+          "zoneId": 1451,
+          "zoneNamePt": "Silithus",
+          "zoneNameEn": "Silithus",
+          "minLevel": 57,
+          "maxLevel": 58,
+          "requiredSkill": 250,
+          "yieldPerAction": 0.037,
+          "actionsPerHour": 92.0,
+          "spawnCount": 5,
+          "spreadScore": 5.05,
+          "coordsHint": "20, 77",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_drop",
+          "targetId": 9698,
+          "namePt": "Escorpídeo Cauda-de-fogo",
+          "nameEn": "Firetail Scorpid",
+          "zoneId": 1428,
+          "zoneNamePt": "Estepes Ardentes",
+          "zoneNameEn": "Burning Steppes",
+          "minLevel": 56,
+          "maxLevel": 57,
+          "requiredSkill": 250,
+          "yieldPerAction": 0.043,
+          "actionsPerHour": 92.0,
+          "spawnCount": 3,
+          "spreadScore": 4.67,
+          "coordsHint": "28, 56",
           "factionHint": "Both"
         }
       ]
@@ -6369,84 +7826,6 @@
           "spawnCount": 5,
           "spreadScore": 13.52,
           "coordsHint": "56, 21",
-          "factionHint": "Both"
-        }
-      ]
-    },
-    {
-      "itemId": 4337,
-      "namePt": "Seda Grossa de Aranha",
-      "nameEn": "Thick Spider's Silk",
-      "icon": "spell_nature_web",
-      "quality": 1,
-      "professionId": "tailoring",
-      "usedByProfessions": [
-        "tailoring",
-        "leatherworking"
-      ],
-      "requiredSkill": 185,
-      "recommendedCharLevel": 38,
-      "vendorSellCopper": 500,
-      "isDirectGather": true,
-      "rarity": "uncommon",
-      "routeQuality": "compact",
-      "baseCompetition": "high",
-      "rarityNotePt": "Frequência moderada — aparece regularmente na rota ou como proc secundário.",
-      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
-      "competitionNotePt": "Zona visada por coletores em horários de pico — prefira camadas/horários alternativos.",
-      "bestSources": [
-        {
-          "type": "monster_drop",
-          "targetId": 1824,
-          "namePt": "Tocaieira Pestilenta",
-          "nameEn": "Plague Lurker",
-          "zoneId": 1422,
-          "zoneNamePt": "Terras Pestilentas Ocidentais",
-          "zoneNameEn": "Western Plaguelands",
-          "minLevel": 54,
-          "maxLevel": 55,
-          "requiredSkill": 185,
-          "yieldPerAction": 0.41,
-          "actionsPerHour": 92.0,
-          "spawnCount": 5,
-          "spreadScore": 6.36,
-          "coordsHint": "62, 49",
-          "factionHint": "Both"
-        },
-        {
-          "type": "monster_drop",
-          "targetId": 8558,
-          "namePt": "Matador da Cripta",
-          "nameEn": "Crypt Slayer",
-          "zoneId": 1423,
-          "zoneNamePt": "Terras Pestilentas Orientais",
-          "zoneNameEn": "Eastern Plaguelands",
-          "minLevel": 58,
-          "maxLevel": 59,
-          "requiredSkill": 185,
-          "yieldPerAction": 0.4,
-          "actionsPerHour": 92.0,
-          "spawnCount": 5,
-          "spreadScore": 13.99,
-          "coordsHint": "34, 41",
-          "factionHint": "Both"
-        },
-        {
-          "type": "monster_drop",
-          "targetId": 8762,
-          "namePt": "Reclusa Xilaracna",
-          "nameEn": "Timberweb Recluse",
-          "zoneId": 1447,
-          "zoneNamePt": "Azshara",
-          "zoneNameEn": "Azshara",
-          "minLevel": 47,
-          "maxLevel": 48,
-          "requiredSkill": 185,
-          "yieldPerAction": 0.37,
-          "actionsPerHour": 92.0,
-          "spawnCount": 5,
-          "spreadScore": 5.81,
-          "coordsHint": "31, 48",
           "factionHint": "Both"
         }
       ]
@@ -6860,6 +8239,219 @@
       ]
     },
     {
+      "itemId": 3712,
+      "namePt": "Carne de Tartaruga",
+      "nameEn": "Turtle Meat",
+      "icon": "inv_misc_food_70",
+      "quality": 1,
+      "professionId": "cooking",
+      "usedByProfessions": [
+        "cooking"
+      ],
+      "requiredSkill": 175,
+      "recommendedCharLevel": 31,
+      "vendorSellCopper": 62,
+      "isDirectGather": true,
+      "rarity": "common",
+      "routeQuality": "compact",
+      "baseCompetition": "high",
+      "rarityNotePt": "Abundante no mapa — você encontra o tempo todo sem precisar procurar muito.",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Zona visada por coletores em horários de pico — prefira camadas/horários alternativos.",
+      "bestSources": [
+        {
+          "type": "monster_drop",
+          "targetId": 14123,
+          "namePt": "Tartalisca Maxilaço",
+          "nameEn": "Steeljaw Snapper",
+          "zoneId": 1446,
+          "zoneNamePt": "Tanaris",
+          "zoneNameEn": "Tanaris",
+          "minLevel": 42,
+          "maxLevel": 43,
+          "requiredSkill": 175,
+          "yieldPerAction": 0.69,
+          "actionsPerHour": 110.0,
+          "spawnCount": 5,
+          "spreadScore": 5.03,
+          "coordsHint": "67, 21",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_drop",
+          "targetId": 5431,
+          "namePt": "Tartaruga Ondesliza",
+          "nameEn": "Surf Glider",
+          "zoneId": 1446,
+          "zoneNamePt": "Tanaris",
+          "zoneNameEn": "Tanaris",
+          "minLevel": 48,
+          "maxLevel": 50,
+          "requiredSkill": 175,
+          "yieldPerAction": 0.66,
+          "actionsPerHour": 92.0,
+          "spawnCount": 5,
+          "spreadScore": 10.95,
+          "coordsHint": "52, 94",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_drop",
+          "targetId": 4399,
+          "namePt": "Escavadora Pedralama",
+          "nameEn": "Mudrock Borer",
+          "zoneId": 1445,
+          "zoneNamePt": "Pântano Vadeoso",
+          "zoneNameEn": "Dustwallow Marsh",
+          "minLevel": 42,
+          "maxLevel": 43,
+          "requiredSkill": 175,
+          "yieldPerAction": 0.65,
+          "actionsPerHour": 110.0,
+          "spawnCount": 5,
+          "spreadScore": 3.67,
+          "coordsHint": "61, 57",
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
+      "itemId": 3404,
+      "namePt": "Asa de Urubu",
+      "nameEn": "Buzzard Wing",
+      "icon": "inv_misc_monsterclaw_02",
+      "quality": 1,
+      "professionId": "cooking",
+      "usedByProfessions": [
+        "cooking"
+      ],
+      "requiredSkill": 175,
+      "recommendedCharLevel": 34,
+      "vendorSellCopper": 62,
+      "isDirectGather": true,
+      "rarity": "common",
+      "routeQuality": "compact",
+      "baseCompetition": "medium",
+      "rarityNotePt": "Drop de Urubus nos Ermos (Badlands), Arathi e Desolação — procurado para missão e Asa de Urubu na Brasa!",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Movimento moderado de jogadores na zona; bom equilíbrio entre paz e lucro.",
+      "bestSources": [
+        {
+          "type": "monster_drop",
+          "targetId": 7376,
+          "namePt": "Sombra Celeste",
+          "nameEn": "Sky Shadow",
+          "zoneId": 1430,
+          "zoneNamePt": "Trilha do Vento Morto",
+          "zoneNameEn": "Deadwind Pass",
+          "minLevel": 55,
+          "maxLevel": 56,
+          "requiredSkill": 175,
+          "yieldPerAction": 0.64,
+          "actionsPerHour": 92.0,
+          "spawnCount": 5,
+          "spreadScore": 6.23,
+          "coordsHint": "37, 41",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_drop",
+          "targetId": 5982,
+          "namePt": "Matador Negro",
+          "nameEn": "Black Slayer",
+          "zoneId": 1419,
+          "zoneNamePt": "Barreira do Inferno (Blasted Lands)",
+          "zoneNameEn": "Blasted Lands",
+          "minLevel": 46,
+          "maxLevel": 48,
+          "requiredSkill": 175,
+          "yieldPerAction": 0.61,
+          "actionsPerHour": 92.0,
+          "spawnCount": 5,
+          "spreadScore": 7.09,
+          "coordsHint": "56, 36",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_drop",
+          "targetId": 5429,
+          "namePt": "Roca de Fogo",
+          "nameEn": "Fire Roc",
+          "zoneId": 1446,
+          "zoneNamePt": "Tanaris",
+          "zoneNameEn": "Tanaris",
+          "minLevel": 43,
+          "maxLevel": 45,
+          "requiredSkill": 175,
+          "yieldPerAction": 0.69,
+          "actionsPerHour": 110.0,
+          "spawnCount": 4,
+          "spreadScore": 5.38,
+          "coordsHint": "44, 39",
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
+      "itemId": 12202,
+      "namePt": "Carne de Tigre",
+      "nameEn": "Tiger Meat",
+      "icon": "inv_misc_food_14",
+      "quality": 1,
+      "professionId": "cooking",
+      "usedByProfessions": [
+        "cooking"
+      ],
+      "requiredSkill": 175,
+      "recommendedCharLevel": 34,
+      "vendorSellCopper": 87,
+      "isDirectGather": true,
+      "rarity": "common",
+      "routeQuality": "compact",
+      "baseCompetition": "high",
+      "rarityNotePt": "Abundante no mapa — você encontra o tempo todo sem precisar procurar muito.",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Zona visada por coletores em horários de pico — prefira camadas/horários alternativos.",
+      "bestSources": [
+        {
+          "type": "monster_drop",
+          "targetId": 772,
+          "namePt": "Tigresa-do-espinhaço",
+          "nameEn": "Stranglethorn Tigress",
+          "zoneId": 1434,
+          "zoneNamePt": "Selva do Espinhaço (STV)",
+          "zoneNameEn": "Stranglethorn Vale",
+          "minLevel": 37,
+          "maxLevel": 38,
+          "requiredSkill": 175,
+          "yieldPerAction": 1.07,
+          "actionsPerHour": 110.0,
+          "spawnCount": 5,
+          "spreadScore": 7.31,
+          "coordsHint": "37, 37",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_drop",
+          "targetId": 2731,
+          "namePt": "Espreitador da Serra",
+          "nameEn": "Ridge Stalker",
+          "zoneId": 1418,
+          "zoneNamePt": "Ermos (Badlands)",
+          "zoneNameEn": "Badlands",
+          "minLevel": 36,
+          "maxLevel": 37,
+          "requiredSkill": 175,
+          "yieldPerAction": 1.02,
+          "actionsPerHour": 110.0,
+          "spawnCount": 5,
+          "spreadScore": 9.89,
+          "coordsHint": "35, 42",
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
       "itemId": 12037,
       "namePt": "Carne Misteriosa",
       "nameEn": "Mystery Meat",
@@ -7009,6 +8601,83 @@
           "spawnCount": 4,
           "spreadScore": 4.42,
           "coordsHint": "30, 44",
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
+      "itemId": 7973,
+      "namePt": "Marisco Boca-grande",
+      "nameEn": "Big-mouth Clam",
+      "icon": "inv_misc_shell_02",
+      "quality": 1,
+      "professionId": "cooking",
+      "usedByProfessions": [
+        "cooking"
+      ],
+      "requiredSkill": 200,
+      "recommendedCharLevel": 38,
+      "vendorSellCopper": 42,
+      "isDirectGather": true,
+      "rarity": "common",
+      "routeQuality": "moderate",
+      "baseCompetition": "medium",
+      "rarityNotePt": "Drop de Tartarugas e Nagas nv 35-48: abre em Carne de Marisco Picante (+chance de Pérola Dourada valiosíssima)!",
+      "routeNotePt": "Rota equilibrada: exige circular pela zona, mas mantém ritmo constante de coleta.",
+      "competitionNotePt": "Movimento moderado de jogadores na zona; bom equilíbrio entre paz e lucro.",
+      "bestSources": [
+        {
+          "type": "monster_drop",
+          "targetId": 1088,
+          "namePt": "Rastejante Monstruoso",
+          "nameEn": "Monstrous Crawler",
+          "zoneId": 1435,
+          "zoneNamePt": "Pântano das Mágoas",
+          "zoneNameEn": "Swamp of Sorrows",
+          "minLevel": 42,
+          "maxLevel": 44,
+          "requiredSkill": 200,
+          "yieldPerAction": 0.66,
+          "actionsPerHour": 110.0,
+          "spawnCount": 5,
+          "spreadScore": 9.57,
+          "coordsHint": "85, 97",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_drop",
+          "targetId": 6196,
+          "namePt": "Mirmidão Iralisca",
+          "nameEn": "Spitelash Myrmidon",
+          "zoneId": 1447,
+          "zoneNamePt": "Azshara",
+          "zoneNameEn": "Azshara",
+          "minLevel": 50,
+          "maxLevel": 51,
+          "requiredSkill": 200,
+          "yieldPerAction": 0.66,
+          "actionsPerHour": 92.0,
+          "spawnCount": 5,
+          "spreadScore": 5.35,
+          "coordsHint": "46, 62",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_drop",
+          "targetId": 14123,
+          "namePt": "Tartalisca Maxilaço",
+          "nameEn": "Steeljaw Snapper",
+          "zoneId": 1446,
+          "zoneNamePt": "Tanaris",
+          "zoneNameEn": "Tanaris",
+          "minLevel": 42,
+          "maxLevel": 43,
+          "requiredSkill": 200,
+          "yieldPerAction": 0.57,
+          "actionsPerHour": 110.0,
+          "spawnCount": 5,
+          "spreadScore": 5.03,
+          "coordsHint": "67, 21",
           "factionHint": "Both"
         }
       ]
@@ -7304,6 +8973,66 @@
       ]
     },
     {
+      "itemId": 4402,
+      "namePt": "Pequena Bolsa de Chamas",
+      "nameEn": "Small Flame Sac",
+      "icon": "inv_misc_organ_06",
+      "quality": 1,
+      "professionId": "alchemy",
+      "usedByProfessions": [
+        "alchemy",
+        "cooking"
+      ],
+      "requiredSkill": 165,
+      "recommendedCharLevel": 35,
+      "vendorSellCopper": 250,
+      "isDirectGather": true,
+      "rarity": "uncommon",
+      "routeQuality": "compact",
+      "baseCompetition": "high",
+      "rarityNotePt": "Drop excelente de Dragonetes nv 34-44 (Ermos, Pântano das Mágoas, Pântano Vadeoso) — usado em Poção de Proteção contra Fogo e Chili Bafo de Dragão!",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Zona visada por coletores em horários de pico — prefira camadas/horários alternativos.",
+      "bestSources": [
+        {
+          "type": "monster_drop",
+          "targetId": 2725,
+          "namePt": "Dragonete Escaldante",
+          "nameEn": "Scalding Whelp",
+          "zoneId": 1418,
+          "zoneNamePt": "Ermos (Badlands)",
+          "zoneNameEn": "Badlands",
+          "minLevel": 41,
+          "maxLevel": 43,
+          "requiredSkill": 165,
+          "yieldPerAction": 0.32,
+          "actionsPerHour": 110.0,
+          "spawnCount": 5,
+          "spreadScore": 5.95,
+          "coordsHint": "82, 32",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_drop",
+          "targetId": 4324,
+          "namePt": "Dragonete Carbonizante",
+          "nameEn": "Searing Whelp",
+          "zoneId": 1445,
+          "zoneNamePt": "Pântano Vadeoso",
+          "zoneNameEn": "Dustwallow Marsh",
+          "minLevel": 42,
+          "maxLevel": 43,
+          "requiredSkill": 165,
+          "yieldPerAction": 0.117,
+          "actionsPerHour": 110.0,
+          "spawnCount": 5,
+          "spreadScore": 5.93,
+          "coordsHint": "44, 68",
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
       "itemId": 7068,
       "namePt": "Fogo Elemental",
       "nameEn": "Elemental Fire",
@@ -7322,7 +9051,7 @@
       "rarity": "uncommon",
       "routeQuality": "compact",
       "baseCompetition": "extreme",
-      "rarityNotePt": "Drop direto de Elementais de Fogo (Terras Inóspitas, Arathi, Un'Goro) — altíssimo valor para Poção de Proteção contra Fogo Maior!",
+      "rarityNotePt": "Drop direto de Elementais de Fogo (Ermos, Arathi, Un'Goro) — altíssimo valor para Poção de Proteção contra Fogo Maior!",
       "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
       "competitionNotePt": "Disputa intensa no servidor! Muita gente patrulhando os spawns pelo alto valor em ouro.",
       "bestSources": [
@@ -7365,6 +9094,30 @@
       ]
     },
     {
+      "itemId": 7077,
+      "namePt": "Coração de Fogo",
+      "nameEn": "Heart of Fire",
+      "icon": "spell_fire_lavaspawn",
+      "quality": 1,
+      "professionId": "alchemy",
+      "usedByProfessions": [
+        "alchemy",
+        "tailoring",
+        "blacksmithing"
+      ],
+      "requiredSkill": 200,
+      "recommendedCharLevel": 39,
+      "vendorSellCopper": 400,
+      "isDirectGather": true,
+      "rarity": "uncommon",
+      "routeQuality": "moderate",
+      "baseCompetition": "medium",
+      "rarityNotePt": "Drop de Elementais de Fogo nv 38-50 — Alquimistas transmutam 1 Coração de Fogo em 3 Fogos Elementais!",
+      "routeNotePt": "Rota equilibrada: exige circular pela zona, mas mantém ritmo constante de coleta.",
+      "competitionNotePt": "Movimento moderado de jogadores na zona; bom equilíbrio entre paz e lucro.",
+      "bestSources": []
+    },
+    {
       "itemId": 7067,
       "namePt": "Terra Elemental",
       "nameEn": "Elemental Earth",
@@ -7382,7 +9135,7 @@
       "rarity": "uncommon",
       "routeQuality": "moderate",
       "baseCompetition": "high",
-      "rarityNotePt": "Drop direto de Elementais de Rocha (Terras Inóspitas / Arathi) — usado em Poção de Proteção contra Natureza e Pedra de Afiar Elemental!",
+      "rarityNotePt": "Drop direto de Elementais de Rocha (Ermos / Arathi) — usado em Poção Restauradora, Proteção contra Natureza e Pedra de Afiar Elemental!",
       "routeNotePt": "Rota equilibrada: exige circular pela zona, mas mantém ritmo constante de coleta.",
       "competitionNotePt": "Zona visada por coletores em horários de pico — prefira camadas/horários alternativos.",
       "bestSources": [
@@ -7443,6 +9196,84 @@
       ]
     },
     {
+      "itemId": 7075,
+      "namePt": "Núcleo da Terra",
+      "nameEn": "Core of Earth",
+      "icon": "inv_stone_05",
+      "quality": 1,
+      "professionId": "alchemy",
+      "usedByProfessions": [
+        "blacksmithing",
+        "engineering"
+      ],
+      "requiredSkill": 175,
+      "recommendedCharLevel": 39,
+      "vendorSellCopper": 400,
+      "isDirectGather": true,
+      "rarity": "uncommon",
+      "routeQuality": "moderate",
+      "baseCompetition": "extreme",
+      "rarityNotePt": "Frequência moderada — aparece regularmente na rota ou como proc secundário.",
+      "routeNotePt": "Rota equilibrada: exige circular pela zona, mas mantém ritmo constante de coleta.",
+      "competitionNotePt": "Disputa intensa no servidor! Muita gente patrulhando os spawns pelo alto valor em ouro.",
+      "bestSources": [
+        {
+          "type": "monster_drop",
+          "targetId": 7031,
+          "namePt": "Elemental Obsidiano",
+          "nameEn": "Obsidian Elemental",
+          "zoneId": 1428,
+          "zoneNamePt": "Estepes Ardentes",
+          "zoneNameEn": "Burning Steppes",
+          "minLevel": 51,
+          "maxLevel": 53,
+          "requiredSkill": 175,
+          "yieldPerAction": 0.052,
+          "actionsPerHour": 92.0,
+          "spawnCount": 5,
+          "spreadScore": 7.93,
+          "coordsHint": "78, 38",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_drop",
+          "targetId": 7032,
+          "namePt": "Elemental Obsidiano Maior",
+          "nameEn": "Greater Obsidian Elemental",
+          "zoneId": 1428,
+          "zoneNamePt": "Estepes Ardentes",
+          "zoneNameEn": "Burning Steppes",
+          "minLevel": 55,
+          "maxLevel": 57,
+          "requiredSkill": 175,
+          "yieldPerAction": 0.052,
+          "actionsPerHour": 92.0,
+          "spawnCount": 5,
+          "spreadScore": 7.71,
+          "coordsHint": "29, 62",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_drop",
+          "targetId": 11746,
+          "namePt": "Estrondor do Deserto",
+          "nameEn": "Desert Rumbler",
+          "zoneId": 1451,
+          "zoneNamePt": "Silithus",
+          "zoneNameEn": "Silithus",
+          "minLevel": 56,
+          "maxLevel": 58,
+          "requiredSkill": 175,
+          "yieldPerAction": 0.049,
+          "actionsPerHour": 92.0,
+          "spawnCount": 3,
+          "spreadScore": 4.4,
+          "coordsHint": "23, 11",
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
       "itemId": 7070,
       "namePt": "Água Elemental",
       "nameEn": "Elemental Water",
@@ -7497,6 +9328,223 @@
           "spawnCount": 3,
           "spreadScore": 3.56,
           "coordsHint": "15, 36",
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
+      "itemId": 7079,
+      "namePt": "Globo de Água",
+      "nameEn": "Globe of Water",
+      "icon": "inv_misc_orb_01",
+      "quality": 1,
+      "professionId": "alchemy",
+      "usedByProfessions": [
+        "alchemy",
+        "tailoring"
+      ],
+      "requiredSkill": 185,
+      "recommendedCharLevel": 39,
+      "vendorSellCopper": 400,
+      "isDirectGather": true,
+      "rarity": "uncommon",
+      "routeQuality": "compact",
+      "baseCompetition": "medium",
+      "rarityNotePt": "Frequência moderada — aparece regularmente na rota ou como proc secundário.",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Movimento moderado de jogadores na zona; bom equilíbrio entre paz e lucro.",
+      "bestSources": [
+        {
+          "type": "monster_drop",
+          "targetId": 5461,
+          "namePt": "Elemental do Mar",
+          "nameEn": "Sea Elemental",
+          "zoneId": 1444,
+          "zoneNamePt": "Feralas",
+          "zoneNameEn": "Feralas",
+          "minLevel": 47,
+          "maxLevel": 49,
+          "requiredSkill": 185,
+          "yieldPerAction": 0.079,
+          "actionsPerHour": 92.0,
+          "spawnCount": 5,
+          "spreadScore": 5.23,
+          "coordsHint": "36, 35",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_drop",
+          "targetId": 5462,
+          "namePt": "Borrifo do Mar",
+          "nameEn": "Sea Spray",
+          "zoneId": 1444,
+          "zoneNamePt": "Feralas",
+          "zoneNameEn": "Feralas",
+          "minLevel": 46,
+          "maxLevel": 48,
+          "requiredSkill": 185,
+          "yieldPerAction": 0.059,
+          "actionsPerHour": 92.0,
+          "spawnCount": 5,
+          "spreadScore": 7.03,
+          "coordsHint": "36, 35",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_drop",
+          "targetId": 8837,
+          "namePt": "Borrifo de Lodo",
+          "nameEn": "Muck Splash",
+          "zoneId": 1427,
+          "zoneNamePt": "Garganta Abrasadora",
+          "zoneNameEn": "Searing Gorge",
+          "minLevel": 47,
+          "maxLevel": 49,
+          "requiredSkill": 185,
+          "yieldPerAction": 0.077,
+          "actionsPerHour": 92.0,
+          "spawnCount": 3,
+          "spreadScore": 3.56,
+          "coordsHint": "15, 36",
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
+      "itemId": 7081,
+      "namePt": "Sopro Eólico",
+      "nameEn": "Breath of Wind",
+      "icon": "spell_nature_cyclone",
+      "quality": 1,
+      "professionId": "alchemy",
+      "usedByProfessions": [
+        "alchemy",
+        "leatherworking"
+      ],
+      "requiredSkill": 195,
+      "recommendedCharLevel": 40,
+      "vendorSellCopper": 400,
+      "isDirectGather": true,
+      "rarity": "uncommon",
+      "routeQuality": "moderate",
+      "baseCompetition": "high",
+      "rarityNotePt": "Frequência moderada — aparece regularmente na rota ou como proc secundário.",
+      "routeNotePt": "Rota equilibrada: exige circular pela zona, mas mantém ritmo constante de coleta.",
+      "competitionNotePt": "Zona visada por coletores em horários de pico — prefira camadas/horários alternativos.",
+      "bestSources": [
+        {
+          "type": "monster_drop",
+          "targetId": 8667,
+          "namePt": "Vórtice Soprador",
+          "nameEn": "Gusting Vortex",
+          "zoneId": 1446,
+          "zoneNamePt": "Tanaris",
+          "zoneNameEn": "Tanaris",
+          "minLevel": 43,
+          "maxLevel": 45,
+          "requiredSkill": 195,
+          "yieldPerAction": 0.54,
+          "actionsPerHour": 110.0,
+          "spawnCount": 4,
+          "spreadScore": 13.17,
+          "coordsHint": "44, 46",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_drop",
+          "targetId": 11744,
+          "namePt": "Tempestade de Poeira",
+          "nameEn": "Dust Stormer",
+          "zoneId": 1451,
+          "zoneNamePt": "Silithus",
+          "zoneNameEn": "Silithus",
+          "minLevel": 55,
+          "maxLevel": 57,
+          "requiredSkill": 195,
+          "yieldPerAction": 0.063,
+          "actionsPerHour": 92.0,
+          "spawnCount": 5,
+          "spreadScore": 4.09,
+          "coordsHint": "19, 25",
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
+      "itemId": 10286,
+      "namePt": "Coração das Selvas",
+      "nameEn": "Heart of the Wild",
+      "icon": "inv_misc_herb_08",
+      "quality": 1,
+      "professionId": "alchemy",
+      "usedByProfessions": [
+        "tailoring",
+        "alchemy",
+        "leatherworking"
+      ],
+      "requiredSkill": 215,
+      "recommendedCharLevel": 43,
+      "vendorSellCopper": 400,
+      "isDirectGather": true,
+      "rarity": "uncommon",
+      "routeQuality": "compact",
+      "baseCompetition": "extreme",
+      "rarityNotePt": "Drop de Elementais de Planta/Lodo em Feralas, Pântano das Mágoas e Un'Goro — usado em Tecido Onírico!",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Disputa intensa no servidor! Muita gente patrulhando os spawns pelo alto valor em ouro.",
+      "bestSources": [
+        {
+          "type": "monster_drop",
+          "targetId": 6510,
+          "namePt": "Esfoladora Pétala Sangrenta",
+          "nameEn": "Bloodpetal Flayer",
+          "zoneId": 1449,
+          "zoneNamePt": "Cratera Un'Goro",
+          "zoneNameEn": "Un'Goro Crater",
+          "minLevel": 51,
+          "maxLevel": 52,
+          "requiredSkill": 215,
+          "yieldPerAction": 0.28,
+          "actionsPerHour": 92.0,
+          "spawnCount": 5,
+          "spreadScore": 7.01,
+          "coordsHint": "44, 60",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_drop",
+          "targetId": 7139,
+          "namePt": "Pisoteador de Ferrárbol",
+          "nameEn": "Irontree Stomper",
+          "zoneId": 1448,
+          "zoneNamePt": "Selva Maleva (Felwood)",
+          "zoneNameEn": "Felwood",
+          "minLevel": 52,
+          "maxLevel": 53,
+          "requiredSkill": 215,
+          "yieldPerAction": 0.32,
+          "actionsPerHour": 92.0,
+          "spawnCount": 4,
+          "spreadScore": 4.7,
+          "coordsHint": "50, 20",
+          "factionHint": "Both"
+        },
+        {
+          "type": "monster_drop",
+          "targetId": 248395,
+          "namePt": "Tainted Shrubbery",
+          "nameEn": "Tainted Shrubbery",
+          "zoneId": 2482,
+          "zoneNamePt": "Monte Hyjal",
+          "zoneNameEn": "Mount Hyjal",
+          "minLevel": 55,
+          "maxLevel": 56,
+          "requiredSkill": 215,
+          "yieldPerAction": 0.29,
+          "actionsPerHour": 92.0,
+          "spawnCount": 3,
+          "spreadScore": 8.0,
+          "coordsHint": "59, 72",
           "factionHint": "Both"
         }
       ]
@@ -7724,10 +9772,10 @@
           "zoneNamePt": "Qualquer Zona / Craft Verde",
           "zoneNameEn": "Any Zone / Crafted Greens",
           "minLevel": 10,
-          "maxLevel": 20,
+          "maxLevel": 18,
           "requiredSkill": 1,
           "yieldPerAction": 1.5,
-          "actionsPerHour": 32.0,
+          "actionsPerHour": 12.0,
           "spawnCount": 20,
           "spreadScore": 4.0,
           "factionHint": "Both"
@@ -7764,10 +9812,10 @@
           "zoneNamePt": "Qualquer Zona / Craft Verde",
           "zoneNameEn": "Any Zone / Crafted Greens",
           "minLevel": 10,
-          "maxLevel": 20,
+          "maxLevel": 18,
           "requiredSkill": 10,
           "yieldPerAction": 1.2,
-          "actionsPerHour": 32.0,
+          "actionsPerHour": 8.5,
           "spawnCount": 20,
           "spreadScore": 4.0,
           "factionHint": "Both"
@@ -7804,10 +9852,10 @@
           "zoneNamePt": "Qualquer Zona / Craft Verde",
           "zoneNameEn": "Any Zone / Crafted Greens",
           "minLevel": 16,
-          "maxLevel": 26,
+          "maxLevel": 24,
           "requiredSkill": 50,
           "yieldPerAction": 1.2,
-          "actionsPerHour": 32.0,
+          "actionsPerHour": 8.5,
           "spawnCount": 20,
           "spreadScore": 4.0,
           "factionHint": "Both"
@@ -7844,10 +9892,50 @@
           "zoneNamePt": "Qualquer Zona / Craft Verde",
           "zoneNameEn": "Any Zone / Crafted Greens",
           "minLevel": 24,
-          "maxLevel": 34,
+          "maxLevel": 32,
           "requiredSkill": 75,
           "yieldPerAction": 1.6,
-          "actionsPerHour": 32.0,
+          "actionsPerHour": 12.0,
+          "spawnCount": 20,
+          "spreadScore": 4.0,
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
+      "itemId": 11134,
+      "namePt": "Essência Mística Inferior",
+      "nameEn": "Lesser Mystic Essence",
+      "icon": "inv_enchant_essencemysticalsmall",
+      "quality": 2,
+      "professionId": "enchanting",
+      "usedByProfessions": [
+        "enchanting"
+      ],
+      "requiredSkill": 125,
+      "recommendedCharLevel": 30,
+      "vendorSellCopper": 0,
+      "isDirectGather": true,
+      "rarity": "common",
+      "routeQuality": "compact",
+      "baseCompetition": "medium",
+      "rarityNotePt": "Desencantado de armas/armaduras verdes nv 26-35 — base da Varinha Mística Menor!",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Movimento moderado de jogadores na zona; bom equilíbrio entre paz e lucro.",
+      "bestSources": [
+        {
+          "type": "monster_drop",
+          "targetId": 11134,
+          "namePt": "Desencantar itens verdes da faixa",
+          "nameEn": "Disenchant green gear",
+          "zoneId": 1454,
+          "zoneNamePt": "Qualquer Zona / Craft Verde",
+          "zoneNameEn": "Any Zone / Crafted Greens",
+          "minLevel": 30,
+          "maxLevel": 38,
+          "requiredSkill": 125,
+          "yieldPerAction": 1.25,
+          "actionsPerHour": 8.5,
           "spawnCount": 20,
           "spreadScore": 4.0,
           "factionHint": "Both"
@@ -7871,7 +9959,7 @@
       "rarity": "common",
       "routeQuality": "compact",
       "baseCompetition": "medium",
-      "rarityNotePt": "Desencantado de armaduras verdes nv 31-40 (ex.: Tiara de Tecido Mágico).",
+      "rarityNotePt": "Desencantado de armaduras verdes nv 31-40 (ex.: Colete de Seda Carmesim / Máscara de Bandido Branca).",
       "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
       "competitionNotePt": "Movimento moderado de jogadores na zona; bom equilíbrio entre paz e lucro.",
       "bestSources": [
@@ -7884,10 +9972,130 @@
           "zoneNamePt": "Qualquer Zona / Craft Verde",
           "zoneNameEn": "Any Zone / Crafted Greens",
           "minLevel": 34,
-          "maxLevel": 44,
+          "maxLevel": 42,
           "requiredSkill": 150,
           "yieldPerAction": 1.7,
-          "actionsPerHour": 32.0,
+          "actionsPerHour": 12.0,
+          "spawnCount": 20,
+          "spreadScore": 4.0,
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
+      "itemId": 11135,
+      "namePt": "Essência Mística Maior",
+      "nameEn": "Greater Mystic Essence",
+      "icon": "inv_enchant_essencemysticallarge",
+      "quality": 2,
+      "professionId": "enchanting",
+      "usedByProfessions": [
+        "enchanting"
+      ],
+      "requiredSkill": 150,
+      "recommendedCharLevel": 35,
+      "vendorSellCopper": 0,
+      "isDirectGather": true,
+      "rarity": "common",
+      "routeQuality": "compact",
+      "baseCompetition": "medium",
+      "rarityNotePt": "Desencantado de armas verdes nv 31-38 — base da Varinha Mística Maior!",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Movimento moderado de jogadores na zona; bom equilíbrio entre paz e lucro.",
+      "bestSources": [
+        {
+          "type": "monster_drop",
+          "targetId": 11135,
+          "namePt": "Desencantar itens verdes da faixa",
+          "nameEn": "Disenchant green gear",
+          "zoneId": 1454,
+          "zoneNamePt": "Qualquer Zona / Craft Verde",
+          "zoneNameEn": "Any Zone / Crafted Greens",
+          "minLevel": 35,
+          "maxLevel": 43,
+          "requiredSkill": 150,
+          "yieldPerAction": 1.2,
+          "actionsPerHour": 8.5,
+          "spawnCount": 20,
+          "spreadScore": 4.0,
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
+      "itemId": 11139,
+      "namePt": "Estilhaço Faiscante Grande",
+      "nameEn": "Large Glowing Shard",
+      "icon": "inv_enchant_shardglowinglarge",
+      "quality": 3,
+      "professionId": "enchanting",
+      "usedByProfessions": [
+        "enchanting"
+      ],
+      "requiredSkill": 165,
+      "recommendedCharLevel": 36,
+      "vendorSellCopper": 0,
+      "isDirectGather": true,
+      "rarity": "uncommon",
+      "routeQuality": "compact",
+      "baseCompetition": "medium",
+      "rarityNotePt": "Desencantado de itens azuis nv 31-38 de masmorras (Monastério Escarlate / Uldaman).",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Movimento moderado de jogadores na zona; bom equilíbrio entre paz e lucro.",
+      "bestSources": [
+        {
+          "type": "monster_drop",
+          "targetId": 11139,
+          "namePt": "Desencantar itens azuis de masmorra",
+          "nameEn": "Disenchant dungeon blue items",
+          "zoneId": 1454,
+          "zoneNamePt": "Masmorras da Faixa",
+          "zoneNameEn": "Bracket Dungeons",
+          "minLevel": 36,
+          "maxLevel": 44,
+          "requiredSkill": 165,
+          "yieldPerAction": 0.9,
+          "actionsPerHour": 3.5,
+          "spawnCount": 20,
+          "spreadScore": 4.0,
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
+      "itemId": 11174,
+      "namePt": "Essência Etérea Inferior",
+      "nameEn": "Lesser Nether Essence",
+      "icon": "inv_enchant_essencenethersmall",
+      "quality": 2,
+      "professionId": "enchanting",
+      "usedByProfessions": [
+        "enchanting"
+      ],
+      "requiredSkill": 190,
+      "recommendedCharLevel": 40,
+      "vendorSellCopper": 0,
+      "isDirectGather": true,
+      "rarity": "common",
+      "routeQuality": "compact",
+      "baseCompetition": "medium",
+      "rarityNotePt": "Desencantado de verdes nv 36-44 — muito usado em encantamentos de Agilidade/Força!",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Movimento moderado de jogadores na zona; bom equilíbrio entre paz e lucro.",
+      "bestSources": [
+        {
+          "type": "monster_drop",
+          "targetId": 11174,
+          "namePt": "Desencantar itens verdes da faixa",
+          "nameEn": "Disenchant green gear",
+          "zoneId": 1454,
+          "zoneNamePt": "Qualquer Zona / Craft Verde",
+          "zoneNameEn": "Any Zone / Crafted Greens",
+          "minLevel": 40,
+          "maxLevel": 48,
+          "requiredSkill": 190,
+          "yieldPerAction": 1.25,
+          "actionsPerHour": 8.5,
           "spawnCount": 20,
           "spreadScore": 4.0,
           "factionHint": "Both"
@@ -7911,7 +10119,7 @@
       "rarity": "common",
       "routeQuality": "compact",
       "baseCompetition": "medium",
-      "rarityNotePt": "Desencantado de armaduras verdes nv 41-50.",
+      "rarityNotePt": "Desencantado de armaduras verdes nv 41-50 (ex.: Bandana de Tecido Mágico Preta / Túnica da Paisagem Noturna).",
       "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
       "competitionNotePt": "Movimento moderado de jogadores na zona; bom equilíbrio entre paz e lucro.",
       "bestSources": [
@@ -7924,10 +10132,90 @@
           "zoneNamePt": "Qualquer Zona / Craft Verde",
           "zoneNameEn": "Any Zone / Crafted Greens",
           "minLevel": 44,
-          "maxLevel": 54,
+          "maxLevel": 52,
           "requiredSkill": 215,
           "yieldPerAction": 1.8,
-          "actionsPerHour": 32.0,
+          "actionsPerHour": 12.0,
+          "spawnCount": 20,
+          "spreadScore": 4.0,
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
+      "itemId": 11175,
+      "namePt": "Essência Etérea Maior",
+      "nameEn": "Greater Nether Essence",
+      "icon": "inv_enchant_essencenetherlarge",
+      "quality": 2,
+      "professionId": "enchanting",
+      "usedByProfessions": [
+        "enchanting"
+      ],
+      "requiredSkill": 220,
+      "recommendedCharLevel": 45,
+      "vendorSellCopper": 0,
+      "isDirectGather": true,
+      "rarity": "common",
+      "routeQuality": "compact",
+      "baseCompetition": "medium",
+      "rarityNotePt": "Desencantado de armas verdes nv 41-48 — alta procura para encantamentos de luvas e botas!",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Movimento moderado de jogadores na zona; bom equilíbrio entre paz e lucro.",
+      "bestSources": [
+        {
+          "type": "monster_drop",
+          "targetId": 11175,
+          "namePt": "Desencantar itens verdes da faixa",
+          "nameEn": "Disenchant green gear",
+          "zoneId": 1454,
+          "zoneNamePt": "Qualquer Zona / Craft Verde",
+          "zoneNameEn": "Any Zone / Crafted Greens",
+          "minLevel": 45,
+          "maxLevel": 53,
+          "requiredSkill": 220,
+          "yieldPerAction": 1.2,
+          "actionsPerHour": 8.5,
+          "spawnCount": 20,
+          "spreadScore": 4.0,
+          "factionHint": "Both"
+        }
+      ]
+    },
+    {
+      "itemId": 11178,
+      "namePt": "Estilhaço Radiante Grande",
+      "nameEn": "Large Radiant Shard",
+      "icon": "inv_enchant_shardradiantlarge",
+      "quality": 3,
+      "professionId": "enchanting",
+      "usedByProfessions": [
+        "enchanting"
+      ],
+      "requiredSkill": 235,
+      "recommendedCharLevel": 47,
+      "vendorSellCopper": 0,
+      "isDirectGather": true,
+      "rarity": "rare",
+      "routeQuality": "compact",
+      "baseCompetition": "medium",
+      "rarityNotePt": "Desencantado de itens azuis nv 41-50 (Zul'Farrak / Maraudon) — usado em Demônio Ardente (Fiery Weapon)!",
+      "routeNotePt": "Rota compacta e otimizada: pontos próximos entre si, quase zero caminhada perdida.",
+      "competitionNotePt": "Movimento moderado de jogadores na zona; bom equilíbrio entre paz e lucro.",
+      "bestSources": [
+        {
+          "type": "monster_drop",
+          "targetId": 11178,
+          "namePt": "Desencantar itens azuis de masmorra",
+          "nameEn": "Disenchant dungeon blue items",
+          "zoneId": 1454,
+          "zoneNamePt": "Masmorras da Faixa",
+          "zoneNameEn": "Bracket Dungeons",
+          "minLevel": 47,
+          "maxLevel": 55,
+          "requiredSkill": 235,
+          "yieldPerAction": 0.9,
+          "actionsPerHour": 3.5,
           "spawnCount": 20,
           "spreadScore": 4.0,
           "factionHint": "Both"
@@ -7967,7 +10255,7 @@
           "maxLevel": 60,
           "requiredSkill": 265,
           "yieldPerAction": 2.0,
-          "actionsPerHour": 32.0,
+          "actionsPerHour": 12.0,
           "spawnCount": 20,
           "spreadScore": 4.0,
           "factionHint": "Both"
@@ -8559,6 +10847,30 @@
       "demandNotePt": "5 Couros Pesados -> Kit de Armadura Pesada (+24 Armadura)."
     },
     {
+      "spellId": 20648,
+      "itemId": 4234,
+      "namePt": "Couro Pesado",
+      "nameEn": "Heavy Leather",
+      "icon": "inv_misc_leatherscrap_07",
+      "quality": 1,
+      "professionId": "leatherworking",
+      "requiredSkill": 150,
+      "outputCount": 1,
+      "craftSeconds": 2,
+      "vendorSellCopper": 150,
+      "reagents": [
+        {
+          "itemId": 2319,
+          "namePt": "Couro Médio",
+          "nameEn": "Medium Leather",
+          "count": 5,
+          "vendorBuyCopper": 200
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "Conversão direta: 5 Couros Médios -> 1 Couro Pesado (ótimo flip quando Couro Médio está barato na AH!)."
+    },
+    {
       "spellId": 3818,
       "itemId": 4236,
       "namePt": "Pelego Pesado Curado",
@@ -8587,6 +10899,303 @@
       ],
       "demandTier": "high",
       "demandNotePt": "Pelego Pesado + 3 Sais -> Pelego Pesado Curado (usado em missões e receitas de Ferraria/Couraria)."
+    },
+    {
+      "spellId": 4096,
+      "itemId": 4455,
+      "namePt": "Arnês de Pelego de Raptor",
+      "nameEn": "Raptor Hide Harness",
+      "icon": "inv_chest_leather_04",
+      "quality": 2,
+      "professionId": "leatherworking",
+      "requiredSkill": 165,
+      "outputCount": 1,
+      "craftSeconds": 6,
+      "vendorSellCopper": 3500,
+      "reagents": [
+        {
+          "itemId": 4461,
+          "namePt": "Pelego de Raptor",
+          "nameEn": "Raptor Hide",
+          "count": 6
+        },
+        {
+          "itemId": 4234,
+          "namePt": "Couro Pesado",
+          "nameEn": "Heavy Leather",
+          "count": 4,
+          "vendorBuyCopper": 600
+        },
+        {
+          "itemId": 2321,
+          "namePt": "Fio Delicado",
+          "nameEn": "Fine Thread",
+          "count": 2,
+          "vendorBuyCopper": 100
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Peitoral nv 28 (+Vigor) usando Pelego de Raptor + Couro Pesado."
+    },
+    {
+      "spellId": 4097,
+      "itemId": 4456,
+      "namePt": "Cinto de Pelego de Raptor",
+      "nameEn": "Raptor Hide Belt",
+      "icon": "inv_belt_02",
+      "quality": 2,
+      "professionId": "leatherworking",
+      "requiredSkill": 165,
+      "outputCount": 1,
+      "craftSeconds": 6,
+      "vendorSellCopper": 2800,
+      "reagents": [
+        {
+          "itemId": 4461,
+          "namePt": "Pelego de Raptor",
+          "nameEn": "Raptor Hide",
+          "count": 4
+        },
+        {
+          "itemId": 4234,
+          "namePt": "Couro Pesado",
+          "nameEn": "Heavy Leather",
+          "count": 4,
+          "vendorBuyCopper": 600
+        },
+        {
+          "itemId": 2321,
+          "namePt": "Fio Delicado",
+          "nameEn": "Fine Thread",
+          "count": 2,
+          "vendorBuyCopper": 100
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Cinto nv 28 usando Pelego de Raptor + Couro Pesado."
+    },
+    {
+      "spellId": 9145,
+      "itemId": 7375,
+      "namePt": "Armadura de Dragonete Verde",
+      "nameEn": "Green Whelp Armor",
+      "icon": "inv_chest_chain_09",
+      "quality": 2,
+      "professionId": "leatherworking",
+      "requiredSkill": 175,
+      "outputCount": 1,
+      "craftSeconds": 8,
+      "vendorSellCopper": 4800,
+      "reagents": [
+        {
+          "itemId": 7392,
+          "namePt": "Escama de Dragonete Verde",
+          "nameEn": "Green Whelp Scale",
+          "count": 4
+        },
+        {
+          "itemId": 4234,
+          "namePt": "Couro Pesado",
+          "nameEn": "Heavy Leather",
+          "count": 10,
+          "vendorBuyCopper": 600
+        },
+        {
+          "itemId": 2321,
+          "namePt": "Fio Delicado",
+          "nameEn": "Fine Thread",
+          "count": 2,
+          "vendorBuyCopper": 100
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Peitoral PvP famoso (adormece atacantes corpo a corpo!) — excelente margem na AH."
+    },
+    {
+      "spellId": 6661,
+      "itemId": 5964,
+      "namePt": "Omoplatas Barbarescas",
+      "nameEn": "Barbaric Shoulders",
+      "icon": "inv_shoulder_08",
+      "quality": 2,
+      "professionId": "leatherworking",
+      "requiredSkill": 175,
+      "outputCount": 1,
+      "craftSeconds": 7,
+      "vendorSellCopper": 4200,
+      "reagents": [
+        {
+          "itemId": 4234,
+          "namePt": "Couro Pesado",
+          "nameEn": "Heavy Leather",
+          "count": 8,
+          "vendorBuyCopper": 600
+        },
+        {
+          "itemId": 4235,
+          "namePt": "Pelego Pesado",
+          "nameEn": "Heavy Hide",
+          "count": 1
+        },
+        {
+          "itemId": 4289,
+          "namePt": "Sal",
+          "nameEn": "Salt",
+          "count": 3,
+          "vendorBuyCopper": 50
+        },
+        {
+          "itemId": 2321,
+          "namePt": "Fio Delicado",
+          "nameEn": "Fine Thread",
+          "count": 2,
+          "vendorBuyCopper": 100
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Ombreira de couro nv 30 — primeira ombreira acessível para muitas classes físicas!"
+    },
+    {
+      "spellId": 3776,
+      "itemId": 5966,
+      "namePt": "Luvas do Guardião",
+      "nameEn": "Guardian Gloves",
+      "icon": "inv_gauntlets_05",
+      "quality": 2,
+      "professionId": "leatherworking",
+      "requiredSkill": 190,
+      "outputCount": 1,
+      "craftSeconds": 6,
+      "vendorSellCopper": 3800,
+      "reagents": [
+        {
+          "itemId": 4234,
+          "namePt": "Couro Pesado",
+          "nameEn": "Heavy Leather",
+          "count": 4,
+          "vendorBuyCopper": 600
+        },
+        {
+          "itemId": 4235,
+          "namePt": "Pelego Pesado",
+          "nameEn": "Heavy Hide",
+          "count": 1
+        },
+        {
+          "itemId": 4289,
+          "namePt": "Sal",
+          "nameEn": "Salt",
+          "count": 3,
+          "vendorBuyCopper": 50
+        },
+        {
+          "itemId": 4291,
+          "namePt": "Fio de Seda",
+          "nameEn": "Silken Thread",
+          "count": 1,
+          "vendorBuyCopper": 500
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Luvas verdes nv 33 boas para desencantar ou vender."
+    },
+    {
+      "spellId": 9195,
+      "itemId": 7386,
+      "namePt": "Braçadeiras de Dragonete Verde",
+      "nameEn": "Green Whelp Bracers",
+      "icon": "inv_bracer_03",
+      "quality": 2,
+      "professionId": "leatherworking",
+      "requiredSkill": 190,
+      "outputCount": 1,
+      "craftSeconds": 7,
+      "vendorSellCopper": 4100,
+      "reagents": [
+        {
+          "itemId": 7392,
+          "namePt": "Escama de Dragonete Verde",
+          "nameEn": "Green Whelp Scale",
+          "count": 6
+        },
+        {
+          "itemId": 4234,
+          "namePt": "Couro Pesado",
+          "nameEn": "Heavy Leather",
+          "count": 8,
+          "vendorBuyCopper": 600
+        },
+        {
+          "itemId": 4291,
+          "namePt": "Fio de Seda",
+          "nameEn": "Silken Thread",
+          "count": 2,
+          "vendorBuyCopper": 500
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Braçadeiras de Escama de Dragonete Verde (+Espírito/Agilidade)."
+    },
+    {
+      "spellId": 9196,
+      "itemId": 7387,
+      "namePt": "Cinto Crepuscular",
+      "nameEn": "Dusky Belt",
+      "icon": "inv_belt_06",
+      "quality": 2,
+      "professionId": "leatherworking",
+      "requiredSkill": 195,
+      "outputCount": 1,
+      "craftSeconds": 7,
+      "vendorSellCopper": 4600,
+      "reagents": [
+        {
+          "itemId": 4234,
+          "namePt": "Couro Pesado",
+          "nameEn": "Heavy Leather",
+          "count": 10,
+          "vendorBuyCopper": 600
+        },
+        {
+          "itemId": 4306,
+          "namePt": "Seda",
+          "nameEn": "Silk Cloth",
+          "count": 8
+        },
+        {
+          "itemId": 2325,
+          "namePt": "Pigmento Preto",
+          "nameEn": "Black Dye",
+          "count": 2,
+          "vendorBuyCopper": 100
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Cinto nv 34 (+Agilidade/+Vigor) muito procurado por Ladinos e Caçadores upando."
+    },
+    {
+      "spellId": 20649,
+      "itemId": 4304,
+      "namePt": "Couro Grosso",
+      "nameEn": "Thick Leather",
+      "icon": "inv_misc_leatherscrap_08",
+      "quality": 1,
+      "professionId": "leatherworking",
+      "requiredSkill": 200,
+      "outputCount": 1,
+      "craftSeconds": 2,
+      "vendorSellCopper": 300,
+      "reagents": [
+        {
+          "itemId": 4234,
+          "namePt": "Couro Pesado",
+          "nameEn": "Heavy Leather",
+          "count": 6,
+          "vendorBuyCopper": 600
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "Conversão direta: 6 Couros Pesados -> 1 Couro Grosso."
     },
     {
       "spellId": 10499,
@@ -8621,9 +11230,9 @@
     },
     {
       "spellId": 10507,
-      "itemId": 8189,
-      "namePt": "Peitoral de Escama de Tartaruga",
-      "nameEn": "Turtle Scale Breastplate",
+      "itemId": 8176,
+      "namePt": "Bandana da Escapada Noturna",
+      "nameEn": "Nightscape Headband",
       "icon": "inv_misc_bandana_03",
       "quality": 2,
       "professionId": "leatherworking",
@@ -8651,10 +11260,189 @@
       "demandNotePt": "Clássico shuffle de Couraria: 5 Couros Grossos + 2 Fios de Seda -> vende por ~91s no NPC ou desencanta em Pó da Visão!"
     },
     {
+      "spellId": 10509,
+      "itemId": 8175,
+      "namePt": "Túnica da Escapada Noturna",
+      "nameEn": "Nightscape Tunic",
+      "icon": "inv_chest_leather_03",
+      "quality": 2,
+      "professionId": "leatherworking",
+      "requiredSkill": 205,
+      "outputCount": 1,
+      "craftSeconds": 8,
+      "vendorSellCopper": 11520,
+      "reagents": [
+        {
+          "itemId": 4304,
+          "namePt": "Couro Grosso",
+          "nameEn": "Thick Leather",
+          "count": 7,
+          "vendorBuyCopper": 1200
+        },
+        {
+          "itemId": 4291,
+          "namePt": "Fio de Seda",
+          "nameEn": "Silken Thread",
+          "count": 2,
+          "vendorBuyCopper": 500
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "7 Couros Grossos + 2 Fios de Seda -> vende direto no NPC (~1g 15s) ou na AH!"
+    },
+    {
+      "spellId": 10511,
+      "itemId": 8189,
+      "namePt": "Peitoral de Escama de Tartaruga",
+      "nameEn": "Turtle Scale Breastplate",
+      "icon": "inv_chest_chain_12",
+      "quality": 2,
+      "professionId": "leatherworking",
+      "requiredSkill": 210,
+      "outputCount": 1,
+      "craftSeconds": 8,
+      "vendorSellCopper": 11800,
+      "reagents": [
+        {
+          "itemId": 4304,
+          "namePt": "Couro Grosso",
+          "nameEn": "Thick Leather",
+          "count": 6,
+          "vendorBuyCopper": 1200
+        },
+        {
+          "itemId": 8167,
+          "namePt": "Escama de Tartaruga",
+          "nameEn": "Turtle Scale",
+          "count": 12
+        },
+        {
+          "itemId": 8343,
+          "namePt": "Fio Grosso de Seda",
+          "nameEn": "Heavy Silken Thread",
+          "count": 1,
+          "vendorBuyCopper": 2000
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Peitoral de malha nv 37 usando Escamas de Tartaruga + Couro Grosso."
+    },
+    {
+      "spellId": 10516,
+      "itemId": 8187,
+      "namePt": "Luvas de Escama de Tartaruga",
+      "nameEn": "Turtle Scale Gloves",
+      "icon": "inv_gauntlets_05",
+      "quality": 2,
+      "professionId": "leatherworking",
+      "requiredSkill": 210,
+      "outputCount": 1,
+      "craftSeconds": 8,
+      "vendorSellCopper": 8900,
+      "reagents": [
+        {
+          "itemId": 4304,
+          "namePt": "Couro Grosso",
+          "nameEn": "Thick Leather",
+          "count": 6,
+          "vendorBuyCopper": 1200
+        },
+        {
+          "itemId": 8167,
+          "namePt": "Escama de Tartaruga",
+          "nameEn": "Turtle Scale",
+          "count": 8
+        },
+        {
+          "itemId": 8343,
+          "namePt": "Fio Grosso de Seda",
+          "nameEn": "Heavy Silken Thread",
+          "count": 1,
+          "vendorBuyCopper": 2000
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Luvas de Escama de Tartaruga — necessárias também em missões de Couraria!"
+    },
+    {
+      "spellId": 10525,
+      "itemId": 8203,
+      "namePt": "Peitoral Escorpídeo Resistente",
+      "nameEn": "Tough Scorpid Breastplate",
+      "icon": "inv_chest_leather_08",
+      "quality": 2,
+      "professionId": "leatherworking",
+      "requiredSkill": 220,
+      "outputCount": 1,
+      "craftSeconds": 8,
+      "vendorSellCopper": 13200,
+      "reagents": [
+        {
+          "itemId": 4304,
+          "namePt": "Couro Grosso",
+          "nameEn": "Thick Leather",
+          "count": 12,
+          "vendorBuyCopper": 1200
+        },
+        {
+          "itemId": 8154,
+          "namePt": "Escama de Escorpídeo",
+          "nameEn": "Scorpid Scale",
+          "count": 12
+        },
+        {
+          "itemId": 4291,
+          "namePt": "Fio de Seda",
+          "nameEn": "Silken Thread",
+          "count": 4,
+          "vendorBuyCopper": 500
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Usa Escamas de Escorpídeo de Tanaris + Couro Grosso."
+    },
+    {
+      "spellId": 10552,
+      "itemId": 8191,
+      "namePt": "Elmo de Escama de Tartaruga",
+      "nameEn": "Turtle Scale Helm",
+      "icon": "inv_helmet_40",
+      "quality": 2,
+      "professionId": "leatherworking",
+      "requiredSkill": 230,
+      "outputCount": 1,
+      "craftSeconds": 9,
+      "vendorSellCopper": 15400,
+      "reagents": [
+        {
+          "itemId": 4304,
+          "namePt": "Couro Grosso",
+          "nameEn": "Thick Leather",
+          "count": 14,
+          "vendorBuyCopper": 1200
+        },
+        {
+          "itemId": 8167,
+          "namePt": "Escama de Tartaruga",
+          "nameEn": "Turtle Scale",
+          "count": 24
+        },
+        {
+          "itemId": 8343,
+          "namePt": "Fio Grosso de Seda",
+          "nameEn": "Heavy Silken Thread",
+          "count": 1,
+          "vendorBuyCopper": 2000
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Elmo de Escama de Tartaruga nv 41 — boa venda no NPC/AH."
+    },
+    {
       "spellId": 10548,
-      "itemId": 8197,
-      "namePt": "Botas da Escapada Noturna",
-      "nameEn": "Nightscape Boots",
+      "itemId": 8193,
+      "namePt": "Calças da Escapada Noturna",
+      "nameEn": "Nightscape Pants",
       "icon": "inv_pants_06",
       "quality": 2,
       "professionId": "leatherworking",
@@ -8680,6 +11468,75 @@
       ],
       "demandTier": "high",
       "demandNotePt": "14 Couros Grossos -> vende direto no NPC por ~1g 66s se o Couro Grosso estiver barato na AH!"
+    },
+    {
+      "spellId": 10556,
+      "itemId": 8197,
+      "namePt": "Botas da Escapada Noturna",
+      "nameEn": "Nightscape Boots",
+      "icon": "inv_boots_05",
+      "quality": 2,
+      "professionId": "leatherworking",
+      "requiredSkill": 235,
+      "outputCount": 1,
+      "craftSeconds": 10,
+      "vendorSellCopper": 15800,
+      "reagents": [
+        {
+          "itemId": 4304,
+          "namePt": "Couro Grosso",
+          "nameEn": "Thick Leather",
+          "count": 16,
+          "vendorBuyCopper": 1200
+        },
+        {
+          "itemId": 8343,
+          "namePt": "Fio Grosso de Seda",
+          "nameEn": "Heavy Silken Thread",
+          "count": 2,
+          "vendorBuyCopper": 2000
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Botas furtivas (+Furtividade para Ladinos/Druidas) — alta procura na AH!"
+    },
+    {
+      "spellId": 19052,
+      "itemId": 15086,
+      "namePt": "Bandana de Couro Maléfico",
+      "nameEn": "Wicked Leather Headband",
+      "icon": "inv_misc_bandana_03",
+      "quality": 2,
+      "professionId": "leatherworking",
+      "requiredSkill": 260,
+      "outputCount": 1,
+      "craftSeconds": 9,
+      "vendorSellCopper": 16900,
+      "reagents": [
+        {
+          "itemId": 8170,
+          "namePt": "Couro Rústico",
+          "nameEn": "Rugged Leather",
+          "count": 12,
+          "vendorBuyCopper": 2000
+        },
+        {
+          "itemId": 2325,
+          "namePt": "Pigmento Preto",
+          "nameEn": "Black Dye",
+          "count": 1,
+          "vendorBuyCopper": 100
+        },
+        {
+          "itemId": 14341,
+          "namePt": "Fio Rúnico",
+          "nameEn": "Rune Thread",
+          "count": 1,
+          "vendorBuyCopper": 5000
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "Shuffle clássico de fim de progressão: 12 Couros Rústicos -> vende no NPC ou desencanta em Pó Ilusório!"
     },
     {
       "spellId": 19047,
@@ -9106,11 +11963,10 @@
       "vendorSellCopper": 125,
       "reagents": [
         {
-          "itemId": 3357,
-          "namePt": "Raiz-da-vida",
+          "itemId": 3369,
+          "namePt": "Musgo de Tumba",
           "nameEn": "Grave Moss",
-          "count": 1,
-          "vendorBuyCopper": 300
+          "count": 1
         },
         {
           "itemId": 3356,
@@ -9181,11 +12037,11 @@
       "vendorSellCopper": 125,
       "reagents": [
         {
-          "itemId": 3358,
-          "namePt": "Bigode-de-hadggar",
+          "itemId": 3357,
+          "namePt": "Raiz-da-vida",
           "nameEn": "Liferoot",
           "count": 1,
-          "vendorBuyCopper": 700
+          "vendorBuyCopper": 300
         },
         {
           "itemId": 3356,
@@ -9280,22 +12136,95 @@
       "demandNotePt": "1 Folha-pálida + 1 Aço-flor Silvestre — vende rápido para masmorras e skips."
     },
     {
-      "spellId": 11461,
-      "itemId": 6149,
-      "namePt": "Poção Maior de Mana",
-      "nameEn": "Greater Mana Potion",
-      "icon": "inv_potion_73",
+      "spellId": 7258,
+      "itemId": 6049,
+      "namePt": "Poção de Proteção contra o Fogo",
+      "nameEn": "Fire Protection Potion",
+      "icon": "inv_potion_16",
       "quality": 1,
       "professionId": "alchemy",
-      "requiredSkill": 205,
+      "requiredSkill": 165,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 150,
+      "reagents": [
+        {
+          "itemId": 4402,
+          "namePt": "Pequena Bolsa de Chamas",
+          "nameEn": "Small Flame Sac",
+          "count": 1
+        },
+        {
+          "itemId": 6359,
+          "namePt": "Pargo Pinafogo",
+          "nameEn": "Firefin Snapper",
+          "count": 2
+        },
+        {
+          "itemId": 3372,
+          "namePt": "Ampola Chumbada",
+          "nameEn": "Leaded Vial",
+          "count": 1,
+          "vendorBuyCopper": 40
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "1 Bolsa de Chamas Pequena + 1 Óleo de Fogo — grande saída para PvP e Raids!"
+    },
+    {
+      "spellId": 3452,
+      "itemId": 3825,
+      "namePt": "Elixir de Fortitude Inferior",
+      "nameEn": "Elixir of Lesser Fortitude",
+      "icon": "inv_potion_43",
+      "quality": 1,
+      "professionId": "alchemy",
+      "requiredSkill": 175,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 150,
+      "reagents": [
+        {
+          "itemId": 3355,
+          "namePt": "Ácera-agreste",
+          "nameEn": "Wild Steelbloom",
+          "count": 1,
+          "vendorBuyCopper": 200
+        },
+        {
+          "itemId": 3821,
+          "namePt": "Espinheira-dourada",
+          "nameEn": "Goldthorn",
+          "count": 1
+        },
+        {
+          "itemId": 3372,
+          "namePt": "Ampola Chumbada",
+          "nameEn": "Leaded Vial",
+          "count": 1,
+          "vendorBuyCopper": 40
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "1 Aço-flor Silvestre + 1 Espinho-dourado (+Vida máxima para tanks e leveling)."
+    },
+    {
+      "spellId": 7259,
+      "itemId": 6050,
+      "namePt": "Poção de Proteção contra o Gelo",
+      "nameEn": "Frost Protection Potion",
+      "icon": "inv_potion_13",
+      "quality": 1,
+      "professionId": "alchemy",
+      "requiredSkill": 190,
       "outputCount": 1,
       "craftSeconds": 4,
       "vendorSellCopper": 200,
       "reagents": [
         {
-          "itemId": 3359,
-          "namePt": "Khadgar's Whisker",
-          "nameEn": "Khadgar's Whisker",
+          "itemId": 3819,
+          "namePt": "Boquinha-do-inverno",
+          "nameEn": "Wintersbite",
           "count": 1
         },
         {
@@ -9313,7 +12242,300 @@
         }
       ],
       "demandTier": "high",
+      "demandNotePt": "1 Invernalia + 1 Espinho-dourado — procurada contra Magos em PvP e chefes de gelo."
+    },
+    {
+      "spellId": 7256,
+      "itemId": 6052,
+      "namePt": "Poção de Proteção contra a Natureza",
+      "nameEn": "Nature Protection Potion",
+      "icon": "inv_potion_06",
+      "quality": 1,
+      "professionId": "alchemy",
+      "requiredSkill": 190,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 200,
+      "reagents": [
+        {
+          "itemId": 3357,
+          "namePt": "Raiz-da-vida",
+          "nameEn": "Liferoot",
+          "count": 1,
+          "vendorBuyCopper": 300
+        },
+        {
+          "itemId": 3820,
+          "namePt": "Estrangulalga",
+          "nameEn": "Stranglekelp",
+          "count": 1
+        },
+        {
+          "itemId": 3372,
+          "namePt": "Ampola Chumbada",
+          "nameEn": "Leaded Vial",
+          "count": 1,
+          "vendorBuyCopper": 40
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "1 Raiz-da-vida + 1 Estrangulalga -> venda altíssima para Maraudon, Zul'Gurub e Ahn'Qiraj!"
+    },
+    {
+      "spellId": 3454,
+      "itemId": 3829,
+      "namePt": "Óleo Gélido",
+      "nameEn": "Frost Oil",
+      "icon": "inv_potion_20",
+      "quality": 1,
+      "professionId": "alchemy",
+      "requiredSkill": 200,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 250,
+      "reagents": [
+        {
+          "itemId": 3358,
+          "namePt": "Bigode-de-hadggar",
+          "nameEn": "Khadgar's Whisker",
+          "count": 4,
+          "vendorBuyCopper": 700
+        },
+        {
+          "itemId": 3819,
+          "namePt": "Boquinha-do-inverno",
+          "nameEn": "Wintersbite",
+          "count": 2
+        },
+        {
+          "itemId": 3372,
+          "namePt": "Ampola Chumbada",
+          "nameEn": "Leaded Vial",
+          "count": 1,
+          "vendorBuyCopper": 40
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "4 Bigodes-de-khadgar + 2 Invernadias -> exigido em missões dos Ermos/Alterac, ótima margem!"
+    },
+    {
+      "spellId": 11461,
+      "itemId": 6149,
+      "namePt": "Poção Maior de Mana",
+      "nameEn": "Greater Mana Potion",
+      "icon": "inv_potion_73",
+      "quality": 1,
+      "professionId": "alchemy",
+      "requiredSkill": 205,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 200,
+      "reagents": [
+        {
+          "itemId": 3358,
+          "namePt": "Bigode-de-hadggar",
+          "nameEn": "Khadgar's Whisker",
+          "count": 1,
+          "vendorBuyCopper": 700
+        },
+        {
+          "itemId": 3821,
+          "namePt": "Espinheira-dourada",
+          "nameEn": "Goldthorn",
+          "count": 1
+        },
+        {
+          "itemId": 3372,
+          "namePt": "Ampola Chumbada",
+          "nameEn": "Leaded Vial",
+          "count": 1,
+          "vendorBuyCopper": 40
+        }
+      ],
+      "demandTier": "high",
       "demandNotePt": "1 Bigode-de-khadgar + 1 Espinho-dourado."
+    },
+    {
+      "spellId": 11464,
+      "itemId": 8956,
+      "namePt": "Óleo de Imolação",
+      "nameEn": "Oil of Immolation",
+      "icon": "inv_potion_11",
+      "quality": 1,
+      "professionId": "alchemy",
+      "requiredSkill": 205,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 200,
+      "reagents": [
+        {
+          "itemId": 4625,
+          "namePt": "Ignídea",
+          "nameEn": "Firebloom",
+          "count": 1
+        },
+        {
+          "itemId": 3821,
+          "namePt": "Espinheira-dourada",
+          "nameEn": "Goldthorn",
+          "count": 1
+        },
+        {
+          "itemId": 8925,
+          "namePt": "Ampola de Cristal",
+          "nameEn": "Crystal Vial",
+          "count": 1,
+          "vendorBuyCopper": 500
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "1 Ignídea + 1 Espinho-dourado -> dano de fogo em área constante (favorito de Paladinos/Tanks AoE!)."
+    },
+    {
+      "spellId": 11460,
+      "itemId": 9030,
+      "namePt": "Poção de Restauração",
+      "nameEn": "Restorative Potion",
+      "icon": "inv_potion_01",
+      "quality": 1,
+      "professionId": "alchemy",
+      "requiredSkill": 210,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 250,
+      "reagents": [
+        {
+          "itemId": 7067,
+          "namePt": "Terra Elemental",
+          "nameEn": "Elemental Earth",
+          "count": 1
+        },
+        {
+          "itemId": 3821,
+          "namePt": "Espinheira-dourada",
+          "nameEn": "Goldthorn",
+          "count": 1
+        },
+        {
+          "itemId": 8925,
+          "namePt": "Ampola de Cristal",
+          "nameEn": "Crystal Vial",
+          "count": 1,
+          "vendorBuyCopper": 500
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "1 Terra Elemental + 1 Espinho-dourado -> remove maldições/venenos/magia a cada 5s!"
+    },
+    {
+      "spellId": 11457,
+      "itemId": 3928,
+      "namePt": "Poção Superior de Cura",
+      "nameEn": "Superior Healing Potion",
+      "icon": "inv_potion_53",
+      "quality": 1,
+      "professionId": "alchemy",
+      "requiredSkill": 215,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 250,
+      "reagents": [
+        {
+          "itemId": 8838,
+          "namePt": "Ervassol",
+          "nameEn": "Sungrass",
+          "count": 1
+        },
+        {
+          "itemId": 3358,
+          "namePt": "Bigode-de-hadggar",
+          "nameEn": "Khadgar's Whisker",
+          "count": 1,
+          "vendorBuyCopper": 700
+        },
+        {
+          "itemId": 8925,
+          "namePt": "Ampola de Cristal",
+          "nameEn": "Crystal Vial",
+          "count": 1,
+          "vendorBuyCopper": 500
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "1 Erva-do-sol + 1 Bigode-de-khadgar — poção de cura de alto giro do nv 35 ao 52!"
+    },
+    {
+      "spellId": 11468,
+      "itemId": 9155,
+      "namePt": "Elixir Arcano",
+      "nameEn": "Arcane Elixir",
+      "icon": "inv_potion_30",
+      "quality": 1,
+      "professionId": "alchemy",
+      "requiredSkill": 235,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 300,
+      "reagents": [
+        {
+          "itemId": 8839,
+          "namePt": "Ervacega",
+          "nameEn": "Blindweed",
+          "count": 1
+        },
+        {
+          "itemId": 3821,
+          "namePt": "Espinheira-dourada",
+          "nameEn": "Goldthorn",
+          "count": 1
+        },
+        {
+          "itemId": 8925,
+          "namePt": "Ampola de Cristal",
+          "nameEn": "Crystal Vial",
+          "count": 1,
+          "vendorBuyCopper": 500
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "1 Erva-cega + 1 Espinho-dourado -> +20 Dano Mágico para todos os casters!"
+    },
+    {
+      "spellId": 11472,
+      "itemId": 9172,
+      "namePt": "Poção de Invisibilidade",
+      "nameEn": "Invisibility Potion",
+      "icon": "inv_potion_25",
+      "quality": 1,
+      "professionId": "alchemy",
+      "requiredSkill": 235,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 350,
+      "reagents": [
+        {
+          "itemId": 8845,
+          "namePt": "Cogumelo-fantasma",
+          "nameEn": "Ghost Mushroom",
+          "count": 1,
+          "vendorBuyCopper": 1500
+        },
+        {
+          "itemId": 8838,
+          "namePt": "Ervassol",
+          "nameEn": "Sungrass",
+          "count": 1
+        },
+        {
+          "itemId": 8925,
+          "namePt": "Ampola de Cristal",
+          "nameEn": "Crystal Vial",
+          "count": 1,
+          "vendorBuyCopper": 500
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "1 Cogumelo-fantasma + 1 Erva-do-sol — altíssima demanda!"
     },
     {
       "spellId": 11479,
@@ -9352,29 +12574,28 @@
       "demandNotePt": "1 Erva-do-sol + 1 Espinho-dourado (+25 Agilidade)."
     },
     {
-      "spellId": 11472,
-      "itemId": 9172,
-      "namePt": "Poção de Invisibilidade",
-      "nameEn": "Invisibility Potion",
-      "icon": "inv_potion_25",
+      "spellId": 11476,
+      "itemId": 9088,
+      "namePt": "Dádiva de Arthas",
+      "nameEn": "Gift of Arthas",
+      "icon": "inv_potion_28",
       "quality": 1,
       "professionId": "alchemy",
-      "requiredSkill": 235,
+      "requiredSkill": 240,
       "outputCount": 1,
       "craftSeconds": 4,
-      "vendorSellCopper": 350,
+      "vendorSellCopper": 250,
       "reagents": [
         {
-          "itemId": 8845,
-          "namePt": "Cogumelo-fantasma",
-          "nameEn": "Ghost Mushroom",
-          "count": 1,
-          "vendorBuyCopper": 1500
+          "itemId": 8836,
+          "namePt": "Lágrimas-de-arthas",
+          "nameEn": "Arthas' Tears",
+          "count": 1
         },
         {
-          "itemId": 8838,
-          "namePt": "Ervassol",
-          "nameEn": "Sungrass",
+          "itemId": 8839,
+          "namePt": "Ervacega",
+          "nameEn": "Blindweed",
           "count": 1
         },
         {
@@ -9386,7 +12607,209 @@
         }
       ],
       "demandTier": "high",
-      "demandNotePt": "1 Cogumelo-fantasma + 1 Erva-do-sol — altíssima demanda!"
+      "demandNotePt": "1 Lágrimas-de-arthas + 1 Erva-cega -> debuff de dano físico extra em chefes de raid!"
+    },
+    {
+      "spellId": 11480,
+      "itemId": 9206,
+      "namePt": "Elixir de Força Maior",
+      "nameEn": "Elixir of Greater Strength",
+      "icon": "inv_potion_61",
+      "quality": 1,
+      "professionId": "alchemy",
+      "requiredSkill": 245,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 300,
+      "reagents": [
+        {
+          "itemId": 8838,
+          "namePt": "Ervassol",
+          "nameEn": "Sungrass",
+          "count": 1
+        },
+        {
+          "itemId": 8846,
+          "namePt": "Sangue-de-grom",
+          "nameEn": "Gromsblood",
+          "count": 1,
+          "vendorBuyCopper": 1000
+        },
+        {
+          "itemId": 8925,
+          "namePt": "Ampola de Cristal",
+          "nameEn": "Crystal Vial",
+          "count": 1,
+          "vendorBuyCopper": 500
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "1 Erva-do-sol + 1 Sangue-de-grom (+25 Força)."
+    },
+    {
+      "spellId": 25146,
+      "itemId": 7068,
+      "namePt": "Fogo Elemental",
+      "nameEn": "Elemental Fire",
+      "icon": "spell_fire_fire",
+      "quality": 1,
+      "professionId": "alchemy",
+      "requiredSkill": 250,
+      "outputCount": 3,
+      "craftSeconds": 10,
+      "vendorSellCopper": 400,
+      "reagents": [
+        {
+          "itemId": 7077,
+          "namePt": "Coração de Fogo",
+          "nameEn": "Heart of Fire",
+          "count": 1
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "Transmutação de Fogo Elemental (apenas 10 min de recarga!): 1 Coração de Fogo vira 3 Fogos Elementais!"
+    },
+    {
+      "spellId": 11478,
+      "itemId": 9264,
+      "namePt": "Elixir de Poder Sombrio",
+      "nameEn": "Elixir of Shadow Power",
+      "icon": "inv_potion_46",
+      "quality": 1,
+      "professionId": "alchemy",
+      "requiredSkill": 250,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 350,
+      "reagents": [
+        {
+          "itemId": 8845,
+          "namePt": "Cogumelo-fantasma",
+          "nameEn": "Ghost Mushroom",
+          "count": 3,
+          "vendorBuyCopper": 1500
+        },
+        {
+          "itemId": 8925,
+          "namePt": "Ampola de Cristal",
+          "nameEn": "Crystal Vial",
+          "count": 1,
+          "vendorBuyCopper": 500
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "3 Cogumelos-fantasma -> +40 Dano de Sombra (obrigatório para Bruxos e Sacerdotes Sombra!)."
+    },
+    {
+      "spellId": 11477,
+      "itemId": 9224,
+      "namePt": "Poção da Matança de Demônios",
+      "nameEn": "Potion of Demon Slaying",
+      "icon": "inv_potion_27",
+      "quality": 1,
+      "professionId": "alchemy",
+      "requiredSkill": 250,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 350,
+      "reagents": [
+        {
+          "itemId": 8846,
+          "namePt": "Sangue-de-grom",
+          "nameEn": "Gromsblood",
+          "count": 1,
+          "vendorBuyCopper": 1000
+        },
+        {
+          "itemId": 8845,
+          "namePt": "Cogumelo-fantasma",
+          "nameEn": "Ghost Mushroom",
+          "count": 1,
+          "vendorBuyCopper": 1500
+        },
+        {
+          "itemId": 8925,
+          "namePt": "Ampola de Cristal",
+          "nameEn": "Crystal Vial",
+          "count": 1,
+          "vendorBuyCopper": 500
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "1 Sangue-de-grom + 1 Cogumelo-fantasma -> +265 Poder de Ataque contra demônios!"
+    },
+    {
+      "spellId": 3453,
+      "itemId": 3387,
+      "namePt": "Poção de Invulnerabilidade Limitada",
+      "nameEn": "Limited Invulnerability Potion",
+      "icon": "inv_potion_62",
+      "quality": 1,
+      "professionId": "alchemy",
+      "requiredSkill": 250,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 350,
+      "reagents": [
+        {
+          "itemId": 8839,
+          "namePt": "Ervacega",
+          "nameEn": "Blindweed",
+          "count": 2
+        },
+        {
+          "itemId": 8845,
+          "namePt": "Cogumelo-fantasma",
+          "nameEn": "Ghost Mushroom",
+          "count": 1,
+          "vendorBuyCopper": 1500
+        },
+        {
+          "itemId": 8925,
+          "namePt": "Ampola de Cristal",
+          "nameEn": "Crystal Vial",
+          "count": 1,
+          "vendorBuyCopper": 500
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "2 Ervas-cegas + 1 Cogumelo-fantasma -> Imunidade física por 6s (LIP), um dos maiores lucros de toda a Alquimia!"
+    },
+    {
+      "spellId": 17553,
+      "itemId": 13443,
+      "namePt": "Poção Superior de Mana",
+      "nameEn": "Superior Mana Potion",
+      "icon": "inv_potion_74",
+      "quality": 1,
+      "professionId": "alchemy",
+      "requiredSkill": 260,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 350,
+      "reagents": [
+        {
+          "itemId": 8838,
+          "namePt": "Ervassol",
+          "nameEn": "Sungrass",
+          "count": 2
+        },
+        {
+          "itemId": 8839,
+          "namePt": "Ervacega",
+          "nameEn": "Blindweed",
+          "count": 2
+        },
+        {
+          "itemId": 8925,
+          "namePt": "Ampola de Cristal",
+          "nameEn": "Crystal Vial",
+          "count": 1,
+          "vendorBuyCopper": 500
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "2 Ervas-do-sol + 2 Ervas-cegas -> excelente saída e custo-benefício!"
     },
     {
       "spellId": 17551,
@@ -9814,6 +13237,43 @@
       "demandNotePt": "4 Panos de Seda -> 1 Peça de Seda."
     },
     {
+      "spellId": 8762,
+      "itemId": 7048,
+      "namePt": "Capuz de Seda Lazúli",
+      "nameEn": "Azure Silk Hood",
+      "icon": "inv_helmet_29",
+      "quality": 2,
+      "professionId": "tailoring",
+      "requiredSkill": 145,
+      "outputCount": 1,
+      "craftSeconds": 6,
+      "vendorSellCopper": 2100,
+      "reagents": [
+        {
+          "itemId": 4306,
+          "namePt": "Seda",
+          "nameEn": "Silk Cloth",
+          "count": 8
+        },
+        {
+          "itemId": 6260,
+          "namePt": "Pigmento Azul",
+          "nameEn": "Blue Dye",
+          "count": 2,
+          "vendorBuyCopper": 50
+        },
+        {
+          "itemId": 2321,
+          "namePt": "Fio Delicado",
+          "nameEn": "Fine Thread",
+          "count": 1,
+          "vendorBuyCopper": 100
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Capuz de Seda (+Dano de Gelo) barato de fabricar."
+    },
+    {
       "spellId": 3813,
       "itemId": 4245,
       "namePt": "Mochila Pequena de Seda",
@@ -9874,6 +13334,147 @@
       "demandNotePt": "5 Panos de Tecido Mágico -> 1 Peça de Tecido Mágico."
     },
     {
+      "spellId": 8782,
+      "itemId": 7058,
+      "namePt": "Colete de Seda Carmesim",
+      "nameEn": "Crimson Silk Vest",
+      "icon": "inv_shirt_red_01",
+      "quality": 2,
+      "professionId": "tailoring",
+      "requiredSkill": 185,
+      "outputCount": 1,
+      "craftSeconds": 7,
+      "vendorSellCopper": 5000,
+      "reagents": [
+        {
+          "itemId": 4306,
+          "namePt": "Seda",
+          "nameEn": "Silk Cloth",
+          "count": 16
+        },
+        {
+          "itemId": 2604,
+          "namePt": "Pigmento Vermelho",
+          "nameEn": "Red Dye",
+          "count": 2,
+          "vendorBuyCopper": 50
+        },
+        {
+          "itemId": 2321,
+          "namePt": "Fio Delicado",
+          "nameEn": "Fine Thread",
+          "count": 2,
+          "vendorBuyCopper": 100
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "16 Panos de Seda -> vende bem no NPC (~50s) ou desencanta em Pó da Visão!"
+    },
+    {
+      "spellId": 8786,
+      "itemId": 7062,
+      "namePt": "Pantalonas de Seda Carmesim",
+      "nameEn": "Crimson Silk Pantaloons",
+      "icon": "inv_pants_06",
+      "quality": 2,
+      "professionId": "tailoring",
+      "requiredSkill": 195,
+      "outputCount": 1,
+      "craftSeconds": 7,
+      "vendorSellCopper": 6100,
+      "reagents": [
+        {
+          "itemId": 4306,
+          "namePt": "Seda",
+          "nameEn": "Silk Cloth",
+          "count": 16
+        },
+        {
+          "itemId": 2604,
+          "namePt": "Pigmento Vermelho",
+          "nameEn": "Red Dye",
+          "count": 2,
+          "vendorBuyCopper": 50
+        },
+        {
+          "itemId": 4291,
+          "namePt": "Fio de Seda",
+          "nameEn": "Silken Thread",
+          "count": 2,
+          "vendorBuyCopper": 500
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Calças de Seda Carmesim (+Intelecto) ou desencantamento lucrativo."
+    },
+    {
+      "spellId": 12045,
+      "itemId": 9999,
+      "namePt": "Perneiras de Magitrama Preta",
+      "nameEn": "Black Mageweave Leggings",
+      "icon": "inv_pants_09",
+      "quality": 2,
+      "professionId": "tailoring",
+      "requiredSkill": 205,
+      "outputCount": 1,
+      "craftSeconds": 7,
+      "vendorSellCopper": 7200,
+      "reagents": [
+        {
+          "itemId": 4338,
+          "namePt": "Magitrama",
+          "nameEn": "Mageweave Cloth",
+          "count": 10
+        },
+        {
+          "itemId": 4291,
+          "namePt": "Fio de Seda",
+          "nameEn": "Silken Thread",
+          "count": 2,
+          "vendorBuyCopper": 500
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "10 Panos de Tecido Mágico -> perneiras +Intelecto/+Espírito super populares no nv 36!"
+    },
+    {
+      "spellId": 12049,
+      "itemId": 10008,
+      "namePt": "Máscara Branca do Bandido",
+      "nameEn": "White Bandit Mask",
+      "icon": "inv_misc_cape_11",
+      "quality": 2,
+      "professionId": "tailoring",
+      "requiredSkill": 215,
+      "outputCount": 1,
+      "craftSeconds": 6,
+      "vendorSellCopper": 6087,
+      "reagents": [
+        {
+          "itemId": 4338,
+          "namePt": "Magitrama",
+          "nameEn": "Mageweave Cloth",
+          "count": 5
+        },
+        {
+          "itemId": 2324,
+          "namePt": "Alvejante",
+          "nameEn": "Bleach",
+          "count": 1,
+          "vendorBuyCopper": 25
+        },
+        {
+          "itemId": 8343,
+          "namePt": "Fio Grosso de Seda",
+          "nameEn": "Heavy Silken Thread",
+          "count": 1,
+          "vendorBuyCopper": 2000
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "O maior shuffle de Tecido Mágico do WoW: só 5 Panos (1 Peça) -> desencanta em Pó da Visão/Essência Astral ou vende no NPC (~60s)!"
+    },
+    {
       "spellId": 12065,
       "itemId": 10050,
       "namePt": "Bolsa de Magitrama",
@@ -9904,6 +13505,126 @@
       "demandNotePt": "Bolsa de 12 espaços (20 Panos de Tecido Mágico + 2 Fios de Seda) — sempre vende rápido!"
     },
     {
+      "spellId": 12059,
+      "itemId": 10025,
+      "namePt": "Máscara de Umbratrama",
+      "nameEn": "Shadoweave Mask",
+      "icon": "inv_helmet_27",
+      "quality": 2,
+      "professionId": "tailoring",
+      "requiredSkill": 225,
+      "outputCount": 1,
+      "craftSeconds": 8,
+      "vendorSellCopper": 9400,
+      "reagents": [
+        {
+          "itemId": 4338,
+          "namePt": "Magitrama",
+          "nameEn": "Mageweave Cloth",
+          "count": 10
+        },
+        {
+          "itemId": 10285,
+          "namePt": "Seda Sombria",
+          "nameEn": "Shadow Silk",
+          "count": 8
+        },
+        {
+          "itemId": 8343,
+          "namePt": "Fio Grosso de Seda",
+          "nameEn": "Heavy Silken Thread",
+          "count": 2,
+          "vendorBuyCopper": 2000
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Exigida na missão de Alfaiataria em Garganta Abrasadora + ótima para Sacerdotes/Bruxos (+24 Dano de Sombra)!"
+    },
+    {
+      "spellId": 12052,
+      "itemId": 10019,
+      "namePt": "Luvas de Oniritrama",
+      "nameEn": "Dreamweave Gloves",
+      "icon": "inv_gauntlets_18",
+      "quality": 3,
+      "professionId": "tailoring",
+      "requiredSkill": 225,
+      "outputCount": 1,
+      "craftSeconds": 9,
+      "vendorSellCopper": 8800,
+      "reagents": [
+        {
+          "itemId": 4338,
+          "namePt": "Magitrama",
+          "nameEn": "Mageweave Cloth",
+          "count": 20
+        },
+        {
+          "itemId": 8153,
+          "namePt": "Vinha Selvagem",
+          "nameEn": "Wildvine",
+          "count": 4
+        },
+        {
+          "itemId": 10286,
+          "namePt": "Coração das Selvas",
+          "nameEn": "Heart of the Wild",
+          "count": 2
+        },
+        {
+          "itemId": 8343,
+          "namePt": "Fio Grosso de Seda",
+          "nameEn": "Heavy Silken Thread",
+          "count": 2,
+          "vendorBuyCopper": 2000
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Luvas azuis nv 40 (+18 Dano Mágico!) usando Vinhaselvagem + Coração da Selva."
+    },
+    {
+      "spellId": 12055,
+      "itemId": 10021,
+      "namePt": "Colete de Oniritrama",
+      "nameEn": "Dreamweave Vest",
+      "icon": "inv_chest_cloth_25",
+      "quality": 3,
+      "professionId": "tailoring",
+      "requiredSkill": 225,
+      "outputCount": 1,
+      "craftSeconds": 10,
+      "vendorSellCopper": 12500,
+      "reagents": [
+        {
+          "itemId": 4338,
+          "namePt": "Magitrama",
+          "nameEn": "Mageweave Cloth",
+          "count": 30
+        },
+        {
+          "itemId": 8153,
+          "namePt": "Vinha Selvagem",
+          "nameEn": "Wildvine",
+          "count": 6
+        },
+        {
+          "itemId": 10286,
+          "namePt": "Coração das Selvas",
+          "nameEn": "Heart of the Wild",
+          "count": 2
+        },
+        {
+          "itemId": 8343,
+          "namePt": "Fio Grosso de Seda",
+          "nameEn": "Heavy Silken Thread",
+          "count": 2,
+          "vendorBuyCopper": 2000
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Colete azul nv 40 (+18 Dano Mágico + Intelecto/Espírito) — vende excelente para casters!"
+    },
+    {
       "spellId": 12077,
       "itemId": 10024,
       "namePt": "Bandana de Magitrama Preta",
@@ -9932,6 +13653,121 @@
       ],
       "demandTier": "medium",
       "demandNotePt": "15 Panos de Tecido Mágico -> item verde nv 41 ótimo para desencantar em Pó dos Sonhos ou vender no NPC (~1g 01s)!"
+    },
+    {
+      "spellId": 12079,
+      "itemId": 10051,
+      "namePt": "Bolsa de Magitrama Vermelha",
+      "nameEn": "Red Mageweave Bag",
+      "icon": "inv_misc_bag_10_red",
+      "quality": 1,
+      "professionId": "tailoring",
+      "requiredSkill": 235,
+      "outputCount": 1,
+      "craftSeconds": 10,
+      "vendorSellCopper": 5000,
+      "reagents": [
+        {
+          "itemId": 4338,
+          "namePt": "Magitrama",
+          "nameEn": "Mageweave Cloth",
+          "count": 20
+        },
+        {
+          "itemId": 2604,
+          "namePt": "Pigmento Vermelho",
+          "nameEn": "Red Dye",
+          "count": 2,
+          "vendorBuyCopper": 50
+        },
+        {
+          "itemId": 8343,
+          "namePt": "Fio Grosso de Seda",
+          "nameEn": "Heavy Silken Thread",
+          "count": 2,
+          "vendorBuyCopper": 2000
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "Bolsa vermelha de 12 espaços — giro constante na AH."
+    },
+    {
+      "spellId": 12085,
+      "itemId": 10041,
+      "namePt": "Diadema de Oniritrama",
+      "nameEn": "Dreamweave Circlet",
+      "icon": "inv_crown_01",
+      "quality": 3,
+      "professionId": "tailoring",
+      "requiredSkill": 240,
+      "outputCount": 1,
+      "craftSeconds": 10,
+      "vendorSellCopper": 14800,
+      "reagents": [
+        {
+          "itemId": 4338,
+          "namePt": "Magitrama",
+          "nameEn": "Mageweave Cloth",
+          "count": 15
+        },
+        {
+          "itemId": 8153,
+          "namePt": "Vinha Selvagem",
+          "nameEn": "Wildvine",
+          "count": 4
+        },
+        {
+          "itemId": 7911,
+          "namePt": "Minério de Veraprata",
+          "nameEn": "Truesilver Ore",
+          "count": 1
+        },
+        {
+          "itemId": 8343,
+          "namePt": "Fio Grosso de Seda",
+          "nameEn": "Heavy Silken Thread",
+          "count": 2,
+          "vendorBuyCopper": 2000
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Tiara azul nv 45 (+21 Dano Mágico/Cura) — excelente margem de criação!"
+    },
+    {
+      "spellId": 18402,
+      "itemId": 14042,
+      "namePt": "Colete de Brasatrama",
+      "nameEn": "Cindercloth Vest",
+      "icon": "inv_chest_cloth_07",
+      "quality": 2,
+      "professionId": "tailoring",
+      "requiredSkill": 245,
+      "outputCount": 1,
+      "craftSeconds": 9,
+      "vendorSellCopper": 14500,
+      "reagents": [
+        {
+          "itemId": 4338,
+          "namePt": "Magitrama",
+          "nameEn": "Mageweave Cloth",
+          "count": 25
+        },
+        {
+          "itemId": 7077,
+          "namePt": "Coração de Fogo",
+          "nameEn": "Heart of Fire",
+          "count": 1
+        },
+        {
+          "itemId": 14341,
+          "namePt": "Fio Rúnico",
+          "nameEn": "Rune Thread",
+          "count": 1,
+          "vendorBuyCopper": 5000
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "+Dano de Fogo para Magos e Bruxos nv 47+ usando Coração de Fogo."
     },
     {
       "spellId": 18401,
@@ -10088,6 +13924,159 @@
       "demandNotePt": "1 Pedra Pesada -> Pedra de Afiar Pesada (+4 Dano)."
     },
     {
+      "spellId": 3337,
+      "itemId": 3486,
+      "namePt": "Pedra de Amolar Pesada",
+      "nameEn": "Heavy Grinding Stone",
+      "icon": "inv_stone_grindingstone_03",
+      "quality": 1,
+      "professionId": "blacksmithing",
+      "requiredSkill": 125,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 100,
+      "reagents": [
+        {
+          "itemId": 2838,
+          "namePt": "Pedra Pesada",
+          "nameEn": "Heavy Stone",
+          "count": 3
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "3 Pedras Pesadas -> Pedra de Amolar Pesada (usada em dezenas de armas/armaduras nv 28-40!)."
+    },
+    {
+      "spellId": 14379,
+      "itemId": 11128,
+      "namePt": "Bastão Dourado",
+      "nameEn": "Golden Rod",
+      "icon": "inv_staff_10",
+      "quality": 1,
+      "professionId": "blacksmithing",
+      "requiredSkill": 150,
+      "outputCount": 1,
+      "craftSeconds": 6,
+      "vendorSellCopper": 400,
+      "reagents": [
+        {
+          "itemId": 2776,
+          "namePt": "Minério de Ouro",
+          "nameEn": "Gold Ore",
+          "count": 1
+        },
+        {
+          "itemId": 2836,
+          "namePt": "Pedra Bruta",
+          "nameEn": "Coarse Stone",
+          "count": 4
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "Bastão Dourado obrigatório para TODOS os Encantadores no skill 150 — margem altíssima na AH!"
+    },
+    {
+      "spellId": 19666,
+      "itemId": 15869,
+      "namePt": "Chave-mestra de Prata",
+      "nameEn": "Silver Skeleton Key",
+      "icon": "inv_misc_key_03",
+      "quality": 2,
+      "professionId": "blacksmithing",
+      "requiredSkill": 150,
+      "outputCount": 2,
+      "craftSeconds": 5,
+      "vendorSellCopper": 150,
+      "reagents": [
+        {
+          "itemId": 2775,
+          "namePt": "Minério de Prata",
+          "nameEn": "Silver Ore",
+          "count": 1
+        },
+        {
+          "itemId": 2838,
+          "namePt": "Pedra Pesada",
+          "nameEn": "Heavy Stone",
+          "count": 1
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Abre baús trancados até perícia 100 (produz 2 chaves)."
+    },
+    {
+      "spellId": 7223,
+      "itemId": 6041,
+      "namePt": "Corrente de Arma de Aço",
+      "nameEn": "Steel Weapon Chain",
+      "icon": "inv_misc_armorkit_10",
+      "quality": 1,
+      "professionId": "blacksmithing",
+      "requiredSkill": 190,
+      "outputCount": 1,
+      "craftSeconds": 8,
+      "vendorSellCopper": 1200,
+      "reagents": [
+        {
+          "itemId": 2772,
+          "namePt": "Minério de Ferro",
+          "nameEn": "Iron Ore",
+          "count": 8
+        },
+        {
+          "itemId": 3857,
+          "namePt": "Carvão",
+          "nameEn": "Coal",
+          "count": 8,
+          "vendorBuyCopper": 500
+        },
+        {
+          "itemId": 2838,
+          "namePt": "Pedra Pesada",
+          "nameEn": "Heavy Stone",
+          "count": 6
+        },
+        {
+          "itemId": 4234,
+          "namePt": "Couro Pesado",
+          "nameEn": "Heavy Leather",
+          "count": 4,
+          "vendorBuyCopper": 600
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "Corrente de Aço (Imune a Desarmar!) — muito comprada para armas de PvP!"
+    },
+    {
+      "spellId": 19667,
+      "itemId": 15870,
+      "namePt": "Chave-mestra Dourada",
+      "nameEn": "Golden Skeleton Key",
+      "icon": "inv_misc_key_11",
+      "quality": 2,
+      "professionId": "blacksmithing",
+      "requiredSkill": 200,
+      "outputCount": 2,
+      "craftSeconds": 5,
+      "vendorSellCopper": 350,
+      "reagents": [
+        {
+          "itemId": 2776,
+          "namePt": "Minério de Ouro",
+          "nameEn": "Gold Ore",
+          "count": 1
+        },
+        {
+          "itemId": 2838,
+          "namePt": "Pedra Pesada",
+          "nameEn": "Heavy Stone",
+          "count": 1
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Abre baús e portas trancadas até perícia 175 (produz 2 chaves)."
+    },
+    {
       "spellId": 9920,
       "itemId": 7964,
       "namePt": "Pedra de Afiar Maciça",
@@ -10109,6 +14098,87 @@
       ],
       "demandTier": "high",
       "demandNotePt": "1 Pedra Maciça -> Pedra de Afiar Maciça (+6 Dano)."
+    },
+    {
+      "spellId": 9926,
+      "itemId": 7965,
+      "namePt": "Contrapeso Maciço",
+      "nameEn": "Solid Weightstone",
+      "icon": "inv_stone_weightstone_04",
+      "quality": 1,
+      "professionId": "blacksmithing",
+      "requiredSkill": 200,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 100,
+      "reagents": [
+        {
+          "itemId": 7912,
+          "namePt": "Pedra Maciça",
+          "nameEn": "Solid Stone",
+          "count": 1
+        },
+        {
+          "itemId": 4306,
+          "namePt": "Seda",
+          "nameEn": "Silk Cloth",
+          "count": 1
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "1 Pedra Maciça + 1 Pano de Seda -> +6 Dano em maças/cajados."
+    },
+    {
+      "spellId": 9928,
+      "itemId": 7966,
+      "namePt": "Pedra de Amolar Maciça",
+      "nameEn": "Solid Grinding Stone",
+      "icon": "inv_stone_grindingstone_04",
+      "quality": 1,
+      "professionId": "blacksmithing",
+      "requiredSkill": 200,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 200,
+      "reagents": [
+        {
+          "itemId": 7912,
+          "namePt": "Pedra Maciça",
+          "nameEn": "Solid Stone",
+          "count": 4
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "4 Pedras Maciças -> Pedra de Amolar Maciça."
+    },
+    {
+      "spellId": 14380,
+      "itemId": 11144,
+      "namePt": "Bastão de Veraprata",
+      "nameEn": "Truesilver Rod",
+      "icon": "inv_staff_11",
+      "quality": 1,
+      "professionId": "blacksmithing",
+      "requiredSkill": 200,
+      "outputCount": 1,
+      "craftSeconds": 6,
+      "vendorSellCopper": 600,
+      "reagents": [
+        {
+          "itemId": 7911,
+          "namePt": "Minério de Veraprata",
+          "nameEn": "Truesilver Ore",
+          "count": 1
+        },
+        {
+          "itemId": 2838,
+          "namePt": "Pedra Pesada",
+          "nameEn": "Heavy Stone",
+          "count": 3
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "Bastão de Veraprata obrigatório para TODOS os Encantadores no skill 200 — lucro excelente comprando na AH!"
     },
     {
       "spellId": 9974,
@@ -10138,6 +14208,122 @@
       ],
       "demandTier": "high",
       "demandNotePt": "4 Barras de Mithril + 3 Pedras Maciças -> Esporas de Mithril (+Velocidade de Montaria)!"
+    },
+    {
+      "spellId": 9939,
+      "itemId": 7967,
+      "namePt": "Espigão de Escudo de Mithril",
+      "nameEn": "Mithril Shield Spike",
+      "icon": "inv_ingot_08",
+      "quality": 2,
+      "professionId": "blacksmithing",
+      "requiredSkill": 215,
+      "outputCount": 1,
+      "craftSeconds": 8,
+      "vendorSellCopper": 1500,
+      "reagents": [
+        {
+          "itemId": 3858,
+          "namePt": "Minério de Mithril",
+          "nameEn": "Mithril Ore",
+          "count": 4
+        },
+        {
+          "itemId": 7911,
+          "namePt": "Minério de Veraprata",
+          "nameEn": "Truesilver Ore",
+          "count": 2
+        },
+        {
+          "itemId": 7912,
+          "namePt": "Pedra Maciça",
+          "nameEn": "Solid Stone",
+          "count": 4
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "Espigão de Escudo de Mithril (reflete dano ao bloquear — favorito de Guerreiros e Paladinos AoE!)."
+    },
+    {
+      "spellId": 9966,
+      "itemId": 7930,
+      "namePt": "Peitoral Pesado de Mithril",
+      "nameEn": "Heavy Mithril Breastplate",
+      "icon": "inv_chest_plate04",
+      "quality": 2,
+      "professionId": "blacksmithing",
+      "requiredSkill": 230,
+      "outputCount": 1,
+      "craftSeconds": 10,
+      "vendorSellCopper": 16500,
+      "reagents": [
+        {
+          "itemId": 3858,
+          "namePt": "Minério de Mithril",
+          "nameEn": "Mithril Ore",
+          "count": 16
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Peitoral de Placas nv 41 — procurado para ordem de Mithril e guerreiros/paladinos recém-40!"
+    },
+    {
+      "spellId": 9970,
+      "itemId": 7931,
+      "namePt": "Coifa de Mithril",
+      "nameEn": "Mithril Coif",
+      "icon": "inv_helmet_35",
+      "quality": 2,
+      "professionId": "blacksmithing",
+      "requiredSkill": 230,
+      "outputCount": 1,
+      "craftSeconds": 9,
+      "vendorSellCopper": 13900,
+      "reagents": [
+        {
+          "itemId": 3858,
+          "namePt": "Minério de Mithril",
+          "nameEn": "Mithril Ore",
+          "count": 10
+        },
+        {
+          "itemId": 4338,
+          "namePt": "Magitrama",
+          "nameEn": "Mageweave Cloth",
+          "count": 6
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Elmo de Mithril nv 41 usado na trilha da Ordem do Mithril e desencantamento."
+    },
+    {
+      "spellId": 19668,
+      "itemId": 15871,
+      "namePt": "Chave-mestra de Veraprata",
+      "nameEn": "Truesilver Skeleton Key",
+      "icon": "inv_misc_key_08",
+      "quality": 2,
+      "professionId": "blacksmithing",
+      "requiredSkill": 245,
+      "outputCount": 2,
+      "craftSeconds": 5,
+      "vendorSellCopper": 500,
+      "reagents": [
+        {
+          "itemId": 7911,
+          "namePt": "Minério de Veraprata",
+          "nameEn": "Truesilver Ore",
+          "count": 1
+        },
+        {
+          "itemId": 7912,
+          "namePt": "Pedra Maciça",
+          "nameEn": "Solid Stone",
+          "count": 4
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Abre fechaduras até perícia 225 (produz 2 chaves)."
     },
     {
       "spellId": 16641,
@@ -10321,6 +14507,142 @@
       "demandNotePt": "Boneco-alvo salva-vidas em leveling/masmorras — boa procura na AH."
     },
     {
+      "spellId": 3938,
+      "itemId": 4382,
+      "namePt": "Estrutura de Bronze",
+      "nameEn": "Bronze Framework",
+      "icon": "inv_gizmo_bronze_01",
+      "quality": 1,
+      "professionId": "engineering",
+      "requiredSkill": 100,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 600,
+      "reagents": [
+        {
+          "itemId": 2770,
+          "namePt": "Minério de Cobre",
+          "nameEn": "Copper Ore",
+          "count": 1
+        },
+        {
+          "itemId": 2771,
+          "namePt": "Minério de Estanho",
+          "nameEn": "Tin Ore",
+          "count": 1
+        },
+        {
+          "itemId": 2319,
+          "namePt": "Couro Médio",
+          "nameEn": "Medium Leather",
+          "count": 1,
+          "vendorBuyCopper": 200
+        },
+        {
+          "itemId": 2592,
+          "namePt": "Lã",
+          "nameEn": "Wool Cloth",
+          "count": 1
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Componente intermediário usado em Ovelha Explosiva e Bonecos."
+    },
+    {
+      "spellId": 3945,
+      "itemId": 4387,
+      "namePt": "Escora de Ferro",
+      "nameEn": "Iron Strut",
+      "icon": "inv_spear_05",
+      "quality": 1,
+      "professionId": "engineering",
+      "requiredSkill": 140,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 400,
+      "reagents": [
+        {
+          "itemId": 2772,
+          "namePt": "Minério de Ferro",
+          "nameEn": "Iron Ore",
+          "count": 2
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "2 Barras de Ferro -> Escora de Ferro usada em diversas peças de Engenharia."
+    },
+    {
+      "spellId": 3944,
+      "itemId": 4384,
+      "namePt": "Ovelha Explosiva",
+      "nameEn": "Explosive Sheep",
+      "icon": "spell_nature_polymorph",
+      "quality": 1,
+      "professionId": "engineering",
+      "requiredSkill": 150,
+      "outputCount": 1,
+      "craftSeconds": 6,
+      "vendorSellCopper": 500,
+      "reagents": [
+        {
+          "itemId": 2770,
+          "namePt": "Minério de Cobre",
+          "nameEn": "Copper Ore",
+          "count": 2
+        },
+        {
+          "itemId": 2771,
+          "namePt": "Minério de Estanho",
+          "nameEn": "Tin Ore",
+          "count": 2
+        },
+        {
+          "itemId": 2592,
+          "namePt": "Lã",
+          "nameEn": "Wool Cloth",
+          "count": 2
+        },
+        {
+          "itemId": 2319,
+          "namePt": "Couro Médio",
+          "nameEn": "Medium Leather",
+          "count": 1,
+          "vendorBuyCopper": 200
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Ovelha Explosiva para detectar furtivos e dano em área."
+    },
+    {
+      "spellId": 3953,
+      "itemId": 4389,
+      "namePt": "Giroscronatom",
+      "nameEn": "Gyrochronatom",
+      "icon": "inv_misc_pocketwatch_02",
+      "quality": 1,
+      "professionId": "engineering",
+      "requiredSkill": 170,
+      "outputCount": 1,
+      "craftSeconds": 5,
+      "vendorSellCopper": 750,
+      "reagents": [
+        {
+          "itemId": 2772,
+          "namePt": "Minério de Ferro",
+          "nameEn": "Iron Ore",
+          "count": 1
+        },
+        {
+          "itemId": 2776,
+          "namePt": "Minério de Ouro",
+          "nameEn": "Gold Ore",
+          "count": 1
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "Item pedido em missão nos Ermos (Lotwil Veriatus) — jogadores sem Engenharia pagam caro na AH!"
+    },
+    {
       "spellId": 3950,
       "itemId": 4390,
       "namePt": "Granada de Ferro",
@@ -10356,6 +14678,116 @@
       "demandNotePt": "Granada de Ferro (stun em área barato): consumível clássico de PvP do nv 30 ao 60!"
     },
     {
+      "spellId": 12584,
+      "itemId": 10505,
+      "namePt": "Pó Explosivo Maciço",
+      "nameEn": "Solid Blasting Powder",
+      "icon": "inv_misc_powder_black",
+      "quality": 1,
+      "professionId": "engineering",
+      "requiredSkill": 175,
+      "outputCount": 1,
+      "craftSeconds": 2,
+      "vendorSellCopper": 40,
+      "reagents": [
+        {
+          "itemId": 7912,
+          "namePt": "Pedra Maciça",
+          "nameEn": "Solid Stone",
+          "count": 2
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "2 Pedras Maciças -> Pólvora Maciça (base da Carga de Sapador Goblin e bombas de Mithril!)."
+    },
+    {
+      "spellId": 12585,
+      "itemId": 10507,
+      "namePt": "Dinamite Maciça",
+      "nameEn": "Solid Dynamite",
+      "icon": "inv_misc_bomb_06",
+      "quality": 1,
+      "professionId": "engineering",
+      "requiredSkill": 175,
+      "outputCount": 2,
+      "craftSeconds": 3,
+      "vendorSellCopper": 100,
+      "reagents": [
+        {
+          "itemId": 7912,
+          "namePt": "Pedra Maciça",
+          "nameEn": "Solid Stone",
+          "count": 2
+        },
+        {
+          "itemId": 4306,
+          "namePt": "Seda",
+          "nameEn": "Silk Cloth",
+          "count": 1
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "Dinamite Maciça (qualquer jogador sem Engenharia pode usar para missões/pull AoE!)."
+    },
+    {
+      "spellId": 12591,
+      "itemId": 10559,
+      "namePt": "Tubo de Mithril",
+      "nameEn": "Mithril Tube",
+      "icon": "inv_musket_01",
+      "quality": 1,
+      "professionId": "engineering",
+      "requiredSkill": 195,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 400,
+      "reagents": [
+        {
+          "itemId": 3858,
+          "namePt": "Minério de Mithril",
+          "nameEn": "Mithril Ore",
+          "count": 3
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "3 Barras de Mithril -> Tubo de Mithril (exigido em missões e miras!)."
+    },
+    {
+      "spellId": 12594,
+      "itemId": 10560,
+      "namePt": "Gatilho Instável",
+      "nameEn": "Unstable Trigger",
+      "icon": "inv_battery_01",
+      "quality": 1,
+      "professionId": "engineering",
+      "requiredSkill": 200,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 350,
+      "reagents": [
+        {
+          "itemId": 3858,
+          "namePt": "Minério de Mithril",
+          "nameEn": "Mithril Ore",
+          "count": 1
+        },
+        {
+          "itemId": 4338,
+          "namePt": "Magitrama",
+          "nameEn": "Mageweave Cloth",
+          "count": 1
+        },
+        {
+          "itemId": 7912,
+          "namePt": "Pedra Maciça",
+          "nameEn": "Solid Stone",
+          "count": 2
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "Gatilho Instável (ingrediente direto da Carga de Sapador Goblin e Bomba Altamente Explosiva!)."
+    },
+    {
       "spellId": 12619,
       "itemId": 10646,
       "namePt": "Carga Sapadora Goblínica",
@@ -10389,6 +14821,170 @@
       ],
       "demandTier": "high",
       "demandNotePt": "Carga de Sapador Goblin — um dos consumíveis mais lucrativos da Engenharia em Raids e PvP!"
+    },
+    {
+      "spellId": 12599,
+      "itemId": 10514,
+      "namePt": "Bomba de Fragmentação de Mithril",
+      "nameEn": "Mithril Frag Bomb",
+      "icon": "inv_misc_bomb_02",
+      "quality": 1,
+      "professionId": "engineering",
+      "requiredSkill": 205,
+      "outputCount": 3,
+      "craftSeconds": 5,
+      "vendorSellCopper": 200,
+      "reagents": [
+        {
+          "itemId": 3858,
+          "namePt": "Minério de Mithril",
+          "nameEn": "Mithril Ore",
+          "count": 4
+        },
+        {
+          "itemId": 4338,
+          "namePt": "Magitrama",
+          "nameEn": "Mageweave Cloth",
+          "count": 1
+        },
+        {
+          "itemId": 7912,
+          "namePt": "Pedra Maciça",
+          "nameEn": "Solid Stone",
+          "count": 4
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "Bomba de Fragmentação de Mithril (stun em área nv 35+, rende 3 bombas por craft!)."
+    },
+    {
+      "spellId": 12597,
+      "itemId": 10546,
+      "namePt": "Mira Letal",
+      "nameEn": "Deadly Scope",
+      "icon": "inv_misc_spyglass_02",
+      "quality": 1,
+      "professionId": "engineering",
+      "requiredSkill": 210,
+      "outputCount": 1,
+      "craftSeconds": 6,
+      "vendorSellCopper": 1500,
+      "reagents": [
+        {
+          "itemId": 3858,
+          "namePt": "Minério de Mithril",
+          "nameEn": "Mithril Ore",
+          "count": 3
+        },
+        {
+          "itemId": 7909,
+          "namePt": "Água-marinha",
+          "nameEn": "Aquamarine",
+          "count": 2
+        },
+        {
+          "itemId": 4304,
+          "namePt": "Couro Grosso",
+          "nameEn": "Thick Leather",
+          "count": 2,
+          "vendorBuyCopper": 1200
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "+5 Dano em Arcos/Armas de Fogo nv 30+ usando Água-marinha."
+    },
+    {
+      "spellId": 12607,
+      "itemId": 10561,
+      "namePt": "Carcaça de Mithril",
+      "nameEn": "Mithril Casing",
+      "icon": "inv_gizmo_mithrilcasing_01",
+      "quality": 1,
+      "professionId": "engineering",
+      "requiredSkill": 215,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 400,
+      "reagents": [
+        {
+          "itemId": 3858,
+          "namePt": "Minério de Mithril",
+          "nameEn": "Mithril Ore",
+          "count": 3
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "Caixa de Mithril — todo jogador precisa de 1 na missão do Macaco em Un'Goro (margem enorme na AH!)."
+    },
+    {
+      "spellId": 12615,
+      "itemId": 10562,
+      "namePt": "Bomba de Alto-explosivo",
+      "nameEn": "Hi-Explosive Bomb",
+      "icon": "inv_misc_bomb_07",
+      "quality": 1,
+      "professionId": "engineering",
+      "requiredSkill": 235,
+      "outputCount": 2,
+      "craftSeconds": 5,
+      "vendorSellCopper": 350,
+      "reagents": [
+        {
+          "itemId": 3858,
+          "namePt": "Minério de Mithril",
+          "nameEn": "Mithril Ore",
+          "count": 7
+        },
+        {
+          "itemId": 4338,
+          "namePt": "Magitrama",
+          "nameEn": "Mageweave Cloth",
+          "count": 1
+        },
+        {
+          "itemId": 7912,
+          "namePt": "Pedra Maciça",
+          "nameEn": "Solid Stone",
+          "count": 6
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "Bomba de alto impacto para PvP e pulls em masmorras nv 40-55."
+    },
+    {
+      "spellId": 12620,
+      "itemId": 10548,
+      "namePt": "Mira de Francoatirador",
+      "nameEn": "Sniper Scope",
+      "icon": "inv_misc_spyglass_03",
+      "quality": 1,
+      "professionId": "engineering",
+      "requiredSkill": 240,
+      "outputCount": 1,
+      "craftSeconds": 8,
+      "vendorSellCopper": 2500,
+      "reagents": [
+        {
+          "itemId": 3858,
+          "namePt": "Minério de Mithril",
+          "nameEn": "Mithril Ore",
+          "count": 3
+        },
+        {
+          "itemId": 7910,
+          "namePt": "Rubi-estrela",
+          "nameEn": "Star Ruby",
+          "count": 1
+        },
+        {
+          "itemId": 7911,
+          "namePt": "Minério de Veraprata",
+          "nameEn": "Truesilver Ore",
+          "count": 2
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "+7 Dano em Arcos/Armas de Fogo — melhor mira antes de Núcleo Derretido!"
     },
     {
       "spellId": 19799,
@@ -10485,6 +15081,150 @@
       ],
       "demandTier": "high",
       "demandNotePt": "1 Essência Mágica Maior + Lenha Simples -> Varinha nv 13 lendária de leveling (piso de 15s 54c no NPC!)."
+    },
+    {
+      "spellId": 14809,
+      "itemId": 11289,
+      "namePt": "Varinha Mística Inferior",
+      "nameEn": "Lesser Mystic Wand",
+      "icon": "inv_staff_02",
+      "quality": 2,
+      "professionId": "enchanting",
+      "requiredSkill": 155,
+      "outputCount": 1,
+      "craftSeconds": 6,
+      "vendorSellCopper": 5611,
+      "reagents": [
+        {
+          "itemId": 11134,
+          "namePt": "Essência Mística Inferior",
+          "nameEn": "Lesser Mystic Essence",
+          "count": 1
+        },
+        {
+          "itemId": 11083,
+          "namePt": "Pó d'Alma",
+          "nameEn": "Soul Dust",
+          "count": 1
+        },
+        {
+          "itemId": 11291,
+          "namePt": "Estrelenha",
+          "nameEn": "Star Wood",
+          "count": 1,
+          "vendorBuyCopper": 4500
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "Varinha nv 26 excelente para Sacerdotes/Magos/Bruxos (piso garantido de ~56s no NPC!)."
+    },
+    {
+      "spellId": 14810,
+      "itemId": 11290,
+      "namePt": "Varinha Mística Maior",
+      "nameEn": "Greater Mystic Wand",
+      "icon": "inv_wand_07",
+      "quality": 2,
+      "professionId": "enchanting",
+      "requiredSkill": 175,
+      "outputCount": 1,
+      "craftSeconds": 6,
+      "vendorSellCopper": 7634,
+      "reagents": [
+        {
+          "itemId": 11135,
+          "namePt": "Essência Mística Maior",
+          "nameEn": "Greater Mystic Essence",
+          "count": 1
+        },
+        {
+          "itemId": 11137,
+          "namePt": "Pó Visionário",
+          "nameEn": "Vision Dust",
+          "count": 1
+        },
+        {
+          "itemId": 11291,
+          "namePt": "Estrelenha",
+          "nameEn": "Star Wood",
+          "count": 1,
+          "vendorBuyCopper": 4500
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "Varinha nv 30 fortíssima (+DPS alto de leveling, piso de ~76s no NPC!)."
+    },
+    {
+      "spellId": 25126,
+      "itemId": 20746,
+      "namePt": "Óleo Inferior de Teurgo",
+      "nameEn": "Lesser Wizard Oil",
+      "icon": "inv_potion_103",
+      "quality": 1,
+      "professionId": "enchanting",
+      "requiredSkill": 200,
+      "outputCount": 1,
+      "craftSeconds": 5,
+      "vendorSellCopper": 150,
+      "reagents": [
+        {
+          "itemId": 11137,
+          "namePt": "Pó Visionário",
+          "nameEn": "Vision Dust",
+          "count": 3
+        },
+        {
+          "itemId": 3820,
+          "namePt": "Estrangulalga",
+          "nameEn": "Stranglekelp",
+          "count": 2
+        },
+        {
+          "itemId": 3372,
+          "namePt": "Ampola Chumbada",
+          "nameEn": "Leaded Vial",
+          "count": 1,
+          "vendorBuyCopper": 40
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "3 Pós da Visão + 2 Estrangulalgas -> +16 Dano Mágico na arma (5 cargas, vende muito do nv 30 ao 55!)."
+    },
+    {
+      "spellId": 25127,
+      "itemId": 20747,
+      "namePt": "Óleo Inferior de Mana",
+      "nameEn": "Lesser Mana Oil",
+      "icon": "inv_potion_99",
+      "quality": 1,
+      "professionId": "enchanting",
+      "requiredSkill": 250,
+      "outputCount": 1,
+      "craftSeconds": 5,
+      "vendorSellCopper": 300,
+      "reagents": [
+        {
+          "itemId": 11176,
+          "namePt": "Pó Onírico",
+          "nameEn": "Dream Dust",
+          "count": 3
+        },
+        {
+          "itemId": 8831,
+          "namePt": "Lótus Roxo",
+          "nameEn": "Purple Lotus",
+          "count": 2
+        },
+        {
+          "itemId": 8925,
+          "namePt": "Ampola de Cristal",
+          "nameEn": "Crystal Vial",
+          "count": 1,
+          "vendorBuyCopper": 500
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "3 Pós dos Sonhos + 2 Lótus Roxos -> +8 Mana/5s na arma (5 cargas, ótima demanda para Healers!)."
     },
     {
       "spellId": 17180,
@@ -10742,6 +15482,276 @@
       "demandNotePt": "1 Ovo de Raptor + Temperos Picantes -> Comida +6 Vigor / +6 Espírito!"
     },
     {
+      "spellId": 3380,
+      "itemId": 3729,
+      "namePt": "Caldo Reconfortante de Tartaruga",
+      "nameEn": "Soothing Turtle Bisque",
+      "icon": "inv_misc_bowl_01",
+      "quality": 1,
+      "professionId": "cooking",
+      "requiredSkill": 175,
+      "outputCount": 1,
+      "craftSeconds": 3,
+      "vendorSellCopper": 200,
+      "reagents": [
+        {
+          "itemId": 3712,
+          "namePt": "Carne de Tartaruga",
+          "nameEn": "Turtle Meat",
+          "count": 1
+        },
+        {
+          "itemId": 3713,
+          "namePt": "Temperos Reconfortantes",
+          "nameEn": "Soothing Spices",
+          "count": 1,
+          "vendorBuyCopper": 160
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "+8 Vigor / +8 Espírito (também pedida em missão em Contraforte de Eira dos Montes!)."
+    },
+    {
+      "spellId": 4094,
+      "itemId": 4457,
+      "namePt": "Asa de Urubu Grelhada",
+      "nameEn": "Barbecued Buzzard Wing",
+      "icon": "inv_misc_food_18",
+      "quality": 1,
+      "professionId": "cooking",
+      "requiredSkill": 175,
+      "outputCount": 1,
+      "craftSeconds": 3,
+      "vendorSellCopper": 200,
+      "reagents": [
+        {
+          "itemId": 3404,
+          "namePt": "Asa de Urubu",
+          "nameEn": "Buzzard Wing",
+          "count": 1
+        },
+        {
+          "itemId": 2692,
+          "namePt": "Temperos Picantes",
+          "nameEn": "Hot Spices",
+          "count": 1,
+          "vendorBuyCopper": 40
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "+8 Vigor / +8 Espírito — muito comprada na AH para missão nos Ermos!"
+    },
+    {
+      "spellId": 15853,
+      "itemId": 12213,
+      "namePt": "Escondidinho de Carniceiro",
+      "nameEn": "Carrion Surprise",
+      "icon": "inv_misc_food_49",
+      "quality": 1,
+      "professionId": "cooking",
+      "requiredSkill": 175,
+      "outputCount": 1,
+      "craftSeconds": 3,
+      "vendorSellCopper": 200,
+      "reagents": [
+        {
+          "itemId": 12037,
+          "namePt": "Carne Misteriosa",
+          "nameEn": "Mystery Meat",
+          "count": 1
+        },
+        {
+          "itemId": 2692,
+          "namePt": "Temperos Picantes",
+          "nameEn": "Hot Spices",
+          "count": 1,
+          "vendorBuyCopper": 40
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "1 Carne Misteriosa + Temperos Picantes (+8 Vigor / +8 Espírito)."
+    },
+    {
+      "spellId": 15852,
+      "itemId": 12212,
+      "namePt": "Ensopado da Selva",
+      "nameEn": "Jungle Stew",
+      "icon": "inv_drink_17",
+      "quality": 1,
+      "professionId": "cooking",
+      "requiredSkill": 175,
+      "outputCount": 2,
+      "craftSeconds": 3,
+      "vendorSellCopper": 150,
+      "reagents": [
+        {
+          "itemId": 12202,
+          "namePt": "Carne de Tigre",
+          "nameEn": "Tiger Meat",
+          "count": 1
+        },
+        {
+          "itemId": 159,
+          "namePt": "Água Refrescante da Fonte",
+          "nameEn": "Refreshing Spring Water",
+          "count": 1,
+          "vendorBuyCopper": 5
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "1 Carne de Tigre -> rende 2 Ensopados da Selva (+8 Vigor / +8 Espírito)!"
+    },
+    {
+      "spellId": 15851,
+      "itemId": 12210,
+      "namePt": "Raptor Assado",
+      "nameEn": "Roast Raptor",
+      "icon": "inv_misc_food_38",
+      "quality": 1,
+      "professionId": "cooking",
+      "requiredSkill": 175,
+      "outputCount": 1,
+      "craftSeconds": 3,
+      "vendorSellCopper": 200,
+      "reagents": [
+        {
+          "itemId": 12184,
+          "namePt": "Carne de Raptor",
+          "nameEn": "Raptor Flesh",
+          "count": 1
+        },
+        {
+          "itemId": 2692,
+          "namePt": "Temperos Picantes",
+          "nameEn": "Hot Spices",
+          "count": 1,
+          "vendorBuyCopper": 40
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "1 Carne de Raptor + Temperos Picantes (+8 Vigor / +8 Espírito)."
+    },
+    {
+      "spellId": 10687,
+      "itemId": 8364,
+      "namePt": "Truta Cabeça-de-mithril",
+      "nameEn": "Mithril Head Trout",
+      "icon": "inv_misc_fish_02",
+      "quality": 1,
+      "professionId": "cooking",
+      "requiredSkill": 175,
+      "outputCount": 1,
+      "craftSeconds": 3,
+      "vendorSellCopper": 50,
+      "reagents": [
+        {
+          "itemId": 8365,
+          "namePt": "Truta Cabeça-de-mithril Crua",
+          "nameEn": "Raw Mithril Head Trout",
+          "count": 1
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Assa Truta Cabeça-de-mithril sem custo extra de reagente."
+    },
+    {
+      "spellId": 15856,
+      "itemId": 12217,
+      "namePt": "Chili Bafo de Dragão",
+      "nameEn": "Dragonbreath Chili",
+      "icon": "inv_drink_17",
+      "quality": 1,
+      "professionId": "cooking",
+      "requiredSkill": 200,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 300,
+      "reagents": [
+        {
+          "itemId": 12037,
+          "namePt": "Carne Misteriosa",
+          "nameEn": "Mystery Meat",
+          "count": 1
+        },
+        {
+          "itemId": 4402,
+          "namePt": "Pequena Bolsa de Chamas",
+          "nameEn": "Small Flame Sac",
+          "count": 1
+        },
+        {
+          "itemId": 2692,
+          "namePt": "Temperos Picantes",
+          "nameEn": "Hot Spices",
+          "count": 1,
+          "vendorBuyCopper": 40
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "Proc de sopro de fogo corpo a corpo! Super procurada por Guerreiros, Paladinos e Ladinos!"
+    },
+    {
+      "spellId": 7755,
+      "itemId": 6887,
+      "namePt": "Rabo-amarelo Mosqueado",
+      "nameEn": "Spotted Yellowtail",
+      "icon": "inv_misc_fish_01",
+      "quality": 1,
+      "professionId": "cooking",
+      "requiredSkill": 225,
+      "outputCount": 1,
+      "craftSeconds": 3,
+      "vendorSellCopper": 80,
+      "reagents": [
+        {
+          "itemId": 4603,
+          "namePt": "Rabo-amarelo Mosqueado Cru",
+          "nameEn": "Raw Spotted Yellowtail",
+          "count": 1,
+          "vendorBuyCopper": 80
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Comida nv 35 sem custo de tempero."
+    },
+    {
+      "spellId": 20626,
+      "itemId": 16766,
+      "namePt": "Ensopado de Marisco Inframina",
+      "nameEn": "Undermine Clam Chowder",
+      "icon": "inv_drink_17",
+      "quality": 1,
+      "professionId": "cooking",
+      "requiredSkill": 225,
+      "outputCount": 2,
+      "craftSeconds": 4,
+      "vendorSellCopper": 150,
+      "reagents": [
+        {
+          "itemId": 7973,
+          "namePt": "Marisco Boca-grande",
+          "nameEn": "Big-mouth Clam",
+          "count": 2
+        },
+        {
+          "itemId": 2692,
+          "namePt": "Temperos Picantes",
+          "nameEn": "Hot Spices",
+          "count": 1,
+          "vendorBuyCopper": 40
+        },
+        {
+          "itemId": 1179,
+          "namePt": "Leite Gelado",
+          "nameEn": "Ice Cold Milk",
+          "count": 1,
+          "vendorBuyCopper": 125
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "Usa Mariscos Boca-grande (Carne de Marisco Picante) -> rende 2 unidades!"
+    },
+    {
       "spellId": 15855,
       "itemId": 12218,
       "namePt": "Omelete Monstro",
@@ -10772,34 +15782,64 @@
       "demandNotePt": "1 Ovo Gigante + 2 Temperos Calmantes -> +12 Vigor / +12 Espírito."
     },
     {
-      "spellId": 25955,
-      "itemId": 21217,
-      "namePt": "Delícia de Sabichão",
-      "nameEn": "Sagefish Delight",
-      "icon": "inv_misc_fish_21",
+      "spellId": 22480,
+      "itemId": 18045,
+      "namePt": "Filé Macio de Lobo",
+      "nameEn": "Tender Wolf Steak",
+      "icon": "inv_misc_food_47",
       "quality": 1,
       "professionId": "cooking",
-      "requiredSkill": 275,
+      "requiredSkill": 225,
       "outputCount": 1,
       "craftSeconds": 4,
-      "vendorSellCopper": 100,
+      "vendorSellCopper": 350,
       "reagents": [
         {
-          "itemId": 21153,
-          "namePt": "Sabichão Maior Cru",
-          "nameEn": "Raw Greater Sagefish",
+          "itemId": 12208,
+          "namePt": "Carne Tenra de Lobo",
+          "nameEn": "Tender Wolf Meat",
+          "count": 1
+        },
+        {
+          "itemId": 3713,
+          "namePt": "Temperos Reconfortantes",
+          "nameEn": "Soothing Spices",
+          "count": 1,
+          "vendorBuyCopper": 160
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "1 Carne de Lobo Tenra + Temperos Calmantes -> +12 Vigor / +12 Espírito (excelente saída!)."
+    },
+    {
+      "spellId": 18242,
+      "itemId": 13929,
+      "namePt": "Robalo Defumado Picante",
+      "nameEn": "Hot Smoked Bass",
+      "icon": "inv_misc_fish_03",
+      "quality": 1,
+      "professionId": "cooking",
+      "requiredSkill": 240,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 150,
+      "reagents": [
+        {
+          "itemId": 13756,
+          "namePt": "Perca-verão Crua",
+          "nameEn": "Raw Summer Bass",
           "count": 1
         },
         {
           "itemId": 2692,
           "namePt": "Temperos Picantes",
           "nameEn": "Hot Spices",
-          "count": 1,
+          "count": 2,
           "vendorBuyCopper": 40
         }
       ],
-      "demandTier": "high",
-      "demandNotePt": "+6 Mana a cada 5s — super procurado por healers e casters!"
+      "demandTier": "medium",
+      "demandNotePt": "+10 Espírito usando Robalo de Verão Cru."
     },
     {
       "spellId": 18240,
@@ -10860,6 +15900,96 @@
       ],
       "demandTier": "high",
       "demandNotePt": "+8 Mana a cada 5s (comida BiS de Healer em raids!)."
+    },
+    {
+      "spellId": 18244,
+      "itemId": 13932,
+      "namePt": "Salmão Helióscamo Poché",
+      "nameEn": "Poached Sunscale Salmon",
+      "icon": "inv_misc_fish_19",
+      "quality": 1,
+      "professionId": "cooking",
+      "requiredSkill": 250,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 180,
+      "reagents": [
+        {
+          "itemId": 13760,
+          "namePt": "Salmão Helióscamo Cru",
+          "nameEn": "Raw Sunscale Salmon",
+          "count": 1
+        }
+      ],
+      "demandTier": "medium",
+      "demandNotePt": "+6 Vida a cada 5s (zero custo de tempero!)."
+    },
+    {
+      "spellId": 25955,
+      "itemId": 21217,
+      "namePt": "Delícia de Sabichão",
+      "nameEn": "Sagefish Delight",
+      "icon": "inv_misc_fish_21",
+      "quality": 1,
+      "professionId": "cooking",
+      "requiredSkill": 275,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 100,
+      "reagents": [
+        {
+          "itemId": 21153,
+          "namePt": "Sabichão Maior Cru",
+          "nameEn": "Raw Greater Sagefish",
+          "count": 1
+        },
+        {
+          "itemId": 2692,
+          "namePt": "Temperos Picantes",
+          "nameEn": "Hot Spices",
+          "count": 1,
+          "vendorBuyCopper": 40
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "+6 Mana a cada 5s — super procurado por healers e casters!"
+    },
+    {
+      "spellId": 18246,
+      "itemId": 13934,
+      "namePt": "Filé de Parrudo",
+      "nameEn": "Mightfish Steak",
+      "icon": "inv_misc_food_47",
+      "quality": 1,
+      "professionId": "cooking",
+      "requiredSkill": 275,
+      "outputCount": 1,
+      "craftSeconds": 4,
+      "vendorSellCopper": 220,
+      "reagents": [
+        {
+          "itemId": 13754,
+          "namePt": "Parrudo Lustroso Cru",
+          "nameEn": "Raw Glossy Mightfish",
+          "count": 1
+        },
+        {
+          "itemId": 2692,
+          "namePt": "Temperos Picantes",
+          "nameEn": "Hot Spices",
+          "count": 1,
+          "vendorBuyCopper": 40
+        },
+        {
+          "itemId": 3713,
+          "namePt": "Temperos Reconfortantes",
+          "nameEn": "Soothing Spices",
+          "count": 1,
+          "vendorBuyCopper": 160
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "+10 Vigor para Tanks!"
     },
     {
       "spellId": 24801,
@@ -10982,6 +16112,29 @@
       ],
       "demandTier": "medium",
       "demandNotePt": "2 Panos de Lã -> vale 57c no NPC (se o Pano de Lã cair abaixo de 28c na AH, vira ouro garantido no NPC!)."
+    },
+    {
+      "spellId": 7935,
+      "itemId": 6453,
+      "namePt": "Antipeçonha Forte",
+      "nameEn": "Strong Anti-Venom",
+      "icon": "inv_misc_slime_01",
+      "quality": 1,
+      "professionId": "first-aid",
+      "requiredSkill": 130,
+      "outputCount": 1,
+      "craftSeconds": 2,
+      "vendorSellCopper": 70,
+      "reagents": [
+        {
+          "itemId": 1288,
+          "namePt": "Vesícula de Peçonha Grande",
+          "nameEn": "Large Venom Sac",
+          "count": 1
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "1 Bolsa de Veneno Grande -> Antiveneno Forte (remove venenos até nv 35 sem cooldown de poção!)."
     },
     {
       "spellId": 7928,
@@ -11120,6 +16273,29 @@
       ],
       "demandTier": "high",
       "demandNotePt": "2 Panos Rúnicos -> vale 10s no NPC e vende muito para classes sem cura!"
+    },
+    {
+      "spellId": 23787,
+      "itemId": 19440,
+      "namePt": "Antipeçonha Poderoso",
+      "nameEn": "Powerful Anti-Venom",
+      "icon": "inv_drink_14",
+      "quality": 1,
+      "professionId": "first-aid",
+      "requiredSkill": 300,
+      "outputCount": 1,
+      "craftSeconds": 2,
+      "vendorSellCopper": 125,
+      "reagents": [
+        {
+          "itemId": 19441,
+          "namePt": "Vesícula de Peçonha Enorme",
+          "nameEn": "Huge Venom Sac",
+          "count": 1
+        }
+      ],
+      "demandTier": "high",
+      "demandNotePt": "1 Bolsa de Veneno Enorme -> Antiveneno Poderoso (remove Picada de Víbora de Caçador em PvP sem gastar CD de poção!)."
     },
     {
       "spellId": 7183,
@@ -11659,58 +16835,6 @@
       "demandNotePt": "Receita da trilha de progressão do WoW Forever — compare o preço na AH/NPC contra vender os materiais brutos."
     },
     {
-      "spellId": 15855,
-      "itemId": 12210,
-      "namePt": "Raptor Assado",
-      "nameEn": "Roast Raptor",
-      "icon": "inv_misc_food_15",
-      "quality": 1,
-      "professionId": "cooking",
-      "requiredSkill": 190,
-      "outputCount": 1,
-      "craftSeconds": 5,
-      "vendorSellCopper": 0,
-      "reagents": [
-        {
-          "itemId": 12184,
-          "namePt": "Carne de Raptor",
-          "nameEn": "Raptor Flesh",
-          "count": 1
-        }
-      ],
-      "demandTier": "medium",
-      "demandNotePt": "Receita da trilha de progressão do WoW Forever — compare o preço na AH/NPC contra vender os materiais brutos."
-    },
-    {
-      "spellId": 25127,
-      "itemId": 20747,
-      "namePt": "Óleo Inferior de Mana",
-      "nameEn": "Lesser Mana Oil",
-      "icon": "trade_engraving",
-      "quality": 1,
-      "professionId": "enchanting",
-      "requiredSkill": 235,
-      "outputCount": 1,
-      "craftSeconds": 5,
-      "vendorSellCopper": 0,
-      "reagents": [
-        {
-          "itemId": 11176,
-          "namePt": "Pó Onírico",
-          "nameEn": "Dream Dust",
-          "count": 1
-        },
-        {
-          "itemId": 8831,
-          "namePt": "Lótus Roxo",
-          "nameEn": "Purple Lotus",
-          "count": 1
-        }
-      ],
-      "demandTier": "medium",
-      "demandNotePt": "Receita da trilha de progressão do WoW Forever — compare o preço na AH/NPC contra vender os materiais brutos."
-    },
-    {
       "spellId": 3924,
       "itemId": 4361,
       "namePt": "Tubo de Cobre",
@@ -11840,36 +16964,6 @@
           "nameEn": "Nightcrawlers",
           "count": 1,
           "vendorBuyCopper": 100
-        }
-      ],
-      "demandTier": "medium",
-      "demandNotePt": "Receita da trilha de progressão do WoW Forever — compare o preço na AH/NPC contra vender os materiais brutos."
-    },
-    {
-      "spellId": 3953,
-      "itemId": 4382,
-      "namePt": "Estrutura de Bronze",
-      "nameEn": "Bronze Framework",
-      "icon": "trade_engineering",
-      "quality": 1,
-      "professionId": "engineering",
-      "requiredSkill": 120,
-      "outputCount": 1,
-      "craftSeconds": 5,
-      "vendorSellCopper": 0,
-      "reagents": [
-        {
-          "itemId": 2841,
-          "namePt": "Barra de Bronze",
-          "nameEn": "Bronze Bar",
-          "count": 2
-        },
-        {
-          "itemId": 2319,
-          "namePt": "Couro Médio",
-          "nameEn": "Medium Leather",
-          "count": 1,
-          "vendorBuyCopper": 200
         }
       ],
       "demandTier": "medium",
@@ -12044,114 +17138,6 @@
           "nameEn": "Medium Leather",
           "count": 6,
           "vendorBuyCopper": 200
-        }
-      ],
-      "demandTier": "medium",
-      "demandNotePt": "Receita da trilha de progressão do WoW Forever — compare o preço na AH/NPC contra vender os materiais brutos."
-    },
-    {
-      "spellId": 7151,
-      "itemId": 5964,
-      "namePt": "Omoplatas Barbarescas",
-      "nameEn": "Barbaric Shoulders",
-      "icon": "trade_leatherworking",
-      "quality": 2,
-      "professionId": "leatherworking",
-      "requiredSkill": 145,
-      "outputCount": 1,
-      "craftSeconds": 5,
-      "vendorSellCopper": 0,
-      "reagents": [
-        {
-          "itemId": 4234,
-          "namePt": "Couro Pesado",
-          "nameEn": "Heavy Leather",
-          "count": 8,
-          "vendorBuyCopper": 600
-        },
-        {
-          "itemId": 4236,
-          "namePt": "Pelego Pesado Curado",
-          "nameEn": "Cured Heavy Hide",
-          "count": 1
-        }
-      ],
-      "demandTier": "medium",
-      "demandNotePt": "Receita da trilha de progressão do WoW Forever — compare o preço na AH/NPC contra vender os materiais brutos."
-    },
-    {
-      "spellId": 7156,
-      "itemId": 5966,
-      "namePt": "Luvas do Guardião",
-      "nameEn": "Guardian Gloves",
-      "icon": "trade_leatherworking",
-      "quality": 2,
-      "professionId": "leatherworking",
-      "requiredSkill": 160,
-      "outputCount": 1,
-      "craftSeconds": 5,
-      "vendorSellCopper": 0,
-      "reagents": [
-        {
-          "itemId": 4234,
-          "namePt": "Couro Pesado",
-          "nameEn": "Heavy Leather",
-          "count": 4,
-          "vendorBuyCopper": 600
-        },
-        {
-          "itemId": 4236,
-          "namePt": "Pelego Pesado Curado",
-          "nameEn": "Cured Heavy Hide",
-          "count": 1
-        }
-      ],
-      "demandTier": "medium",
-      "demandNotePt": "Receita da trilha de progressão do WoW Forever — compare o preço na AH/NPC contra vender os materiais brutos."
-    },
-    {
-      "spellId": 10507,
-      "itemId": 8176,
-      "namePt": "Bandana da Escapada Noturna",
-      "nameEn": "Nightscape Headband",
-      "icon": "trade_leatherworking",
-      "quality": 2,
-      "professionId": "leatherworking",
-      "requiredSkill": 175,
-      "outputCount": 1,
-      "craftSeconds": 5,
-      "vendorSellCopper": 0,
-      "reagents": [
-        {
-          "itemId": 4304,
-          "namePt": "Couro Grosso",
-          "nameEn": "Thick Leather",
-          "count": 5,
-          "vendorBuyCopper": 1200
-        }
-      ],
-      "demandTier": "medium",
-      "demandNotePt": "Receita da trilha de progressão do WoW Forever — compare o preço na AH/NPC contra vender os materiais brutos."
-    },
-    {
-      "spellId": 10548,
-      "itemId": 8193,
-      "namePt": "Calças da Escapada Noturna",
-      "nameEn": "Nightscape Pants",
-      "icon": "trade_leatherworking",
-      "quality": 2,
-      "professionId": "leatherworking",
-      "requiredSkill": 200,
-      "outputCount": 1,
-      "craftSeconds": 5,
-      "vendorSellCopper": 0,
-      "reagents": [
-        {
-          "itemId": 4304,
-          "namePt": "Couro Grosso",
-          "nameEn": "Thick Leather",
-          "count": 14,
-          "vendorBuyCopper": 1200
         }
       ],
       "demandTier": "medium",

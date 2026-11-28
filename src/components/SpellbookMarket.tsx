@@ -37,7 +37,11 @@ import { RichTextWithMoney, WowMoney } from "./WowMoney";
 const DB = rawDb as unknown as ForeverProfessionsDatabase;
 const ITEMS_PER_PAGE = 8;
 
-type SortMode = "best_overall" | "best_gather" | "best_craft" | "easiest_route";
+type StrategyMode =
+  | "best_overall"
+  | "only_gather"
+  | "gather_and_craft"
+  | "buy_and_craft";
 type OverviewSubTab = "items" | "professions";
 type ScreenView = "gate" | "grimoire";
 
@@ -65,11 +69,12 @@ export function SpellbookMarket() {
 
   const [activeTab, setActiveTab] = useState<"overview" | ProfessionId>("overview");
   const [overviewMode, setOverviewMode] = useState<OverviewSubTab>("items");
+  const [minLevel, setMinLevel] = useState<number>(1);
   const [maxLevel, setMaxLevel] = useState<number>(60);
   const [maxSkill, setMaxSkill] = useState<number>(300);
   const [activePreset, setActivePreset] = useState<string>("all");
   const [searchQuery, setSearchQuery] = useState<string>("");
-  const [sortMode, setSortMode] = useState<SortMode>("best_overall");
+  const [strategyMode, setStrategyMode] = useState<StrategyMode>("best_overall");
   const [currentPage, setCurrentPage] = useState<number>(1);
 
   const [hoveredRow, setHoveredRow] = useState<{
@@ -214,15 +219,23 @@ export function SpellbookMarket() {
     setCurrentPage(1);
     if (preset === "my_char" && detectedMainChar) {
       const lvl = Math.max(10, detectedMainChar.level);
+      setMinLevel(1);
       setMaxLevel(lvl);
       setMaxSkill(skillCapForLevel(lvl));
     } else if (preset === "1-20") {
+      setMinLevel(1);
       setMaxLevel(20);
       setMaxSkill(125);
     } else if (preset === "21-40") {
+      setMinLevel(21);
       setMaxLevel(40);
       setMaxSkill(225);
+    } else if (preset === "30-50") {
+      setMinLevel(30);
+      setMaxLevel(50);
+      setMaxSkill(265);
     } else {
+      setMinLevel(1);
       setMaxLevel(60);
       setMaxSkill(300);
     }
@@ -230,38 +243,54 @@ export function SpellbookMarket() {
 
   const analysis = useMemo(() => {
     return analyzeMarket(DB, auctionData, {
+      minCharLevel: minLevel,
       maxCharLevel: maxLevel,
       maxSkill: maxSkill,
       professionFilter: activeTab === "overview" ? "all" : activeTab,
       searchQuery,
       locale,
     });
-  }, [auctionData, maxLevel, maxSkill, activeTab, searchQuery, locale]);
+  }, [auctionData, minLevel, maxLevel, maxSkill, activeTab, searchQuery, locale]);
 
   const sortedRows = useMemo(() => {
-    const copy = [...analysis.rows];
-    if (sortMode === "best_gather") {
+    let copy = [...analysis.rows];
+    if (strategyMode === "only_gather") {
+      copy = copy.filter((r) => r.gatherCopperPerHour > 0 || !auctionData);
       copy.sort((a, b) => b.gatherCopperPerHour - a.gatherCopperPerHour);
-    } else if (sortMode === "best_craft") {
+    } else if (strategyMode === "gather_and_craft") {
+      copy = copy.filter(
+        (r) => r.bestCraft !== null && (r.bestCraft.gatherAndCraftCopperPerHour > 0 || !auctionData)
+      );
       copy.sort(
         (a, b) =>
           (b.bestCraft?.gatherAndCraftCopperPerHour ?? 0) -
           (a.bestCraft?.gatherAndCraftCopperPerHour ?? 0)
       );
-    } else if (sortMode === "easiest_route") {
-      const rankRoute = { compact: 3, moderate: 2, spread: 1, dungeon_or_elite: 0 };
-      copy.sort((a, b) => {
-        const diff =
-          rankRoute[b.material.routeQuality] - rankRoute[a.material.routeQuality];
-        return diff !== 0
-          ? diff
-          : b.bestOverallCopperPerHour - a.bestOverallCopperPerHour;
+    } else if (strategyMode === "buy_and_craft") {
+      copy = copy.filter(
+        (r) =>
+          r.bestBuyCraft !== null &&
+          r.bestBuyCraft.buyAndCraftCopperPerHour > 0 &&
+          r.bestBuyCraft.ahFlipProfitPerCraft > 0
+      );
+      copy.sort(
+        (a, b) =>
+          (b.bestBuyCraft?.buyAndCraftCopperPerHour ?? 0) -
+          (a.bestBuyCraft?.buyAndCraftCopperPerHour ?? 0)
+      );
+      // Deduplicate recipes shared by multiple reagents so each profitable craft appears once
+      const seenRecipes = new Set<number>();
+      copy = copy.filter((r) => {
+        const recId = r.bestBuyCraft!.recipe.itemId;
+        if (seenRecipes.has(recId)) return false;
+        seenRecipes.add(recId);
+        return true;
       });
     } else {
       copy.sort((a, b) => b.bestOverallCopperPerHour - a.bestOverallCopperPerHour);
     }
     return copy;
-  }, [analysis.rows, sortMode]);
+  }, [analysis.rows, strategyMode, auctionData]);
 
   const totalPages = Math.max(1, Math.ceil(sortedRows.length / ITEMS_PER_PAGE));
   const safePage = Math.min(currentPage, totalPages);
@@ -476,12 +505,51 @@ export function SpellbookMarket() {
                     >
                       {t.presetMid}
                     </button>
+                    <button
+                      type="button"
+                      className={`paper-pill-btn ${
+                        activePreset === "30-50" ? "active" : ""
+                      }`}
+                      onClick={() => applyPreset("30-50")}
+                    >
+                      {t.preset3050}
+                    </button>
 
                     <label
                       style={{
                         fontSize: "0.88rem",
                         color: "#4a2e14",
                         marginLeft: 6,
+                        display: "inline-flex",
+                        alignItems: "center",
+                        gap: 4,
+                      }}
+                    >
+                      {t.minLevelLabel}
+                      <input
+                        type="number"
+                        min={1}
+                        max={60}
+                        value={minLevel}
+                        onChange={(e) => {
+                          const v = Math.min(
+                            60,
+                            Math.max(1, Number(e.target.value) || 1)
+                          );
+                          setMinLevel(v);
+                          if (v > maxLevel) setMaxLevel(v);
+                          setActivePreset("custom");
+                          setCurrentPage(1);
+                        }}
+                        className="paper-input"
+                        style={{ width: 50, padding: "3px 5px" }}
+                      />
+                    </label>
+
+                    <label
+                      style={{
+                        fontSize: "0.88rem",
+                        color: "#4a2e14",
                         display: "inline-flex",
                         alignItems: "center",
                         gap: 4,
@@ -499,11 +567,12 @@ export function SpellbookMarket() {
                             Math.max(1, Number(e.target.value) || 1)
                           );
                           setMaxLevel(v);
+                          if (v < minLevel) setMinLevel(v);
                           setActivePreset("custom");
                           setCurrentPage(1);
                         }}
                         className="paper-input"
-                        style={{ width: 54, padding: "3px 6px" }}
+                        style={{ width: 50, padding: "3px 5px" }}
                       />
                     </label>
 
@@ -551,18 +620,18 @@ export function SpellbookMarket() {
                       style={{ minWidth: 235 }}
                     />
                     <select
-                      value={sortMode}
+                      value={strategyMode}
                       onChange={(e) => {
-                        setSortMode(e.target.value as SortMode);
+                        setStrategyMode(e.target.value as StrategyMode);
                         setCurrentPage(1);
                       }}
                       className="paper-select"
                       aria-label={t.sortAria}
                     >
                       <option value="best_overall">{t.sortOverall}</option>
-                      <option value="best_gather">{t.sortGather}</option>
-                      <option value="best_craft">{t.sortCraft}</option>
-                      <option value="easiest_route">{t.sortRoute}</option>
+                      <option value="only_gather">{t.sortOnlyGather}</option>
+                      <option value="gather_and_craft">{t.sortGatherCraft}</option>
+                      <option value="buy_and_craft">{t.sortBuyCraft}</option>
                     </select>
                   </div>
                 </div>
@@ -726,7 +795,16 @@ export function SpellbookMarket() {
                     {pageRows.map((row, idx) => {
                       const src = row.activeSource;
                       const craft = row.bestCraft;
-                      const craftWins = row.recommendation === "craft";
+                      const buyCraft = row.bestBuyCraft;
+                      const isBuyMode = strategyMode === "buy_and_craft";
+                      const isOnlyGatherMode = strategyMode === "only_gather";
+                      const isGatherCraftMode = strategyMode === "gather_and_craft";
+
+                      const topModeCopper = Math.max(
+                        row.gatherCopperPerHour,
+                        craft?.gatherAndCraftCopperPerHour ?? 0,
+                        buyCraft?.buyAndCraftCopperPerHour ?? 0
+                      );
                       const matName = getMaterialName(row.material, locale);
 
                       return (
@@ -750,7 +828,11 @@ export function SpellbookMarket() {
                           onMouseLeave={() => setHoveredRow(null)}
                         >
                           <WowIcon
-                            icon={row.material.icon}
+                            icon={
+                              isBuyMode && buyCraft
+                                ? buyCraft.recipe.icon
+                                : row.material.icon
+                            }
                             alt={matName}
                             glow={
                               safePage === 1 &&
@@ -761,11 +843,17 @@ export function SpellbookMarket() {
 
                           <div className="slot-body">
                             <div className="slot-top-row">
-                              <h3 className="slot-title">{matName}</h3>
+                              <h3 className="slot-title">
+                                {isBuyMode && buyCraft
+                                  ? getRecipeName(buyCraft.recipe, locale)
+                                  : matName}
+                              </h3>
                               <span
                                 className={`ink-badge badge-${row.material.rarity}`}
                               >
-                                {t.rarity[row.material.rarity]}
+                                {isBuyMode && buyCraft
+                                  ? buyCraft.professionNamePt
+                                  : t.rarity[row.material.rarity]}
                               </span>
                             </div>
 
@@ -791,54 +879,158 @@ export function SpellbookMarket() {
                               )}
                             </div>
 
-                            {src && (
+                            {isBuyMode && buyCraft ? (
                               <p className="slot-target-line">
-                                <strong>{t.sourceAction[src.type]}:</strong>{" "}
-                                {getSourceName(src, locale)} —{" "}
-                                <em>{getZoneName(src, locale)}</em> (Lv{" "}
-                                {src.minLevel}–{src.maxLevel})
+                                <strong>{t.buyCostLine}</strong>{" "}
+                                <WowMoney
+                                  copper={buyCraft.fullAhReagentsCopper}
+                                />{" "}
+                                → <strong>{t.buyNetSaleLine}</strong>{" "}
+                                <WowMoney
+                                  copper={
+                                    buyCraft.recipe.outputCount *
+                                    buyCraft.unitNetSaleCopper
+                                  }
+                                />{" "}
+                                <em>({buyCraft.processSummaryPt})</em>
                               </p>
+                            ) : (
+                              src && (
+                                <p className="slot-target-line">
+                                  <strong>{t.sourceAction[src.type]}:</strong>{" "}
+                                  {getSourceName(src, locale)} —{" "}
+                                  <em>{getZoneName(src, locale)}</em> (Lv{" "}
+                                  {src.minLevel}–{src.maxLevel})
+                                </p>
+                              )
                             )}
 
-                            {/* Side-by-Side Gather Raw vs Craft with 3-coin WoW icons */}
+                            {/* Strategy-Aware Rate Pills */}
                             <div className="slot-rates-strip">
-                              <span
-                                className={`rate-pill ${
-                                  !craftWins && row.gatherCopperPerHour > 0
-                                    ? "winner"
-                                    : ""
-                                }`}
-                              >
-                                {t.gatherPillPrefix}{" "}
-                                <WowMoney
-                                  copper={row.gatherCopperPerHour}
-                                  perHour
-                                />
-                              </span>
-
-                              {craft && craft.gatherAndCraftCopperPerHour > 0 ? (
+                              {isBuyMode && buyCraft ? (
+                                <>
+                                  <span className="rate-pill winner">
+                                    {t.buyCraftPillPrefix(
+                                      getRecipeName(buyCraft.recipe, locale)
+                                    )}{" "}
+                                    <WowMoney
+                                      copper={buyCraft.buyAndCraftCopperPerHour}
+                                      perHour
+                                    />
+                                  </span>
+                                  <span className="rate-pill">
+                                    {t.buyProfitPerCraftLabel}{" "}
+                                    <WowMoney
+                                      copper={buyCraft.ahFlipProfitPerCraft}
+                                      showPlus
+                                    />
+                                  </span>
+                                </>
+                              ) : isOnlyGatherMode ? (
                                 <span
                                   className={`rate-pill ${
-                                    craftWins ? "winner" : ""
+                                    row.gatherCopperPerHour > 0 ? "winner" : ""
                                   }`}
                                 >
-                                  {t.craftPillPrefix(
-                                    getRecipeName(craft.recipe, locale)
-                                  )}{" "}
+                                  {t.gatherOnlyPillPrefix}{" "}
                                   <WowMoney
-                                    copper={craft.gatherAndCraftCopperPerHour}
+                                    copper={row.gatherCopperPerHour}
                                     perHour
                                   />
                                 </span>
+                              ) : isGatherCraftMode && craft ? (
+                                <>
+                                  <span className="rate-pill winner">
+                                    {t.craftPillPrefix(
+                                      getRecipeName(craft.recipe, locale)
+                                    )}{" "}
+                                    <WowMoney
+                                      copper={craft.gatherAndCraftCopperPerHour}
+                                      perHour
+                                    />
+                                  </span>
+                                  <span className="rate-pill">
+                                    {t.gatherPillPrefix}{" "}
+                                    <WowMoney
+                                      copper={row.gatherCopperPerHour}
+                                      perHour
+                                    />
+                                  </span>
+                                </>
                               ) : (
-                                <span
-                                  style={{
-                                    fontSize: "0.83rem",
-                                    color: "#6a4826",
-                                  }}
-                                >
-                                  {row.recommendationLabelPt}
-                                </span>
+                                <>
+                                  <span
+                                    className={`rate-pill ${
+                                      row.gatherCopperPerHour > 0 &&
+                                      row.gatherCopperPerHour >= topModeCopper
+                                        ? "winner"
+                                        : ""
+                                    }`}
+                                  >
+                                    {t.gatherPillPrefix}{" "}
+                                    <WowMoney
+                                      copper={row.gatherCopperPerHour}
+                                      perHour
+                                    />
+                                  </span>
+
+                                  {craft &&
+                                  craft.gatherAndCraftCopperPerHour > 0 ? (
+                                    <span
+                                      className={`rate-pill ${
+                                        craft.gatherAndCraftCopperPerHour >=
+                                          topModeCopper &&
+                                        craft.gatherAndCraftCopperPerHour >
+                                          row.gatherCopperPerHour
+                                          ? "winner"
+                                          : ""
+                                      }`}
+                                    >
+                                      {t.craftPillPrefix(
+                                        getRecipeName(craft.recipe, locale)
+                                      )}{" "}
+                                      <WowMoney
+                                        copper={
+                                          craft.gatherAndCraftCopperPerHour
+                                        }
+                                        perHour
+                                      />
+                                    </span>
+                                  ) : (
+                                    !buyCraft && (
+                                      <span
+                                        style={{
+                                          fontSize: "0.83rem",
+                                          color: "#6a4826",
+                                        }}
+                                      >
+                                        {row.recommendationLabelPt}
+                                      </span>
+                                    )
+                                  )}
+
+                                  {buyCraft &&
+                                    buyCraft.buyAndCraftCopperPerHour > 0 && (
+                                      <span
+                                        className={`rate-pill ${
+                                          buyCraft.buyAndCraftCopperPerHour >=
+                                          topModeCopper
+                                            ? "winner"
+                                            : ""
+                                        }`}
+                                      >
+                                        {t.buyCraftPillPrefix(
+                                          getRecipeName(buyCraft.recipe, locale)
+                                        )}{" "}
+                                        <WowMoney
+                                          copper={
+                                            buyCraft.buyAndCraftCopperPerHour
+                                          }
+                                          perHour
+                                        />
+                                      </span>
+                                    )}
+                                </>
                               )}
                             </div>
                           </div>

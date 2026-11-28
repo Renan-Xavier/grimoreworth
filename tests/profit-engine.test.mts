@@ -192,3 +192,99 @@ test("analyzeMarket runs cleanly against real PvP Horde Auctionator.lua", () => 
   assert.ok(analysis.bestGatheringProf);
   assert.ok(analysis.leatherworkingVerdict);
 });
+
+test("analyzeMarket supports Lv 30-50 bracket filter (minCharLevel) and Buying + Craft (bestBuyCraft) mode", () => {
+  const db = loadGeneratedDb();
+
+  // Verify every single profession has Lv 30-50 materials or recipes in the expanded DB
+  for (const prof of db.professions) {
+    const has3050Mat = db.materials.some(
+      (m) =>
+        (m.professionId === prof.id || m.usedByProfessions.includes(prof.id)) &&
+        m.recommendedCharLevel >= 28 &&
+        m.recommendedCharLevel <= 50
+    );
+    const has3050Rec = db.recipes.some(
+      (r) =>
+        r.professionId === prof.id &&
+        r.requiredSkill >= 130 &&
+        r.requiredSkill <= 260
+    );
+    assert.ok(
+      has3050Mat || has3050Rec,
+      `Profession ${prof.id} must have Lv 30-50 options`
+    );
+  }
+
+  // Mock AH where Thick Leather (4304) costs 400c each (5x = 2000c + 2x Silken Thread 1000c = 3000c cost),
+  // while Nightscape Headband (8176) vendors for ~9164c -> Buying + Craft yields > +6000c profit per craft!
+  const mockAh: ParsedAuctionatorData = {
+    realmKey: "Test Realm",
+    dbVersion: 8,
+    totalItemsScanned: 3,
+    latestScanDay: 2521,
+    sourceLabel: "Test",
+    characters: [],
+    prices: {
+      2447: {
+        itemId: 2447, // Peacebloom (Lv 5 - should be excluded by minCharLevel: 30)
+        marketCopper: 500,
+        recentLowCopper: 400,
+        recentHighCopper: 600,
+        availableQty: 100,
+        lastSeenDay: 2521,
+      },
+      4304: {
+        itemId: 4304, // Thick Leather (Lv 43)
+        marketCopper: 400,
+        recentLowCopper: 380,
+        recentHighCopper: 450,
+        availableQty: 200,
+        lastSeenDay: 2521,
+      },
+      8176: {
+        itemId: 8176, // Nightscape Headband
+        marketCopper: 12000,
+        recentLowCopper: 11000,
+        recentHighCopper: 13000,
+        availableQty: 8,
+        lastSeenDay: 2521,
+      },
+    },
+  };
+
+  const res3050 = analyzeMarket(db, mockAh, {
+    minCharLevel: 30,
+    maxCharLevel: 50,
+    maxSkill: 260,
+  } as never);
+
+  // Peacebloom (Lv 5) and Black Lotus (Lv 58) must be excluded in 30-50 bracket
+  assert.equal(
+    res3050.rows.some((r) => r.material.itemId === 2447),
+    false,
+    "Peacebloom (Lv 5) must be excluded when minCharLevel is 30"
+  );
+  assert.equal(
+    res3050.rows.some((r) => r.material.itemId === 13468),
+    false,
+    "Black Lotus (Lv 58) must be excluded when maxCharLevel is 50"
+  );
+  assert.ok(
+    res3050.rows.length >= 45,
+    `Expected at least 45 direct Lv 30-50 farm options, got ${res3050.rows.length}`
+  );
+
+  const thickRow = res3050.rows.find((r) => r.material.itemId === 4304) as unknown as {
+    bestBuyCraft: {
+      ahFlipProfitPerCraft: number;
+      buyAndCraftCopperPerHour: number;
+      fullAhReagentsCopper: number;
+    } | null;
+  };
+  assert.ok(thickRow, "Thick Leather must be included in Lv 30-50");
+  assert.ok(thickRow.bestBuyCraft, "bestBuyCraft must be populated when AH buy+craft is profitable");
+  assert.ok(thickRow.bestBuyCraft.fullAhReagentsCopper > 0);
+  assert.ok(thickRow.bestBuyCraft.ahFlipProfitPerCraft > 5000);
+  assert.ok(thickRow.bestBuyCraft.buyAndCraftCopperPerHour > 50000);
+});

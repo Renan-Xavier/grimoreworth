@@ -46,7 +46,7 @@ interface ItemTooltipProps {
 
 export function ItemTooltip({ row, x, y, locale }: ItemTooltipProps) {
   const t = UI_COPY[locale];
-  const { material, bestCraft } = row;
+  const { material, bestCraft, bestBuyCraft } = row;
 
   const ref = useRef<HTMLDivElement | null>(null);
   const [measuredH, setMeasuredH] = useState<number>(600);
@@ -212,6 +212,53 @@ export function ItemTooltip({ row, x, y, locale }: ItemTooltipProps) {
             <span>⚒️</span>
             <div style={{ color: "#bfa378" }}>{t.ttNoRecipe}</div>
           </div>
+        )}
+
+        {/* Buying on AH + Crafting Breakdown */}
+        {bestBuyCraft ? (
+          <div className="tt-diag-row" style={{ marginTop: 6 }}>
+            <span>🛒</span>
+            <div>
+              <strong>
+                {t.ttBuyAndCraft(
+                  bestBuyCraft.professionNamePt,
+                  getRecipeName(bestBuyCraft.recipe, locale)
+                )}
+              </strong>{" "}
+              <span className="tt-highlight-good">
+                <WowMoney
+                  copper={bestBuyCraft.buyAndCraftCopperPerHour}
+                  perHour
+                />
+              </span>
+              <div style={{ fontSize: "0.82rem", color: "#cbaf84", marginTop: 2 }}>
+                {t.ttBuyCostSummary}{" "}
+                <WowMoney copper={bestBuyCraft.fullAhReagentsCopper} /> →{" "}
+                {t.buyNetSaleLine}{" "}
+                <WowMoney
+                  copper={
+                    bestBuyCraft.recipe.outputCount *
+                    bestBuyCraft.unitNetSaleCopper
+                  }
+                />{" "}
+                ({t.ttProfitPerUnit}{" "}
+                <WowMoney
+                  copper={bestBuyCraft.ahFlipProfitPerCraft}
+                  showPlus
+                />
+                )
+              </div>
+            </div>
+          </div>
+        ) : (
+          bestCraft && (
+            <div className="tt-diag-row" style={{ marginTop: 6 }}>
+              <span>🛒</span>
+              <div style={{ fontSize: "0.82rem", color: "#bfa378" }}>
+                {t.ttNoBuyFlip}
+              </div>
+            </div>
+          )
         )}
       </div>
     </div>

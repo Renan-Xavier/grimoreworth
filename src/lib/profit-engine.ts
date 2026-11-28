@@ -30,6 +30,8 @@ export interface EvaluatedCraftOption {
   unitNetSaleCopper: number;
   sellChannel: SellChannel;
   extraReagentsCopper: number;
+  fullAhReagentsCopper: number;
+  canBuyAllReagents: boolean;
   missingReagentPrice: boolean;
   netProfitOverRawPerCraft: number;
   /** Hourly return if you gather the base material for 1h and craft this recipe */
@@ -37,6 +39,9 @@ export interface EvaluatedCraftOption {
   gatherAndCraftFormatted: FormattedHourlyRate;
   /** Pure AH flip profit per craft if buying all mats from AH/vendor */
   ahFlipProfitPerCraft: number;
+  /** Realistic hourly profit when buying all reagents on AH/NPC + crafting */
+  buyAndCraftCopperPerHour: number;
+  buyAndCraftFormatted: FormattedHourlyRate;
   isOutlierBait: boolean;
   availableOnAh: number;
   processSummaryPt: string;
@@ -54,6 +59,7 @@ export interface EvaluatedMaterialRow {
   gatherCopperPerHour: number;
   gatherFormatted: FormattedHourlyRate;
   bestCraft: EvaluatedCraftOption | null;
+  bestBuyCraft: EvaluatedCraftOption | null;
   allCrafts: EvaluatedCraftOption[];
   recommendation: "craft" | "sell_raw" | "vendor_raw" | "no_price";
   recommendationLabelPt: string;
@@ -79,6 +85,7 @@ export interface ProfessionVerdict {
 }
 
 export interface MarketFilterOptions {
+  minCharLevel?: number;
   maxCharLevel?: number;
   maxSkill?: number;
   professionFilter?: ProfessionId | "all";
@@ -137,11 +144,19 @@ function getNetItemSale(
 
 function pickBestSourceForLevel(
   sources: GatherSourceTarget[],
-  maxCharLevel: number
+  maxCharLevel: number,
+  minCharLevel = 1
 ): GatherSourceTarget | null {
   if (sources.length === 0) return null;
-  // Allow mobs/zones up to +2 levels above character level for realistic solo farming
-  const doable = sources.filter((s) => s.minLevel <= maxCharLevel + 2);
+  const inBracket = sources.filter(
+    (s) =>
+      s.minLevel <= maxCharLevel + 2 &&
+      (minCharLevel <= 1 || s.maxLevel >= minCharLevel - 3)
+  );
+  const doable =
+    inBracket.length > 0
+      ? inBracket
+      : sources.filter((s) => s.minLevel <= maxCharLevel + 2);
   const pool = doable.length > 0 ? doable : sources;
   return [...pool].sort(
     (a, b) => b.actionsPerHour * b.yieldPerAction - a.actionsPerHour * a.yieldPerAction
@@ -155,6 +170,7 @@ export function analyzeMarket(
 ): MarketAnalysisResult {
   const locale: Locale = filters.locale ?? "pt";
   const isEn = locale === "en";
+  const minLvl = filters.minCharLevel ?? 1;
   const maxLvl = filters.maxCharLevel ?? 60;
   const maxSkill = filters.maxSkill ?? 300;
   const profById = new Map<ProfessionId, ProfessionMeta>(
@@ -177,12 +193,17 @@ export function analyzeMarket(
   const allEvaluatedRows: EvaluatedMaterialRow[] = [];
 
   for (const mat of db.materials) {
-    if (mat.recommendedCharLevel > maxLvl + 3 || mat.requiredSkill > maxSkill) {
+    const upperLvlCap = maxLvl < 60 ? maxLvl : 60;
+    if (
+      (minLvl > 1 && mat.recommendedCharLevel < minLvl - 2) ||
+      mat.recommendedCharLevel > upperLvlCap ||
+      mat.requiredSkill > maxSkill
+    ) {
       continue;
     }
 
     const profMeta = profById.get(mat.professionId)!;
-    const activeSource = pickBestSourceForLevel(mat.bestSources, maxLvl);
+    const activeSource = pickBestSourceForLevel(mat.bestSources, maxLvl, minLvl);
     const unitsPerHour = activeSource
       ? Math.round(activeSource.actionsPerHour * activeSource.yieldPerAction * 10) / 10
       : 0;
@@ -205,11 +226,19 @@ export function analyzeMarket(
       const mainRg = recipe.reagents.find((r) => r.itemId === mat.itemId);
       if (!mainRg || mainRg.count <= 0) continue;
 
-      // Ensure this material is a primary non-vendor reagent of the recipe (not 2 Rugged Leather inside a 25 Runecloth bag)
-      const nonVendorTotalCount = recipe.reagents
-        .filter((r) => !r.vendorBuyCopper)
-        .reduce((acc, r) => acc + r.count, 0);
-      if (nonVendorTotalCount > 0 && mainRg.count / nonVendorTotalCount < 0.34) {
+      // Block minor trace filler reagents on large crafts (e.g. 2 Rugged Leather inside a 25 Runecloth bag),
+      // while allowing centerpiece 1x-2x reagents on normal recipes (e.g. Ghost Mushroom in LIP, Gold Ore in Golden Rod, Star Ruby in Sniper Scope).
+      const nonVendorReagents = recipe.reagents.filter((r) => !r.vendorBuyCopper);
+      const nonVendorTotalCount = nonVendorReagents.reduce(
+        (acc, r) => acc + r.count,
+        0
+      );
+      if (
+        nonVendorReagents.length >= 2 &&
+        nonVendorTotalCount >= 12 &&
+        mainRg.count <= 3 &&
+        mainRg.count / nonVendorTotalCount < 0.22
+      ) {
         continue;
       }
 
@@ -217,6 +246,7 @@ export function analyzeMarket(
       let extraReagentsCopper = 0;
       let fullAhReagentsCost = 0;
       let missingReagentPrice = false;
+      let canBuyAllReagents = true;
 
       for (const rg of recipe.reagents) {
         const vendorBuy = rg.vendorBuyCopper;
@@ -230,11 +260,16 @@ export function analyzeMarket(
           unitBuy = ahBuy;
         } else if (rg.itemId === mat.itemId && rawSale.netCopper > 0) {
           unitBuy = rawSale.grossCopper;
+          if (!ahBuy || ahBuy <= 0) {
+            canBuyAllReagents = false;
+          }
         } else if (fallbackMatVendor > 0) {
           missingReagentPrice = true;
+          canBuyAllReagents = false;
           unitBuy = fallbackMatVendor * 2;
         } else {
           missingReagentPrice = true;
+          canBuyAllReagents = false;
         }
 
         fullAhReagentsCost += unitBuy * rg.count;
@@ -257,7 +292,7 @@ export function analyzeMarket(
         isOutlierBait = true;
       }
 
-      // Realistic sale value caps extreme bait items to conservative 1.35x reagent cost unless high demand
+      // Realistic sale value caps extreme bait items to conservative 1.15x reagent cost unless high demand
       const realisticRevenueNet = isOutlierBait
         ? Math.max(recipe.outputCount * recipe.vendorSellCopper, Math.round(fullAhReagentsCost * 1.15))
         : grossCraftRevenueNet;
@@ -276,6 +311,29 @@ export function analyzeMarket(
           ? Math.round(totalNetFromOneHourGather / (1 + extraCraftHours))
           : 0;
 
+      // Realistic Buying on AH + Crafting hourly profit (capped by market turnover / vendor shuffle supply)
+      let buyAndCraftCopperPerHour = 0;
+      if (
+        canBuyAllReagents &&
+        !missingReagentPrice &&
+        outSale.netCopper > 0 &&
+        ahFlipProfitPerCraft > 0
+      ) {
+        const physicalPerHour = 3600 / (recipe.craftSeconds + 18);
+        const absorptionCap =
+          outSale.channel === "vendor"
+            ? 60
+            : recipe.demandTier === "high"
+            ? 35
+            : recipe.demandTier === "medium"
+            ? 12
+            : 4;
+        const realisticCraftsPerHour = Math.min(physicalPerHour, absorptionCap);
+        buyAndCraftCopperPerHour = Math.round(
+          ahFlipProfitPerCraft * realisticCraftsPerHour
+        );
+      }
+
       const rProf = profById.get(recipe.professionId);
       const reagDesc = recipe.reagents
         .map((r) => `${r.count}x ${isEn ? r.nameEn : r.namePt}`)
@@ -288,11 +346,15 @@ export function analyzeMarket(
         unitNetSaleCopper: outSale.netCopper,
         sellChannel: outSale.channel,
         extraReagentsCopper,
+        fullAhReagentsCopper: fullAhReagentsCost,
+        canBuyAllReagents,
         missingReagentPrice,
         netProfitOverRawPerCraft,
         gatherAndCraftCopperPerHour,
         gatherAndCraftFormatted: formatRatePerHour(gatherAndCraftCopperPerHour),
         ahFlipProfitPerCraft,
+        buyAndCraftCopperPerHour,
+        buyAndCraftFormatted: formatRatePerHour(buyAndCraftCopperPerHour),
         isOutlierBait,
         availableOnAh: outSale.availableQty,
         processSummaryPt: `${reagDesc} → ${recipe.outputCount}x ${getRecipeName(
@@ -309,6 +371,12 @@ export function analyzeMarket(
     const bestCraft =
       craftOptions.find((c) => !c.missingReagentPrice && c.unitNetSaleCopper > 0) ??
       craftOptions[0] ??
+      null;
+
+    const bestBuyCraft =
+      [...craftOptions]
+        .filter((c) => c.canBuyAllReagents && c.buyAndCraftCopperPerHour > 0)
+        .sort((a, b) => b.buyAndCraftCopperPerHour - a.buyAndCraftCopperPerHour)[0] ??
       null;
 
     let recommendation: EvaluatedMaterialRow["recommendation"] = "no_price";
@@ -391,12 +459,21 @@ export function analyzeMarket(
       gatherCopperPerHour,
       gatherFormatted,
       bestCraft,
+      bestBuyCraft,
       allCrafts: craftOptions,
       recommendation,
       recommendationLabelPt,
       advantagePercent,
-      bestOverallCopperPerHour,
-      bestOverallFormatted: formatRatePerHour(bestOverallCopperPerHour),
+      bestOverallCopperPerHour: Math.max(
+        bestOverallCopperPerHour,
+        bestBuyCraft?.buyAndCraftCopperPerHour ?? 0
+      ),
+      bestOverallFormatted: formatRatePerHour(
+        Math.max(
+          bestOverallCopperPerHour,
+          bestBuyCraft?.buyAndCraftCopperPerHour ?? 0
+        )
+      ),
       marketFeedbackPt: supplyFeedback,
       effectiveCompetition,
     });
@@ -615,7 +692,9 @@ export function analyzeMarket(
         r.activeSource?.zoneNamePt.toLowerCase().includes(q) ||
         r.activeSource?.zoneNameEn.toLowerCase().includes(q) ||
         r.bestCraft?.recipe.namePt.toLowerCase().includes(q) ||
-        r.bestCraft?.recipe.nameEn.toLowerCase().includes(q)
+        r.bestCraft?.recipe.nameEn.toLowerCase().includes(q) ||
+        r.bestBuyCraft?.recipe.namePt.toLowerCase().includes(q) ||
+        r.bestBuyCraft?.recipe.nameEn.toLowerCase().includes(q)
     );
   }
   if (filters.onlyDirectProfitable) {
