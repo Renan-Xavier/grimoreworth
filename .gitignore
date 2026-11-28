@@ -16,3 +16,5 @@ packaging/_tmp_api_backup/
 Thumbs.db
 *.tsbuildinfo
 next-env.d.ts
+__pycache__/
+*.pyc
